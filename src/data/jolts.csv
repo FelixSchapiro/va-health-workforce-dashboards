@@ -1,1 +1,709 @@
 area,industry,measure,year,month,rate
+United States,All industries,Job openings,2020,1,4.5
+United States,All industries,Job openings,2020,2,4.4
+United States,All industries,Job openings,2020,3,3.8
+United States,All industries,Job openings,2020,4,3.4
+United States,All industries,Job openings,2020,5,4.0
+United States,All industries,Job openings,2020,6,4.3
+United States,All industries,Job openings,2020,7,4.5
+United States,All industries,Job openings,2020,8,4.4
+United States,All industries,Job openings,2020,9,4.4
+United States,All industries,Job openings,2020,10,4.6
+United States,All industries,Job openings,2020,11,4.6
+United States,All industries,Job openings,2020,12,4.5
+United States,All industries,Job openings,2021,1,4.8
+United States,All industries,Job openings,2021,2,5.2
+United States,All industries,Job openings,2021,3,5.6
+United States,All industries,Job openings,2021,4,6.1
+United States,All industries,Job openings,2021,5,6.4
+United States,All industries,Job openings,2021,6,6.6
+United States,All industries,Job openings,2021,7,7.0
+United States,All industries,Job openings,2021,8,6.9
+United States,All industries,Job openings,2021,9,6.8
+United States,All industries,Job openings,2021,10,7.0
+United States,All industries,Job openings,2021,11,7.0
+United States,All industries,Job openings,2021,12,7.1
+United States,All industries,Job openings,2022,1,7.0
+United States,All industries,Job openings,2022,2,7.2
+United States,All industries,Job openings,2022,3,7.5
+United States,All industries,Job openings,2022,4,7.3
+United States,All industries,Job openings,2022,5,7.1
+United States,All industries,Job openings,2022,6,6.9
+United States,All industries,Job openings,2022,7,7.0
+United States,All industries,Job openings,2022,8,6.2
+United States,All industries,Job openings,2022,9,6.6
+United States,All industries,Job openings,2022,10,6.4
+United States,All industries,Job openings,2022,11,6.4
+United States,All industries,Job openings,2022,12,6.6
+United States,All industries,Job openings,2023,1,6.2
+United States,All industries,Job openings,2023,2,6.0
+United States,All industries,Job openings,2023,3,5.9
+United States,All industries,Job openings,2023,4,6.0
+United States,All industries,Job openings,2023,5,5.7
+United States,All industries,Job openings,2023,6,5.6
+United States,All industries,Job openings,2023,7,5.3
+United States,All industries,Job openings,2023,8,5.6
+United States,All industries,Job openings,2023,9,5.6
+United States,All industries,Job openings,2023,10,5.2
+United States,All industries,Job openings,2023,11,5.2
+United States,All industries,Job openings,2023,12,5.2
+United States,All industries,Job openings,2024,1,5.1
+United States,All industries,Job openings,2024,2,5.1
+United States,All industries,Job openings,2024,3,5.0
+United States,All industries,Job openings,2024,4,4.6
+United States,All industries,Job openings,2024,5,4.7
+United States,All industries,Job openings,2024,6,4.5
+United States,All industries,Job openings,2024,7,4.5
+United States,All industries,Job openings,2024,8,4.6
+United States,All industries,Job openings,2024,9,4.2
+United States,All industries,Job openings,2024,10,4.5
+United States,All industries,Job openings,2024,11,4.6
+United States,All industries,Job openings,2024,12,4.4
+United States,All industries,Job openings,2025,1,4.5
+United States,All industries,Job openings,2025,2,4.4
+United States,All industries,Job openings,2025,3,4.2
+United States,All industries,Job openings,2025,4,4.3
+United States,All industries,Job openings,2025,5,4.4
+United States,All industries,Job openings,2025,6,4.3
+United States,All industries,Job openings,2025,7,4.3
+United States,All industries,Job openings,2025,8,4.2
+United States,All industries,Job openings,2025,9,4.3
+United States,All industries,Job openings,2025,10,4.3
+United States,All industries,Job openings,2025,11,4.1
+United States,All industries,Job openings,2025,12,4.0
+United States,All industries,Job openings,2026,1,4.4
+United States,All industries,Job openings,2026,2,4.2
+United States,All industries,Job openings,2026,3,4.2
+United States,All industries,Job openings,2026,4,4.6
+United States,All industries,Job openings,2026,5,4.5
+United States,All industries,Job openings,2026,6,4.3
+United States,All industries,Job openings,2026,7,4.4
+United States,All industries,Job openings,2026,8,4.3
+United States,All industries,Job openings,2026,9,4.5
+United States,All industries,Job openings,2026,10,4.6
+United States,All industries,Quits,2020,1,2.3
+United States,All industries,Quits,2020,2,2.3
+United States,All industries,Quits,2020,3,1.9
+United States,All industries,Quits,2020,4,1.5
+United States,All industries,Quits,2020,5,1.7
+United States,All industries,Quits,2020,6,1.9
+United States,All industries,Quits,2020,7,2.2
+United States,All industries,Quits,2020,8,2.1
+United States,All industries,Quits,2020,9,2.2
+United States,All industries,Quits,2020,10,2.3
+United States,All industries,Quits,2020,11,2.2
+United States,All industries,Quits,2020,12,2.4
+United States,All industries,Quits,2021,1,2.3
+United States,All industries,Quits,2021,2,2.4
+United States,All industries,Quits,2021,3,2.5
+United States,All industries,Quits,2021,4,2.7
+United States,All industries,Quits,2021,5,2.6
+United States,All industries,Quits,2021,6,2.8
+United States,All industries,Quits,2021,7,2.8
+United States,All industries,Quits,2021,8,2.8
+United States,All industries,Quits,2021,9,2.9
+United States,All industries,Quits,2021,10,2.8
+United States,All industries,Quits,2021,11,3.0
+United States,All industries,Quits,2021,12,2.9
+United States,All industries,Quits,2022,1,2.9
+United States,All industries,Quits,2022,2,2.8
+United States,All industries,Quits,2022,3,2.9
+United States,All industries,Quits,2022,4,3.0
+United States,All industries,Quits,2022,5,2.8
+United States,All industries,Quits,2022,6,2.7
+United States,All industries,Quits,2022,7,2.6
+United States,All industries,Quits,2022,8,2.8
+United States,All industries,Quits,2022,9,2.7
+United States,All industries,Quits,2022,10,2.6
+United States,All industries,Quits,2022,11,2.6
+United States,All industries,Quits,2022,12,2.7
+United States,All industries,Quits,2023,1,2.5
+United States,All industries,Quits,2023,2,2.5
+United States,All industries,Quits,2023,3,2.4
+United States,All industries,Quits,2023,4,2.3
+United States,All industries,Quits,2023,5,2.6
+United States,All industries,Quits,2023,6,2.4
+United States,All industries,Quits,2023,7,2.3
+United States,All industries,Quits,2023,8,2.3
+United States,All industries,Quits,2023,9,2.3
+United States,All industries,Quits,2023,10,2.3
+United States,All industries,Quits,2023,11,2.3
+United States,All industries,Quits,2023,12,2.2
+United States,All industries,Quits,2024,1,2.1
+United States,All industries,Quits,2024,2,2.2
+United States,All industries,Quits,2024,3,2.1
+United States,All industries,Quits,2024,4,2.2
+United States,All industries,Quits,2024,5,2.1
+United States,All industries,Quits,2024,6,2.1
+United States,All industries,Quits,2024,7,2.1
+United States,All industries,Quits,2024,8,2.1
+United States,All industries,Quits,2024,9,2.0
+United States,All industries,Quits,2024,10,2.0
+United States,All industries,Quits,2024,11,1.9
+United States,All industries,Quits,2024,12,1.9
+United States,All industries,Quits,2025,1,2.0
+United States,All industries,Quits,2025,2,2.0
+United States,All industries,Quits,2025,3,2.2
+United States,All industries,Quits,2025,4,2.0
+United States,All industries,Quits,2025,5,2.1
+United States,All industries,Quits,2025,6,2.1
+United States,All industries,Quits,2025,7,2.0
+United States,All industries,Quits,2025,8,2.0
+United States,All industries,Quits,2025,9,1.9
+United States,All industries,Quits,2025,10,1.9
+United States,All industries,Quits,2025,11,2.0
+United States,All industries,Quits,2025,12,2.0
+United States,All industries,Quits,2026,1,2.0
+United States,All industries,Quits,2026,2,1.9
+United States,All industries,Quits,2026,3,2.0
+United States,All industries,Quits,2026,4,1.9
+United States,All industries,Quits,2026,5,2.0
+United States,All industries,Quits,2026,6,2.0
+United States,All industries,Quits,2026,7,1.9
+United States,All industries,Quits,2026,8,1.9
+United States,All industries,Quits,2026,9,2.2
+United States,All industries,Quits,2026,10,2.1
+United States,All industries,Total separations,2020,1,3.8
+United States,All industries,Total separations,2020,2,3.8
+United States,All industries,Total separations,2020,3,10.8
+United States,All industries,Total separations,2020,4,8.8
+United States,All industries,Total separations,2020,5,3.5
+United States,All industries,Total separations,2020,6,3.8
+United States,All industries,Total separations,2020,7,3.7
+United States,All industries,Total separations,2020,8,3.4
+United States,All industries,Total separations,2020,9,3.6
+United States,All industries,Total separations,2020,10,3.8
+United States,All industries,Total separations,2020,11,3.9
+United States,All industries,Total separations,2020,12,3.9
+United States,All industries,Total separations,2021,1,3.6
+United States,All industries,Total separations,2021,2,3.7
+United States,All industries,Total separations,2021,3,3.8
+United States,All industries,Total separations,2021,4,3.9
+United States,All industries,Total separations,2021,5,3.8
+United States,All industries,Total separations,2021,6,3.9
+United States,All industries,Total separations,2021,7,4.0
+United States,All industries,Total separations,2021,8,4.0
+United States,All industries,Total separations,2021,9,4.1
+United States,All industries,Total separations,2021,10,3.9
+United States,All industries,Total separations,2021,11,4.1
+United States,All industries,Total separations,2021,12,4.1
+United States,All industries,Total separations,2022,1,4.2
+United States,All industries,Total separations,2022,2,4.0
+United States,All industries,Total separations,2022,3,4.1
+United States,All industries,Total separations,2022,4,4.0
+United States,All industries,Total separations,2022,5,4.0
+United States,All industries,Total separations,2022,6,4.0
+United States,All industries,Total separations,2022,7,3.8
+United States,All industries,Total separations,2022,8,4.1
+United States,All industries,Total separations,2022,9,3.8
+United States,All industries,Total separations,2022,10,3.8
+United States,All industries,Total separations,2022,11,3.8
+United States,All industries,Total separations,2022,12,3.9
+United States,All industries,Total separations,2023,1,3.8
+United States,All industries,Total separations,2023,2,3.7
+United States,All industries,Total separations,2023,3,3.9
+United States,All industries,Total separations,2023,4,3.6
+United States,All industries,Total separations,2023,5,3.8
+United States,All industries,Total separations,2023,6,3.6
+United States,All industries,Total separations,2023,7,3.6
+United States,All industries,Total separations,2023,8,3.6
+United States,All industries,Total separations,2023,9,3.5
+United States,All industries,Total separations,2023,10,3.5
+United States,All industries,Total separations,2023,11,3.5
+United States,All industries,Total separations,2023,12,3.5
+United States,All industries,Total separations,2024,1,3.4
+United States,All industries,Total separations,2024,2,3.5
+United States,All industries,Total separations,2024,3,3.3
+United States,All industries,Total separations,2024,4,3.4
+United States,All industries,Total separations,2024,5,3.4
+United States,All industries,Total separations,2024,6,3.2
+United States,All industries,Total separations,2024,7,3.4
+United States,All industries,Total separations,2024,8,3.3
+United States,All industries,Total separations,2024,9,3.3
+United States,All industries,Total separations,2024,10,3.3
+United States,All industries,Total separations,2024,11,3.3
+United States,All industries,Total separations,2024,12,3.2
+United States,All industries,Total separations,2025,1,3.3
+United States,All industries,Total separations,2025,2,3.3
+United States,All industries,Total separations,2025,3,3.3
+United States,All industries,Total separations,2025,4,3.3
+United States,All industries,Total separations,2025,5,3.3
+United States,All industries,Total separations,2025,6,3.4
+United States,All industries,Total separations,2025,7,3.3
+United States,All industries,Total separations,2025,8,3.3
+United States,All industries,Total separations,2025,9,3.3
+United States,All industries,Total separations,2025,10,3.2
+United States,All industries,Total separations,2025,11,3.2
+United States,All industries,Total separations,2025,12,3.3
+United States,All industries,Total separations,2026,1,3.2
+United States,All industries,Total separations,2026,2,3.2
+United States,All industries,Total separations,2026,3,3.4
+United States,All industries,Total separations,2026,4,3.2
+United States,All industries,Total separations,2026,5,3.3
+United States,All industries,Total separations,2026,6,3.4
+United States,All industries,Total separations,2026,7,3.2
+United States,All industries,Total separations,2026,8,3.3
+United States,All industries,Total separations,2026,9,3.4
+United States,All industries,Total separations,2026,10,3.3
+United States,Health care and social assistance,Job openings,2020,1,5.5
+United States,Health care and social assistance,Job openings,2020,2,5.3
+United States,Health care and social assistance,Job openings,2020,3,4.8
+United States,Health care and social assistance,Job openings,2020,4,4.4
+United States,Health care and social assistance,Job openings,2020,5,4.7
+United States,Health care and social assistance,Job openings,2020,6,5.1
+United States,Health care and social assistance,Job openings,2020,7,5.3
+United States,Health care and social assistance,Job openings,2020,8,5.4
+United States,Health care and social assistance,Job openings,2020,9,5.3
+United States,Health care and social assistance,Job openings,2020,10,5.7
+United States,Health care and social assistance,Job openings,2020,11,5.7
+United States,Health care and social assistance,Job openings,2020,12,5.5
+United States,Health care and social assistance,Job openings,2021,1,5.7
+United States,Health care and social assistance,Job openings,2021,2,7.0
+United States,Health care and social assistance,Job openings,2021,3,6.2
+United States,Health care and social assistance,Job openings,2021,4,6.7
+United States,Health care and social assistance,Job openings,2021,5,7.3
+United States,Health care and social assistance,Job openings,2021,6,7.4
+United States,Health care and social assistance,Job openings,2021,7,7.7
+United States,Health care and social assistance,Job openings,2021,8,7.5
+United States,Health care and social assistance,Job openings,2021,9,8.1
+United States,Health care and social assistance,Job openings,2021,10,8.5
+United States,Health care and social assistance,Job openings,2021,11,8.6
+United States,Health care and social assistance,Job openings,2021,12,8.8
+United States,Health care and social assistance,Job openings,2022,1,8.6
+United States,Health care and social assistance,Job openings,2022,2,9.1
+United States,Health care and social assistance,Job openings,2022,3,9.4
+United States,Health care and social assistance,Job openings,2022,4,9.0
+United States,Health care and social assistance,Job openings,2022,5,9.1
+United States,Health care and social assistance,Job openings,2022,6,8.9
+United States,Health care and social assistance,Job openings,2022,7,9.2
+United States,Health care and social assistance,Job openings,2022,8,8.6
+United States,Health care and social assistance,Job openings,2022,9,9.1
+United States,Health care and social assistance,Job openings,2022,10,8.8
+United States,Health care and social assistance,Job openings,2022,11,8.4
+United States,Health care and social assistance,Job openings,2022,12,8.5
+United States,Health care and social assistance,Job openings,2023,1,7.8
+United States,Health care and social assistance,Job openings,2023,2,7.3
+United States,Health care and social assistance,Job openings,2023,3,7.5
+United States,Health care and social assistance,Job openings,2023,4,7.6
+United States,Health care and social assistance,Job openings,2023,5,7.2
+United States,Health care and social assistance,Job openings,2023,6,7.6
+United States,Health care and social assistance,Job openings,2023,7,7.6
+United States,Health care and social assistance,Job openings,2023,8,8.1
+United States,Health care and social assistance,Job openings,2023,9,7.6
+United States,Health care and social assistance,Job openings,2023,10,7.1
+United States,Health care and social assistance,Job openings,2023,11,7.3
+United States,Health care and social assistance,Job openings,2023,12,7.7
+United States,Health care and social assistance,Job openings,2024,1,7.7
+United States,Health care and social assistance,Job openings,2024,2,7.4
+United States,Health care and social assistance,Job openings,2024,3,7.1
+United States,Health care and social assistance,Job openings,2024,4,6.3
+United States,Health care and social assistance,Job openings,2024,5,6.8
+United States,Health care and social assistance,Job openings,2024,6,6.7
+United States,Health care and social assistance,Job openings,2024,7,6.3
+United States,Health care and social assistance,Job openings,2024,8,6.3
+United States,Health care and social assistance,Job openings,2024,9,5.4
+United States,Health care and social assistance,Job openings,2024,10,6.1
+United States,Health care and social assistance,Job openings,2024,11,6.2
+United States,Health care and social assistance,Job openings,2024,12,5.8
+United States,Health care and social assistance,Job openings,2025,1,6.0
+United States,Health care and social assistance,Job openings,2025,2,6.0
+United States,Health care and social assistance,Job openings,2025,3,5.4
+United States,Health care and social assistance,Job openings,2025,4,6.2
+United States,Health care and social assistance,Job openings,2025,5,6.5
+United States,Health care and social assistance,Job openings,2025,6,5.9
+United States,Health care and social assistance,Job openings,2025,7,5.3
+United States,Health care and social assistance,Job openings,2025,8,5.5
+United States,Health care and social assistance,Job openings,2025,9,5.7
+United States,Health care and social assistance,Job openings,2025,10,5.4
+United States,Health care and social assistance,Job openings,2025,11,5.5
+United States,Health care and social assistance,Job openings,2025,12,5.1
+United States,Health care and social assistance,Job openings,2026,1,5.3
+United States,Health care and social assistance,Job openings,2026,2,5.1
+United States,Health care and social assistance,Job openings,2026,3,5.5
+United States,Health care and social assistance,Job openings,2026,4,6.1
+United States,Health care and social assistance,Job openings,2026,5,5.9
+United States,Health care and social assistance,Job openings,2026,6,5.5
+United States,Health care and social assistance,Job openings,2026,7,5.8
+United States,Health care and social assistance,Job openings,2026,8,5.9
+United States,Health care and social assistance,Job openings,2026,9,5.7
+United States,Health care and social assistance,Job openings,2026,10,6.0
+United States,Health care and social assistance,Quits,2020,1,2.1
+United States,Health care and social assistance,Quits,2020,2,2.2
+United States,Health care and social assistance,Quits,2020,3,2.0
+United States,Health care and social assistance,Quits,2020,4,1.8
+United States,Health care and social assistance,Quits,2020,5,1.7
+United States,Health care and social assistance,Quits,2020,6,2.1
+United States,Health care and social assistance,Quits,2020,7,2.2
+United States,Health care and social assistance,Quits,2020,8,2.0
+United States,Health care and social assistance,Quits,2020,9,2.1
+United States,Health care and social assistance,Quits,2020,10,2.3
+United States,Health care and social assistance,Quits,2020,11,1.9
+United States,Health care and social assistance,Quits,2020,12,2.1
+United States,Health care and social assistance,Quits,2021,1,2.2
+United States,Health care and social assistance,Quits,2021,2,2.1
+United States,Health care and social assistance,Quits,2021,3,2.4
+United States,Health care and social assistance,Quits,2021,4,2.3
+United States,Health care and social assistance,Quits,2021,5,2.4
+United States,Health care and social assistance,Quits,2021,6,2.5
+United States,Health care and social assistance,Quits,2021,7,2.7
+United States,Health care and social assistance,Quits,2021,8,2.7
+United States,Health care and social assistance,Quits,2021,9,2.9
+United States,Health care and social assistance,Quits,2021,10,2.7
+United States,Health care and social assistance,Quits,2021,11,2.9
+United States,Health care and social assistance,Quits,2021,12,2.6
+United States,Health care and social assistance,Quits,2022,1,2.8
+United States,Health care and social assistance,Quits,2022,2,2.8
+United States,Health care and social assistance,Quits,2022,3,2.5
+United States,Health care and social assistance,Quits,2022,4,2.6
+United States,Health care and social assistance,Quits,2022,5,2.6
+United States,Health care and social assistance,Quits,2022,6,2.5
+United States,Health care and social assistance,Quits,2022,7,2.4
+United States,Health care and social assistance,Quits,2022,8,2.6
+United States,Health care and social assistance,Quits,2022,9,2.5
+United States,Health care and social assistance,Quits,2022,10,2.5
+United States,Health care and social assistance,Quits,2022,11,2.8
+United States,Health care and social assistance,Quits,2022,12,2.8
+United States,Health care and social assistance,Quits,2023,1,2.7
+United States,Health care and social assistance,Quits,2023,2,2.6
+United States,Health care and social assistance,Quits,2023,3,2.5
+United States,Health care and social assistance,Quits,2023,4,2.2
+United States,Health care and social assistance,Quits,2023,5,2.8
+United States,Health care and social assistance,Quits,2023,6,2.5
+United States,Health care and social assistance,Quits,2023,7,2.1
+United States,Health care and social assistance,Quits,2023,8,2.3
+United States,Health care and social assistance,Quits,2023,9,2.2
+United States,Health care and social assistance,Quits,2023,10,2.3
+United States,Health care and social assistance,Quits,2023,11,2.5
+United States,Health care and social assistance,Quits,2023,12,2.1
+United States,Health care and social assistance,Quits,2024,1,2.2
+United States,Health care and social assistance,Quits,2024,2,2.3
+United States,Health care and social assistance,Quits,2024,3,2.2
+United States,Health care and social assistance,Quits,2024,4,2.4
+United States,Health care and social assistance,Quits,2024,5,2.4
+United States,Health care and social assistance,Quits,2024,6,2.1
+United States,Health care and social assistance,Quits,2024,7,2.5
+United States,Health care and social assistance,Quits,2024,8,2.1
+United States,Health care and social assistance,Quits,2024,9,2.0
+United States,Health care and social assistance,Quits,2024,10,2.1
+United States,Health care and social assistance,Quits,2024,11,2.0
+United States,Health care and social assistance,Quits,2024,12,2.0
+United States,Health care and social assistance,Quits,2025,1,2.1
+United States,Health care and social assistance,Quits,2025,2,1.9
+United States,Health care and social assistance,Quits,2025,3,2.1
+United States,Health care and social assistance,Quits,2025,4,2.1
+United States,Health care and social assistance,Quits,2025,5,2.0
+United States,Health care and social assistance,Quits,2025,6,2.0
+United States,Health care and social assistance,Quits,2025,7,1.8
+United States,Health care and social assistance,Quits,2025,8,2.2
+United States,Health care and social assistance,Quits,2025,9,2.2
+United States,Health care and social assistance,Quits,2025,10,1.9
+United States,Health care and social assistance,Quits,2025,11,1.9
+United States,Health care and social assistance,Quits,2025,12,2.0
+United States,Health care and social assistance,Quits,2026,1,1.8
+United States,Health care and social assistance,Quits,2026,2,1.8
+United States,Health care and social assistance,Quits,2026,3,2.0
+United States,Health care and social assistance,Quits,2026,4,1.9
+United States,Health care and social assistance,Quits,2026,5,1.8
+United States,Health care and social assistance,Quits,2026,6,1.9
+United States,Health care and social assistance,Quits,2026,7,2.0
+United States,Health care and social assistance,Quits,2026,8,1.9
+United States,Health care and social assistance,Quits,2026,9,2.1
+United States,Health care and social assistance,Quits,2026,10,1.9
+United States,Health care and social assistance,Total separations,2020,1,3.0
+United States,Health care and social assistance,Total separations,2020,2,3.1
+United States,Health care and social assistance,Total separations,2020,3,8.2
+United States,Health care and social assistance,Total separations,2020,4,6.4
+United States,Health care and social assistance,Total separations,2020,5,3.1
+United States,Health care and social assistance,Total separations,2020,6,3.3
+United States,Health care and social assistance,Total separations,2020,7,3.1
+United States,Health care and social assistance,Total separations,2020,8,3.0
+United States,Health care and social assistance,Total separations,2020,9,2.9
+United States,Health care and social assistance,Total separations,2020,10,3.0
+United States,Health care and social assistance,Total separations,2020,11,2.9
+United States,Health care and social assistance,Total separations,2020,12,2.9
+United States,Health care and social assistance,Total separations,2021,1,3.1
+United States,Health care and social assistance,Total separations,2021,2,3.0
+United States,Health care and social assistance,Total separations,2021,3,3.1
+United States,Health care and social assistance,Total separations,2021,4,3.0
+United States,Health care and social assistance,Total separations,2021,5,3.2
+United States,Health care and social assistance,Total separations,2021,6,3.3
+United States,Health care and social assistance,Total separations,2021,7,3.2
+United States,Health care and social assistance,Total separations,2021,8,3.3
+United States,Health care and social assistance,Total separations,2021,9,3.7
+United States,Health care and social assistance,Total separations,2021,10,3.4
+United States,Health care and social assistance,Total separations,2021,11,3.7
+United States,Health care and social assistance,Total separations,2021,12,3.6
+United States,Health care and social assistance,Total separations,2022,1,3.6
+United States,Health care and social assistance,Total separations,2022,2,3.4
+United States,Health care and social assistance,Total separations,2022,3,3.3
+United States,Health care and social assistance,Total separations,2022,4,3.4
+United States,Health care and social assistance,Total separations,2022,5,3.5
+United States,Health care and social assistance,Total separations,2022,6,3.3
+United States,Health care and social assistance,Total separations,2022,7,3.3
+United States,Health care and social assistance,Total separations,2022,8,3.3
+United States,Health care and social assistance,Total separations,2022,9,3.2
+United States,Health care and social assistance,Total separations,2022,10,3.0
+United States,Health care and social assistance,Total separations,2022,11,3.4
+United States,Health care and social assistance,Total separations,2022,12,3.5
+United States,Health care and social assistance,Total separations,2023,1,3.4
+United States,Health care and social assistance,Total separations,2023,2,3.3
+United States,Health care and social assistance,Total separations,2023,3,3.4
+United States,Health care and social assistance,Total separations,2023,4,3.0
+United States,Health care and social assistance,Total separations,2023,5,3.7
+United States,Health care and social assistance,Total separations,2023,6,3.5
+United States,Health care and social assistance,Total separations,2023,7,3.1
+United States,Health care and social assistance,Total separations,2023,8,3.4
+United States,Health care and social assistance,Total separations,2023,9,3.0
+United States,Health care and social assistance,Total separations,2023,10,3.3
+United States,Health care and social assistance,Total separations,2023,11,3.4
+United States,Health care and social assistance,Total separations,2023,12,3.0
+United States,Health care and social assistance,Total separations,2024,1,3.0
+United States,Health care and social assistance,Total separations,2024,2,3.1
+United States,Health care and social assistance,Total separations,2024,3,3.0
+United States,Health care and social assistance,Total separations,2024,4,3.3
+United States,Health care and social assistance,Total separations,2024,5,3.2
+United States,Health care and social assistance,Total separations,2024,6,2.8
+United States,Health care and social assistance,Total separations,2024,7,3.3
+United States,Health care and social assistance,Total separations,2024,8,2.9
+United States,Health care and social assistance,Total separations,2024,9,2.8
+United States,Health care and social assistance,Total separations,2024,10,3.0
+United States,Health care and social assistance,Total separations,2024,11,2.9
+United States,Health care and social assistance,Total separations,2024,12,2.9
+United States,Health care and social assistance,Total separations,2025,1,2.9
+United States,Health care and social assistance,Total separations,2025,2,2.9
+United States,Health care and social assistance,Total separations,2025,3,2.8
+United States,Health care and social assistance,Total separations,2025,4,3.0
+United States,Health care and social assistance,Total separations,2025,5,2.7
+United States,Health care and social assistance,Total separations,2025,6,2.8
+United States,Health care and social assistance,Total separations,2025,7,2.6
+United States,Health care and social assistance,Total separations,2025,8,2.9
+United States,Health care and social assistance,Total separations,2025,9,3.1
+United States,Health care and social assistance,Total separations,2025,10,3.0
+United States,Health care and social assistance,Total separations,2025,11,2.6
+United States,Health care and social assistance,Total separations,2025,12,2.9
+United States,Health care and social assistance,Total separations,2026,1,2.6
+United States,Health care and social assistance,Total separations,2026,2,2.6
+United States,Health care and social assistance,Total separations,2026,3,2.7
+United States,Health care and social assistance,Total separations,2026,4,2.6
+United States,Health care and social assistance,Total separations,2026,5,2.7
+United States,Health care and social assistance,Total separations,2026,6,2.8
+United States,Health care and social assistance,Total separations,2026,7,2.9
+United States,Health care and social assistance,Total separations,2026,8,3.0
+United States,Health care and social assistance,Total separations,2026,9,2.9
+United States,Health care and social assistance,Total separations,2026,10,2.5
+Virginia,All industries,Job openings,2020,1,5.0
+Virginia,All industries,Job openings,2020,2,5.0
+Virginia,All industries,Job openings,2020,3,4.8
+Virginia,All industries,Job openings,2020,4,4.2
+Virginia,All industries,Job openings,2020,5,4.3
+Virginia,All industries,Job openings,2020,6,4.9
+Virginia,All industries,Job openings,2020,7,4.8
+Virginia,All industries,Job openings,2020,8,5.4
+Virginia,All industries,Job openings,2020,9,4.6
+Virginia,All industries,Job openings,2020,10,5.1
+Virginia,All industries,Job openings,2020,11,5.0
+Virginia,All industries,Job openings,2020,12,5.2
+Virginia,All industries,Job openings,2021,1,5.0
+Virginia,All industries,Job openings,2021,2,6.4
+Virginia,All industries,Job openings,2021,3,5.7
+Virginia,All industries,Job openings,2021,4,6.5
+Virginia,All industries,Job openings,2021,5,6.7
+Virginia,All industries,Job openings,2021,6,6.4
+Virginia,All industries,Job openings,2021,7,7.0
+Virginia,All industries,Job openings,2021,8,6.9
+Virginia,All industries,Job openings,2021,9,7.7
+Virginia,All industries,Job openings,2021,10,6.6
+Virginia,All industries,Job openings,2021,11,7.1
+Virginia,All industries,Job openings,2021,12,6.8
+Virginia,All industries,Job openings,2022,1,6.8
+Virginia,All industries,Job openings,2022,2,7.0
+Virginia,All industries,Job openings,2022,3,7.6
+Virginia,All industries,Job openings,2022,4,7.3
+Virginia,All industries,Job openings,2022,5,7.0
+Virginia,All industries,Job openings,2022,6,7.3
+Virginia,All industries,Job openings,2022,7,7.6
+Virginia,All industries,Job openings,2022,8,7.0
+Virginia,All industries,Job openings,2022,9,7.6
+Virginia,All industries,Job openings,2022,10,7.8
+Virginia,All industries,Job openings,2022,11,7.4
+Virginia,All industries,Job openings,2022,12,7.7
+Virginia,All industries,Job openings,2023,1,7.7
+Virginia,All industries,Job openings,2023,2,7.7
+Virginia,All industries,Job openings,2023,3,7.6
+Virginia,All industries,Job openings,2023,4,6.2
+Virginia,All industries,Job openings,2023,5,6.7
+Virginia,All industries,Job openings,2023,6,6.2
+Virginia,All industries,Job openings,2023,7,5.3
+Virginia,All industries,Job openings,2023,8,5.8
+Virginia,All industries,Job openings,2023,9,5.8
+Virginia,All industries,Job openings,2023,10,5.5
+Virginia,All industries,Job openings,2023,11,5.9
+Virginia,All industries,Job openings,2023,12,5.9
+Virginia,All industries,Job openings,2024,1,5.8
+Virginia,All industries,Job openings,2024,2,6.1
+Virginia,All industries,Job openings,2024,3,5.8
+Virginia,All industries,Job openings,2024,4,5.7
+Virginia,All industries,Job openings,2024,5,5.4
+Virginia,All industries,Job openings,2024,6,4.7
+Virginia,All industries,Job openings,2024,7,5.4
+Virginia,All industries,Job openings,2024,8,5.7
+Virginia,All industries,Job openings,2024,9,5.3
+Virginia,All industries,Job openings,2024,10,5.6
+Virginia,All industries,Job openings,2024,11,5.4
+Virginia,All industries,Job openings,2024,12,5.1
+Virginia,All industries,Job openings,2025,1,5.4
+Virginia,All industries,Job openings,2025,2,4.6
+Virginia,All industries,Job openings,2025,3,4.7
+Virginia,All industries,Job openings,2025,4,4.3
+Virginia,All industries,Job openings,2025,5,4.9
+Virginia,All industries,Job openings,2025,6,4.9
+Virginia,All industries,Job openings,2025,7,4.8
+Virginia,All industries,Job openings,2025,8,4.8
+Virginia,All industries,Job openings,2025,9,4.9
+Virginia,All industries,Job openings,2025,10,5.1
+Virginia,All industries,Job openings,2025,11,4.9
+Virginia,All industries,Job openings,2025,12,4.8
+Virginia,All industries,Quits,2020,1,2.5
+Virginia,All industries,Quits,2020,2,2.1
+Virginia,All industries,Quits,2020,3,1.9
+Virginia,All industries,Quits,2020,4,1.5
+Virginia,All industries,Quits,2020,5,1.5
+Virginia,All industries,Quits,2020,6,1.7
+Virginia,All industries,Quits,2020,7,1.9
+Virginia,All industries,Quits,2020,8,1.8
+Virginia,All industries,Quits,2020,9,2.1
+Virginia,All industries,Quits,2020,10,2.3
+Virginia,All industries,Quits,2020,11,2.5
+Virginia,All industries,Quits,2020,12,2.2
+Virginia,All industries,Quits,2021,1,2.2
+Virginia,All industries,Quits,2021,2,2.3
+Virginia,All industries,Quits,2021,3,2.4
+Virginia,All industries,Quits,2021,4,3.0
+Virginia,All industries,Quits,2021,5,2.5
+Virginia,All industries,Quits,2021,6,2.7
+Virginia,All industries,Quits,2021,7,2.4
+Virginia,All industries,Quits,2021,8,2.7
+Virginia,All industries,Quits,2021,9,2.8
+Virginia,All industries,Quits,2021,10,2.4
+Virginia,All industries,Quits,2021,11,2.4
+Virginia,All industries,Quits,2021,12,3.0
+Virginia,All industries,Quits,2022,1,2.9
+Virginia,All industries,Quits,2022,2,2.3
+Virginia,All industries,Quits,2022,3,2.4
+Virginia,All industries,Quits,2022,4,2.9
+Virginia,All industries,Quits,2022,5,2.4
+Virginia,All industries,Quits,2022,6,2.7
+Virginia,All industries,Quits,2022,7,2.7
+Virginia,All industries,Quits,2022,8,2.6
+Virginia,All industries,Quits,2022,9,2.8
+Virginia,All industries,Quits,2022,10,3.0
+Virginia,All industries,Quits,2022,11,2.8
+Virginia,All industries,Quits,2022,12,2.7
+Virginia,All industries,Quits,2023,1,2.2
+Virginia,All industries,Quits,2023,2,2.8
+Virginia,All industries,Quits,2023,3,3.2
+Virginia,All industries,Quits,2023,4,2.3
+Virginia,All industries,Quits,2023,5,3.1
+Virginia,All industries,Quits,2023,6,2.7
+Virginia,All industries,Quits,2023,7,2.6
+Virginia,All industries,Quits,2023,8,2.7
+Virginia,All industries,Quits,2023,9,2.4
+Virginia,All industries,Quits,2023,10,2.3
+Virginia,All industries,Quits,2023,11,2.3
+Virginia,All industries,Quits,2023,12,2.3
+Virginia,All industries,Quits,2024,1,2.4
+Virginia,All industries,Quits,2024,2,2.0
+Virginia,All industries,Quits,2024,3,2.1
+Virginia,All industries,Quits,2024,4,1.9
+Virginia,All industries,Quits,2024,5,2.3
+Virginia,All industries,Quits,2024,6,1.9
+Virginia,All industries,Quits,2024,7,2.3
+Virginia,All industries,Quits,2024,8,2.0
+Virginia,All industries,Quits,2024,9,1.9
+Virginia,All industries,Quits,2024,10,2.1
+Virginia,All industries,Quits,2024,11,2.0
+Virginia,All industries,Quits,2024,12,2.0
+Virginia,All industries,Quits,2025,1,1.8
+Virginia,All industries,Quits,2025,2,2.3
+Virginia,All industries,Quits,2025,3,2.6
+Virginia,All industries,Quits,2025,4,1.8
+Virginia,All industries,Quits,2025,5,2.3
+Virginia,All industries,Quits,2025,6,1.9
+Virginia,All industries,Quits,2025,7,1.8
+Virginia,All industries,Quits,2025,8,2.2
+Virginia,All industries,Quits,2025,9,2.1
+Virginia,All industries,Quits,2025,10,1.7
+Virginia,All industries,Quits,2025,11,2.1
+Virginia,All industries,Quits,2025,12,2.0
+Virginia,All industries,Total separations,2020,1,3.6
+Virginia,All industries,Total separations,2020,2,3.2
+Virginia,All industries,Total separations,2020,3,9.2
+Virginia,All industries,Total separations,2020,4,6.8
+Virginia,All industries,Total separations,2020,5,3.7
+Virginia,All industries,Total separations,2020,6,3.3
+Virginia,All industries,Total separations,2020,7,3.3
+Virginia,All industries,Total separations,2020,8,2.9
+Virginia,All industries,Total separations,2020,9,3.0
+Virginia,All industries,Total separations,2020,10,4.1
+Virginia,All industries,Total separations,2020,11,4.0
+Virginia,All industries,Total separations,2020,12,3.4
+Virginia,All industries,Total separations,2021,1,3.2
+Virginia,All industries,Total separations,2021,2,3.4
+Virginia,All industries,Total separations,2021,3,3.7
+Virginia,All industries,Total separations,2021,4,4.1
+Virginia,All industries,Total separations,2021,5,3.8
+Virginia,All industries,Total separations,2021,6,4.1
+Virginia,All industries,Total separations,2021,7,3.5
+Virginia,All industries,Total separations,2021,8,3.9
+Virginia,All industries,Total separations,2021,9,3.7
+Virginia,All industries,Total separations,2021,10,3.3
+Virginia,All industries,Total separations,2021,11,3.3
+Virginia,All industries,Total separations,2021,12,4.1
+Virginia,All industries,Total separations,2022,1,4.1
+Virginia,All industries,Total separations,2022,2,4.2
+Virginia,All industries,Total separations,2022,3,3.7
+Virginia,All industries,Total separations,2022,4,3.9
+Virginia,All industries,Total separations,2022,5,3.6
+Virginia,All industries,Total separations,2022,6,3.6
+Virginia,All industries,Total separations,2022,7,3.8
+Virginia,All industries,Total separations,2022,8,3.9
+Virginia,All industries,Total separations,2022,9,3.9
+Virginia,All industries,Total separations,2022,10,4.1
+Virginia,All industries,Total separations,2022,11,4.0
+Virginia,All industries,Total separations,2022,12,3.9
+Virginia,All industries,Total separations,2023,1,3.9
+Virginia,All industries,Total separations,2023,2,3.7
+Virginia,All industries,Total separations,2023,3,4.5
+Virginia,All industries,Total separations,2023,4,4.0
+Virginia,All industries,Total separations,2023,5,4.3
+Virginia,All industries,Total separations,2023,6,4.0
+Virginia,All industries,Total separations,2023,7,4.4
+Virginia,All industries,Total separations,2023,8,4.0
+Virginia,All industries,Total separations,2023,9,3.6
+Virginia,All industries,Total separations,2023,10,3.7
+Virginia,All industries,Total separations,2023,11,3.4
+Virginia,All industries,Total separations,2023,12,3.5
+Virginia,All industries,Total separations,2024,1,4.0
+Virginia,All industries,Total separations,2024,2,3.2
+Virginia,All industries,Total separations,2024,3,3.4
+Virginia,All industries,Total separations,2024,4,3.0
+Virginia,All industries,Total separations,2024,5,3.7
+Virginia,All industries,Total separations,2024,6,2.9
+Virginia,All industries,Total separations,2024,7,3.6
+Virginia,All industries,Total separations,2024,8,3.1
+Virginia,All industries,Total separations,2024,9,3.2
+Virginia,All industries,Total separations,2024,10,3.2
+Virginia,All industries,Total separations,2024,11,3.2
+Virginia,All industries,Total separations,2024,12,3.0
+Virginia,All industries,Total separations,2025,1,3.1
+Virginia,All industries,Total separations,2025,2,3.5
+Virginia,All industries,Total separations,2025,3,3.5
+Virginia,All industries,Total separations,2025,4,3.8
+Virginia,All industries,Total separations,2025,5,3.4
+Virginia,All industries,Total separations,2025,6,3.0
+Virginia,All industries,Total separations,2025,7,3.2
+Virginia,All industries,Total separations,2025,8,3.4
+Virginia,All industries,Total separations,2025,9,3.5
+Virginia,All industries,Total separations,2025,10,2.9
+Virginia,All industries,Total separations,2025,11,3.6
+Virginia,All industries,Total separations,2025,12,3.3

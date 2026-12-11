@@ -1,41 +1,41 @@
-soc,occupation,area,year,employment,annual_mean_wage,annual_median_wage
-29-1141,Registered nurses,Virginia,2025,77490.0,93850.0,93600.0
-29-1141,Registered nurses,United States,2025,3379720.0,101420.0,97550.0
-29-2061,Licensed practical nurses,Virginia,2025,15550.0,66300.0,64920.0
-29-2061,Licensed practical nurses,United States,2025,648410.0,67050.0,64400.0
-31-1131,Nursing assistants,Virginia,2025,40580.0,42160.0,43200.0
-31-1131,Nursing assistants,United States,2025,1448910.0,42700.0,42260.0
-31-1120,Home health and personal care aides,Virginia,2025,70070.0,32640.0,30300.0
-31-1120,Home health and personal care aides,United States,2025,4305810.0,36120.0,35800.0
-29-1171,Nurse practitioners,Virginia,2025,7110.0,129060.0,127810.0
-29-1171,Nurse practitioners,United States,2025,323040.0,137300.0,132300.0
-29-1071,Physician assistants,Virginia,2025,4340.0,142630.0,135940.0
-29-1071,Physician assistants,United States,2025,162150.0,141280.0,135880.0
-29-1215,Family medicine physicians,Virginia,2025,2930.0,252590.0,222630.0
-29-1215,Family medicine physicians,United States,2025,107510.0,255820.0,244180.0
-29-1223,Psychiatrists,Virginia,2025,370.0,272960.0,295010.0
-29-1223,Psychiatrists,United States,2025,27980.0,269940.0,281870.0
-19-3033,Clinical and counseling psychologists,Virginia,2025,2140.0,98460.0,86520.0
-19-3033,Clinical and counseling psychologists,United States,2025,75990.0,112750.0,100580.0
-21-1018,Substance abuse and mental health counselors,Virginia,2025,17940.0,65430.0,59880.0
-21-1018,Substance abuse and mental health counselors,United States,2025,491930.0,64440.0,59350.0
-21-1022,Healthcare social workers,Virginia,2025,3070.0,69390.0,66550.0
-21-1022,Healthcare social workers,United States,2025,187630.0,71790.0,67880.0
-29-1021,General dentists,Virginia,2025,4140.0,197820.0,197110.0
-29-1021,General dentists,United States,2025,124390.0,191350.0,170950.0
-29-1292,Dental hygienists,Virginia,2025,3770.0,105120.0,102950.0
-29-1292,Dental hygienists,United States,2025,222740.0,98990.0,98100.0
-31-9091,Dental assistants,Virginia,2025,10760.0,47490.0,46670.0
-31-9091,Dental assistants,United States,2025,387790.0,50200.0,48070.0
-29-1051,Pharmacists,Virginia,2025,7980.0,141990.0,144060.0
-29-1051,Pharmacists,United States,2025,321970.0,140920.0,140910.0
-29-2052,Pharmacy technicians,Virginia,2025,10720.0,45330.0,44610.0
-29-2052,Pharmacy technicians,United States,2025,471680.0,46620.0,45750.0
-29-1123,Physical therapists,Virginia,2025,7630.0,104070.0,101450.0
-29-1123,Physical therapists,United States,2025,267330.0,105280.0,102760.0
-29-1126,Respiratory therapists,Virginia,2025,3340.0,87310.0,82910.0
-29-1126,Respiratory therapists,United States,2025,139790.0,87300.0,82280.0
-29-2042,Emergency medical technicians,Virginia,2025,4490.0,46370.0,45420.0
-29-2042,Emergency medical technicians,United States,2025,180510.0,46830.0,44470.0
-31-9092,Medical assistants,Virginia,2025,16650.0,44050.0,44740.0
-31-9092,Medical assistants,United States,2025,817870.0,46120.0,45690.0
+soc,occupation,area,year,employment,annual_mean_wage,p10,p25,annual_median_wage,p75,p90,location_quotient
+29-1141,Registered nurses,Virginia,2025,77490.0,93850.0,67830.0,80090.0,93600.0,103030.0,125580.0,0.87
+29-1141,Registered nurses,United States,2025,3379720.0,101420.0,,,97550.0,,,
+29-2061,Licensed practical nurses,Virginia,2025,15550.0,66300.0,50580.0,59610.0,64920.0,74540.0,79170.0,0.91
+29-2061,Licensed practical nurses,United States,2025,648410.0,67050.0,,,64400.0,,,
+31-1131,Nursing assistants,Virginia,2025,40580.0,42160.0,31560.0,37020.0,43200.0,46930.0,50980.0,1.06
+31-1131,Nursing assistants,United States,2025,1448910.0,42700.0,,,42260.0,,,
+31-1120,Home health and personal care aides,Virginia,2025,70070.0,32640.0,26980.0,28420.0,30300.0,35860.0,40650.0,0.62
+31-1120,Home health and personal care aides,United States,2025,4305810.0,36120.0,,,35800.0,,,
+29-1171,Nurse practitioners,Virginia,2025,7110.0,129060.0,99990.0,109180.0,127810.0,139500.0,161470.0,0.83
+29-1171,Nurse practitioners,United States,2025,323040.0,137300.0,,,132300.0,,,
+29-1071,Physician assistants,Virginia,2025,4340.0,142630.0,98330.0,120580.0,135940.0,162790.0,213010.0,1.01
+29-1071,Physician assistants,United States,2025,162150.0,141280.0,,,135880.0,,,
+29-1215,Family medicine physicians,Virginia,2025,2930.0,252590.0,103720.0,173660.0,222630.0,281510.0,443010.0,1.03
+29-1215,Family medicine physicians,United States,2025,107510.0,255820.0,,,244180.0,,,
+29-1223,Psychiatrists,Virginia,2025,370.0,272960.0,129440.0,215150.0,295010.0,322890.0,372180.0,0.5
+29-1223,Psychiatrists,United States,2025,27980.0,269940.0,,,281870.0,,,
+19-3033,Clinical and counseling psychologists,Virginia,2025,2140.0,98460.0,41990.0,61130.0,86520.0,110990.0,176080.0,1.07
+19-3033,Clinical and counseling psychologists,United States,2025,75990.0,112750.0,,,100580.0,,,
+21-1018,Substance abuse and mental health counselors,Virginia,2025,17940.0,65430.0,39730.0,47390.0,59880.0,77870.0,100040.0,1.38
+21-1018,Substance abuse and mental health counselors,United States,2025,491930.0,64440.0,,,59350.0,,,
+21-1022,Healthcare social workers,Virginia,2025,3070.0,69390.0,47530.0,60430.0,66550.0,78170.0,91060.0,0.62
+21-1022,Healthcare social workers,United States,2025,187630.0,71790.0,,,67880.0,,,
+29-1021,General dentists,Virginia,2025,4140.0,197820.0,105400.0,134870.0,197110.0,259530.0,321250.0,1.26
+29-1021,General dentists,United States,2025,124390.0,191350.0,,,170950.0,,,
+29-1292,Dental hygienists,Virginia,2025,3770.0,105120.0,86730.0,97630.0,102950.0,119690.0,125560.0,0.64
+29-1292,Dental hygienists,United States,2025,222740.0,98990.0,,,98100.0,,,
+31-9091,Dental assistants,Virginia,2025,10760.0,47490.0,37720.0,39160.0,46670.0,53040.0,58910.0,1.05
+31-9091,Dental assistants,United States,2025,387790.0,50200.0,,,48070.0,,,
+29-1051,Pharmacists,Virginia,2025,7980.0,141990.0,106800.0,128230.0,144060.0,161600.0,173550.0,0.94
+29-1051,Pharmacists,United States,2025,321970.0,140920.0,,,140910.0,,,
+29-2052,Pharmacy technicians,Virginia,2025,10720.0,45330.0,36260.0,37960.0,44610.0,49150.0,59030.0,0.86
+29-2052,Pharmacy technicians,United States,2025,471680.0,46620.0,,,45750.0,,,
+29-1123,Physical therapists,Virginia,2025,7630.0,104070.0,75720.0,84110.0,101450.0,118670.0,132860.0,1.08
+29-1123,Physical therapists,United States,2025,267330.0,105280.0,,,102760.0,,,
+29-1126,Respiratory therapists,Virginia,2025,3340.0,87310.0,65540.0,78820.0,82910.0,94770.0,106470.0,0.9
+29-1126,Respiratory therapists,United States,2025,139790.0,87300.0,,,82280.0,,,
+29-2042,Emergency medical technicians,Virginia,2025,4490.0,46370.0,36540.0,38620.0,45420.0,50390.0,59180.0,0.94
+29-2042,Emergency medical technicians,United States,2025,180510.0,46830.0,,,44470.0,,,
+31-9092,Medical assistants,Virginia,2025,16650.0,44050.0,37090.0,38840.0,44740.0,46570.0,52000.0,0.77
+31-9092,Medical assistants,United States,2025,817870.0,46120.0,,,45690.0,,,
