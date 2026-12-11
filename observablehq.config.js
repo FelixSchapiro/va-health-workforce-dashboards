@@ -10,6 +10,6 @@ export default {
     {name: "About the data", path: "/about"}
   ],
   toc: false,
-  footer: "Built from public data (HRSA, BLS, CMS, Census), refreshed nightly. Open source, no license cost. This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.",
+  footer: "A personal project, not an official Virginia government product. Built from public data (HRSA, BLS, CMS, Census), refreshed nightly. Open source, no license cost. This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.",
   search: true
 };
