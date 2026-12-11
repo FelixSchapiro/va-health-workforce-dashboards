@@ -1,45 +1,96 @@
 ---
 title: Overview
 style: style.css
+toc: false
 ---
 
 ```js
-import {DISCIPLINES, DISC_LABEL} from "./components/util.js";
+import {DISC_LABEL} from "./components/util.js";
 const summary = FileAttachment("data/hpsa_summary.csv").csv({typed: true});
+const oews = FileAttachment("data/oews.csv").csv({typed: true});
+const qwi = FileAttachment("data/qwi.csv").csv({typed: true});
+const qcew = FileAttachment("data/qcew.csv").csv({typed: true});
 const log = FileAttachment("data/refresh_log.json").json();
 ```
 
-# Virginia health workforce
-
-<p class="lede">Public workforce data for Virginia, gathered from federal sources and refreshed every night.</p>
-
 ```js
-const need = d3.rollup(summary, (v) => d3.sum(v, (d) => d.need), (d) => d.discipline);
-const areas = d3.rollup(summary, (v) => d3.sum(v, (d) => d.n), (d) => d.discipline);
+const f0 = d3.format(",.0f"), fPct = d3.format(".1%");
+// Shortage areas
+const needBy = d3.rollups(summary, (v) => d3.sum(v, (d) => d.need), (d) => d.discipline).map(([discipline, need]) => ({discipline: DISC_LABEL[discipline] ?? discipline, need}));
+const needTotal = d3.sum(needBy, (d) => d.need);
+const areaCount = d3.sum(summary, (d) => d.n);
+// Jobs and pay
+const usMed = new Map(oews.filter((d) => d.area === "United States").map((d) => [d.soc, d.annual_median_wage]));
+const gaps = oews.filter((d) => d.area === "Virginia" && d.annual_median_wage && usMed.get(d.soc))
+  .map((d) => ({occupation: d.occupation, gap: d.annual_median_wage / usMed.get(d.soc) - 1})).sort((a, b) => a.gap - b.gap);
+const below = gaps.filter((d) => d.gap < 0).length;
+// Careers and turnover
+const qt = qwi.filter((d) => d.age === "All ages" && d.turnover_rate != null).map((d) => ({...d, date: new Date(Date.UTC(d.year, (d.quarter - 1) * 3, 1))}));
+const nhSeries = qt.filter((d) => d.industry === "Nursing and residential care").sort((a, b) => a.date - b.date);
+const allSeries = qt.filter((d) => d.industry === "All industries");
+const lastQ = d3.max(nhSeries, (d) => d.date);
+const yr = (s) => d3.mean(s.filter((d) => lastQ && d.date > d3.utcMonth.offset(lastQ, -12)), (d) => d.turnover_rate);
+const nhRate = yr(nhSeries), allRate = yr(allSeries);
+// Health care employment
+const hc = qcew.filter((d) => String(d.industry_code) === "62").map((d) => ({...d, date: new Date(Date.UTC(d.year, (d.qtr - 1) * 3 + 2, 1))})).sort((a, b) => a.date - b.date);
+const hcLast = hc.at(-1), hcYearAgo = hcLast && hc.find((d) => d.year === hcLast.year - 1 && d.qtr === hcLast.qtr);
 ```
 
-<div class="grid grid-cols-3">
-  ${DISCIPLINES.map((d) => html`<a class="card" href="./shortages" style="text-decoration:none;color:inherit">
-    <h2>${DISC_LABEL[d]}</h2>
-    <div class="big">${d3.format(",.0f")(need.get(d) ?? 0)}</div>
-    <div class="sub">practitioners needed across ${areas.get(d) ?? 0} federal shortage areas</div>
-  </a>`)}
+```js
+const spark = (marks, opts = {}) => Plot.plot({width: 260, height: 64, margin: 2, marginBottom: 4, axis: null, ...opts, marks});
+function tile({href, eyebrow, title, question, stat, statNote, chart}) {
+  return html`<a class="tile card" href="${href}">
+    <div class="tile-eyebrow">${eyebrow}</div>
+    <h2 class="tile-title">${title}</h2>
+    <p class="tile-q">${question}</p>
+    <div class="tile-body">
+      <div><div class="big">${stat}</div><div class="sub">${statNote}</div></div>
+      <div class="tile-chart">${chart ?? ""}</div>
+    </div>
+    <div class="tile-go">Open dashboard →</div>
+  </a>`;
+}
+```
+
+<div class="hero">
+  <div class="hero-eyebrow">Virginia · public data · updated nightly</div>
+  <h1>Virginia health workforce</h1>
+  <p class="lede">Where the state is short of clinicians, what health workers earn as their careers grow, how often they leave, and whether the sector is still adding jobs. Pick a dashboard to start.</p>
 </div>
 
-## Dashboards
-
-<div class="grid grid-cols-2">
-  <a class="card" href="./shortages"><h2>Shortage areas</h2><p>Where Virginia is short of primary care, mental health and dental clinicians, and how much of the gap is rural. HRSA, daily.</p></a>
-  <a class="card" href="./jobs-pay"><h2>Jobs and pay</h2><p>Pay from entry level to most experienced, pay by region and who leaves each occupation, for 20 health occupations. BLS, yearly.</p></a>
-  <a class="card" href="./careers"><h2>Careers and turnover</h2><p>How pay and turnover change with age in hospitals, clinics and nursing homes, plus monthly quits. Census and BLS.</p></a>
-  <a class="card" href="./employment"><h2>Health care employment</h2><p>Jobs and weekly wages in hospitals, ambulatory care and nursing facilities, by quarter. BLS, quarterly.</p></a>
+<div class="tiles">
+${tile({
+  href: "./shortages", eyebrow: "HRSA · daily", title: "Shortage areas",
+  question: "Where is Virginia short of primary care, mental health and dental clinicians?",
+  stat: needTotal ? f0(needTotal) : "—", statNote: `clinicians needed across ${f0(areaCount)} federal shortage designations`,
+  chart: needBy.length ? spark([Plot.barX(needBy, Plot.stackX({x: "need", fill: "discipline"}))], {height: 22, color: {range: ["var(--theme-foreground-focus)", "#7aa6f5", "#c7d7f9"]}}) : null
+})}
+${tile({
+  href: "./jobs-pay", eyebrow: "BLS · yearly", title: "Jobs and pay",
+  question: "What do 20 health occupations pay, from entry level to most experienced, and where in Virginia?",
+  stat: gaps.length ? `${below} of ${gaps.length}` : "—", statNote: "occupations pay less in Virginia than the US median",
+  chart: gaps.length ? spark([Plot.barY(gaps, {x: "occupation", y: "gap", fill: (d) => d.gap < 0 ? "var(--theme-red)" : "var(--theme-foreground-focus)"}), Plot.ruleY([0], {stroke: "var(--theme-foreground-faint)"})], {x: {type: "band", domain: gaps.map((d) => d.occupation), padding: 0.2}}) : null
+})}
+${tile({
+  href: "./careers", eyebrow: "Census and BLS · quarterly and monthly", title: "Careers and turnover",
+  question: "How do pay and turnover change with age in hospitals, clinics and nursing homes?",
+  stat: nhRate ? fPct(nhRate) : "—", statNote: nhRate && allRate ? `of nursing home jobs turn over each quarter, versus ${fPct(allRate)} across all jobs` : "quarterly turnover in nursing and residential care",
+  chart: nhSeries.length ? spark([Plot.lineY(nhSeries, {x: "date", y: "turnover_rate", stroke: "var(--theme-foreground-focus)", strokeWidth: 2}), Plot.lineY(allSeries.sort((a, b) => a.date - b.date), {x: "date", y: "turnover_rate", stroke: "var(--theme-foreground-faint)", strokeWidth: 1.5})], {y: {zero: true}}) : null
+})}
+${tile({
+  href: "./employment", eyebrow: "BLS · quarterly", title: "Health care employment",
+  question: "Is Virginia's health care and social assistance workforce still growing?",
+  stat: hcLast ? f0(hcLast.employment) : "—", statNote: hcLast ? `private jobs in Q${hcLast.qtr} ${hcLast.year}${hcYearAgo ? `, ${d3.format("+.1%")(hcLast.employment / hcYearAgo.employment - 1)} from a year earlier` : ""}` : "",
+  chart: hc.length ? spark([Plot.areaY(hc, {x: "date", y: "employment", fill: "var(--theme-foreground-focus)", fillOpacity: 0.12}), Plot.lineY(hc, {x: "date", y: "employment", stroke: "var(--theme-foreground-focus)", strokeWidth: 2})], {y: {zero: false}}) : null
+})}
 </div>
 
 ```js
-const sources = [["hpsa", "Shortage areas"], ["oews", "Jobs and pay"], ["oews_metro", "Pay by region"], ["separations", "Occupation turnover"], ["qwi", "Career pay and turnover by age"], ["jolts", "Monthly quits and openings"], ["qcew", "Health care employment"]];
-display(Inputs.table(sources.map(([k, name]) => ({
-  Dashboard: name,
-  "Last refreshed": log[k]?.last_success ? new Date(log[k].last_success) : null,
-  Status: !log[k] ? "Waiting for first refresh" : log[k].error ? "Last attempt failed, showing last good copy" : "OK"
-})), {select: false, format: {"Last refreshed": (d) => d ? d.toLocaleDateString("en-US") : "—"}}));
+const sources = [["hpsa", "Shortage areas"], ["oews", "Pay and jobs"], ["oews_metro", "Pay by region"], ["qwi", "Pay and turnover by age"], ["jolts", "Quits and openings"], ["qcew", "Health care employment"]];
+const latest = d3.max(sources, ([k]) => log[k]?.last_success ? new Date(log[k].last_success) : null);
+display(html`<div class="fresh">
+  <span class="fresh-label">${latest ? `Last refreshed ${latest.toLocaleDateString("en-US", {month: "long", day: "numeric", year: "numeric"})}` : "Waiting for the first refresh"}</span>
+  ${sources.map(([k, name]) => html`<span class="pill ${!log[k]?.last_success ? "wait" : log[k].error ? "warn" : "ok"}" title="${!log[k]?.last_success ? "Waiting for first refresh" : log[k].error ? "Last attempt failed, showing the last good copy" : "Up to date"}">${name}</span>`)}
+  <a href="./about">About the data →</a>
+</div>`);
 ```

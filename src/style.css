@@ -10,3 +10,25 @@
 
 .ladder-key {display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; font-size: 12px; color: var(--theme-foreground-muted); margin: 0.6rem 0 0.4rem;}
 .ladder-key span {display: inline-flex; align-items: center; gap: 0.4rem;}
+
+/* Landing page */
+.hero {margin: 1rem 0 1.5rem; max-width: 760px;}
+.hero h1 {font-size: clamp(2rem, 4vw, 3rem); line-height: 1.05; margin: 0.25rem 0 0.75rem; max-width: none;}
+.hero-eyebrow, .tile-eyebrow {font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--theme-foreground-muted);}
+.tiles {display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 1rem; margin-bottom: 1.5rem;}
+a.tile {display: flex; flex-direction: column; gap: 0.5rem; margin: 0; text-decoration: none; color: inherit; transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s;}
+a.tile:hover, a.tile:focus-visible {border-color: var(--theme-foreground-focus); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.08);}
+.tile-title {font-size: 1.35rem; font-weight: 650; margin: 0;}
+.tile-q {margin: 0; color: var(--theme-foreground-muted); max-width: none;}
+.tile-body {display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-top: 0.5rem; flex-wrap: wrap;}
+.tile-body .sub {max-width: 24ch;}
+.tile-chart {flex: 0 1 260px; min-width: 160px;}
+.tile-chart svg {width: 100%; height: auto;}
+.tile-go {margin-top: auto; padding-top: 0.5rem; font-weight: 600; color: var(--theme-foreground-focus);}
+.fresh {display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.6rem; font-size: 0.85rem; color: var(--theme-foreground-muted);}
+.fresh-label {margin-right: 0.4rem;}
+.fresh a {margin-left: auto;}
+.pill {border: 1px solid var(--theme-foreground-faintest); border-radius: 999px; padding: 0.15rem 0.6rem 0.15rem 0.5rem; display: inline-flex; align-items: center; gap: 0.35rem;}
+.pill::before {content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--theme-green, #3ca951);}
+.pill.warn::before {background: var(--theme-red);}
+.pill.wait::before {background: var(--theme-foreground-faint);}
