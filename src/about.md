@@ -15,10 +15,6 @@ Every number here comes from a free public source that publishes on a schedule. 
 | Careers and turnover | BLS Job Openings and Labor Turnover Survey (API): quits, separations, openings | Monthly | No |
 | Health care employment | BLS Quarterly Census of Employment and Wages (CSV files) | Quarterly | No |
 
-## Why not VEDP data?
-
-The Virginia Economic Development Partnership's tools (CompareVA, the Virginia Office of Education Economics) mostly repackage these same BLS and Census sources, and they offer no file or API that can be refreshed automatically. Pulling from the original sources keeps the numbers the same and the refresh reliable.
-
 ## Planned next
 
 - **Nursing home staffing:** CMS staffing and turnover for every Virginia nursing home, once a source that allows automated downloads is in place.

@@ -59,27 +59,42 @@ const hasLadder = rows.some((d) => d.p10 != null);
 
 <div class="card">
   <h2>Pay from entry level to most experienced, in Virginia</h2>
-  <h3>The line runs from the lowest-paid tenth to the highest-paid tenth. The bar is the middle half, the dot is the Virginia median and the tick is the US median. Most people start near the left end and move right as they gain experience.</h3>
-  ${rows.length ? resize((width) => Plot.plot({
-    width, height: 30 * rows.length + 50, marginLeft: 270,
-    x: {label: "Yearly pay ($)", grid: true, tickFormat: "$~s"},
-    y: {label: null, domain: rows.map((d) => d.occupation)},
-    color: {domain: ["Virginia median", "US median"], range: ["var(--theme-foreground-focus)", "var(--theme-red)"], legend: true},
-    marks: [
-      hasLadder ? Plot.ruleY(rows, {y: "occupation", x1: "p10", x2: "p90", stroke: "var(--theme-foreground-faint)", strokeWidth: 2}) : null,
-      hasLadder ? Plot.barX(rows, {y: "occupation", x1: "p25", x2: "p75", fill: "var(--theme-foreground-focus)", fillOpacity: 0.25, insetTop: 7, insetBottom: 7}) : null,
-      Plot.tickX(rows, {y: "occupation", x: "usMedian", stroke: () => "US median", strokeWidth: 2, insetTop: 5, insetBottom: 5}),
-      Plot.dot(rows, {y: "occupation", x: "median", fill: () => "Virginia median", r: 5}),
-      Plot.tip(rows, Plot.pointerY({y: "occupation", x: "median", title: (d) => [
-        d.occupation,
-        `Bottom tenth: ${d.p10 ? fmt$(d.p10) : "not published"}`,
-        `Middle half: ${d.p25 ? fmt$(d.p25) : "—"} to ${d.p75 ? fmt$(d.p75) : "—"}`,
-        `Virginia median: ${d.median ? fmt$(d.median) : "—"}`,
-        `Top tenth: ${d.p90 ? fmt$(d.p90) : "not published (very high)"}`,
-        `US median: ${d.usMedian ? fmt$(d.usMedian) : "—"}`
-      ].join("\n")}))
-    ]
-  })) : empty()}
+  <h3>Each row runs from the lowest-paid tenth of workers to the highest-paid tenth. Most people start near the left end and move right as they gain experience. The pay scale doubles at each gridline, so low- and high-paid jobs are equally easy to read.</h3>
+  <div class="ladder-key">
+    <span><svg width="22" height="12"><line x1="1" x2="21" y1="6" y2="6" stroke="var(--theme-foreground-faint)" stroke-width="2"/></svg>Bottom to top tenth</span>
+    <span><svg width="22" height="12"><rect x="1" y="1" width="20" height="10" fill="var(--theme-foreground-focus)" fill-opacity="0.25"/></svg>Middle half</span>
+    <span><svg width="12" height="12"><circle cx="6" cy="6" r="5" fill="var(--theme-foreground-focus)"/></svg>Virginia median</span>
+    <span><svg width="8" height="14"><line x1="4" x2="4" y1="1" y2="13" stroke="var(--theme-red)" stroke-width="2.5"/></svg>US median</span>
+  </div>
+  ${rows.length ? resize((width) => {
+    const narrow = width < 640;
+    const lo = d3.min(rows, (d) => d.p10 ?? d.median ?? d.usMedian);
+    const hi = d3.max(rows, (d) => d.p90 ?? d.median ?? d.usMedian);
+    const domain = [lo * 0.92, hi * 1.06];
+    const steps = hi / lo > 6 ? [25e3, 50e3, 100e3, 200e3, 400e3, 800e3] : [20e3, 30e3, 40e3, 50e3, 60e3, 80e3, 100e3, 125e3, 150e3, 200e3, 250e3, 300e3, 400e3];
+    const ticks = steps.filter((t) => t >= domain[0] && t <= domain[1]);
+    return Plot.plot({
+      width, height: (narrow ? 46 : 32) * rows.length + 40,
+      marginLeft: narrow ? 8 : 260, marginRight: 24, marginTop: narrow ? 18 : 10,
+      x: {type: "log", domain, ticks, tickFormat: "$~s", grid: true, label: "Yearly pay ($) →", labelArrow: false},
+      y: {label: null, domain: rows.map((d) => d.occupation), axis: narrow ? null : "left"},
+      marks: [
+        narrow ? Plot.text(rows, {y: "occupation", text: "occupation", frameAnchor: "left", textAnchor: "start", dy: -15, fontSize: 12, fill: "currentColor"}) : null,
+        hasLadder ? Plot.ruleY(rows, {y: "occupation", x1: "p10", x2: "p90", stroke: "var(--theme-foreground-faint)", strokeWidth: 2}) : null,
+        hasLadder ? Plot.barX(rows, {y: "occupation", x1: "p25", x2: "p75", fill: "var(--theme-foreground-focus)", fillOpacity: 0.25, insetTop: narrow ? 14 : 8, insetBottom: narrow ? 14 : 8}) : null,
+        Plot.dot(rows, {y: "occupation", x: "median", fill: "var(--theme-foreground-focus)", r: 5}),
+        Plot.tickX(rows, {y: "occupation", x: "usMedian", stroke: "var(--theme-red)", strokeWidth: 2.5, insetTop: narrow ? 12 : 6, insetBottom: narrow ? 12 : 6}),
+        Plot.tip(rows, Plot.pointerY({y: "occupation", x: "median", title: (d) => [
+          d.occupation,
+          `Bottom tenth: ${d.p10 ? fmt$(d.p10) : "not published"}`,
+          `Middle half: ${d.p25 ? fmt$(d.p25) : "—"} to ${d.p75 ? fmt$(d.p75) : "—"}`,
+          `Virginia median: ${d.median ? fmt$(d.median) : "—"}`,
+          `Top tenth: ${d.p90 ? fmt$(d.p90) : "not published (very high)"}`,
+          `US median: ${d.usMedian ? fmt$(d.usMedian) : "—"}`
+        ].join("\n")}))
+      ]
+    });
+  }) : empty()}
 </div>
 
 ## One occupation up close

@@ -7,3 +7,6 @@
 .sub {color: var(--theme-foreground-muted); font-size: 0.85rem;}
 .empty {color: var(--theme-foreground-muted);}
 .lede {font-size: 1.1rem; max-width: 70ch;}
+
+.ladder-key {display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; font-size: 12px; color: var(--theme-foreground-muted); margin: 0.6rem 0 0.4rem;}
+.ladder-key span {display: inline-flex; align-items: center; gap: 0.4rem;}
