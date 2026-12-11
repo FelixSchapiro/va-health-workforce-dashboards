@@ -123,16 +123,17 @@ display(o ? html`<div class="grid grid-cols-4">
 <div class="card">
   <h2>${pick ?? "Occupation"}: median pay by region of Virginia</h2>
   <h3>The red line is the statewide median. Regions where BLS doesn't publish a figure are left out.</h3>
-  ${m.length ? resize((width) => Plot.plot({
-    width, height: 28 * m.length + 40, marginLeft: 300,
-    x: {label: "Median yearly pay ($)", grid: true, tickFormat: "$~s", nice: true},
-    y: {label: null, domain: m.map((d) => d.area)},
+  ${m.length ? resize((width) => { const narrow = width < 640; return Plot.plot({
+    width, height: (narrow ? 44 : 28) * m.length + 40, marginLeft: narrow ? 8 : 240, marginRight: 24, marginTop: narrow ? 18 : 10,
+    x: {label: "Median yearly pay ($)", grid: true, tickFormat: "$~s", nice: true, ticks: narrow ? 4 : undefined},
+    y: {label: null, domain: m.map((d) => d.area), axis: narrow ? null : "left"},
     marks: [
+      narrow ? Plot.text(m, {y: "area", text: "area", frameAnchor: "left", textAnchor: "start", dy: -14, fontSize: 12, fill: "currentColor"}) : null,
       o?.median ? Plot.ruleX([o.median], {stroke: "var(--theme-red)", strokeWidth: 2}) : null,
       o?.median ? Plot.link(m, {y1: "area", y2: "area", x1: () => o.median, x2: "annual_median_wage", stroke: "var(--theme-foreground-faint)"}) : null,
       Plot.dot(m, {y: "area", x: "annual_median_wage", fill: "var(--theme-foreground-focus)", r: 6, tip: {format: {x: "$,.0f"}}})
     ]
-  })) : empty("Pay by region arrives with the next refresh.")}
+  }); }) : empty("Pay by region arrives with the next refresh.")}
 </div>
 
 ## Who leaves each occupation
