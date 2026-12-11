@@ -25,7 +25,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install pandas requests
+      - run: pip install pandas requests openpyxl
 
       - name: Refresh public data (a failed source keeps its last good file)
         continue-on-error: true

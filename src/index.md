@@ -30,12 +30,13 @@ const areas = d3.rollup(summary, (v) => d3.sum(v, (d) => d.n), (d) => d.discipli
 
 <div class="grid grid-cols-2">
   <a class="card" href="./shortages"><h2>Shortage areas</h2><p>Where Virginia is short of primary care, mental health and dental clinicians, and how much of the gap is rural. HRSA, daily.</p></a>
-  <a class="card" href="./jobs-pay"><h2>Jobs and pay</h2><p>Employment and wages for 20 health occupations in Virginia compared with the US. BLS, yearly.</p></a>
+  <a class="card" href="./jobs-pay"><h2>Jobs and pay</h2><p>Pay from entry level to most experienced, pay by region and who leaves each occupation, for 20 health occupations. BLS, yearly.</p></a>
+  <a class="card" href="./careers"><h2>Careers and turnover</h2><p>How pay and turnover change with age in hospitals, clinics and nursing homes, plus monthly quits. Census and BLS.</p></a>
   <a class="card" href="./employment"><h2>Health care employment</h2><p>Jobs and weekly wages in hospitals, ambulatory care and nursing facilities, by quarter. BLS, quarterly.</p></a>
 </div>
 
 ```js
-const sources = [["hpsa", "Shortage areas"], ["oews", "Jobs and pay"], ["qcew", "Health care employment"]];
+const sources = [["hpsa", "Shortage areas"], ["oews", "Jobs and pay"], ["oews_metro", "Pay by region"], ["separations", "Occupation turnover"], ["qwi", "Career pay and turnover by age"], ["jolts", "Monthly quits and openings"], ["qcew", "Health care employment"]];
 display(Inputs.table(sources.map(([k, name]) => ({
   Dashboard: name,
   "Last refreshed": log[k]?.last_success ? new Date(log[k].last_success) : null,

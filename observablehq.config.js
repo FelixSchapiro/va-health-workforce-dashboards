@@ -5,6 +5,7 @@ export default {
   pages: [
     {name: "Shortage areas", path: "/shortages"},
     {name: "Jobs and pay", path: "/jobs-pay"},
+    {name: "Careers and turnover", path: "/careers"},
     {name: "Health care employment", path: "/employment"},
     {name: "About the data", path: "/about"}
   ],

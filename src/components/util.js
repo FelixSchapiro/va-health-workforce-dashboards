@@ -15,3 +15,17 @@ export function asOf(log, key) {
 export function empty(msg = "This data arrives with the first nightly refresh.") {
   return html`<div class="card empty">${msg}</div>`;
 }
+
+// Occupation groups used by the pay and turnover views.
+export const GROUPS = {
+  "29-1141": "Nursing", "29-2061": "Nursing", "31-1131": "Nursing", "31-1120": "Direct care and support",
+  "29-1171": "Physicians and advanced practice", "29-1071": "Physicians and advanced practice",
+  "29-1215": "Physicians and advanced practice", "29-1223": "Behavioral health",
+  "19-3033": "Behavioral health", "21-1018": "Behavioral health", "21-1022": "Behavioral health",
+  "29-1021": "Dental", "29-1292": "Dental", "31-9091": "Dental",
+  "29-1051": "Pharmacy", "29-2052": "Pharmacy", "29-1123": "Therapy and emergency care",
+  "29-1126": "Therapy and emergency care", "29-2042": "Therapy and emergency care",
+  "31-9092": "Direct care and support"
+};
+export const GROUP_LIST = ["All groups", ...new Set(Object.values(GROUPS))];
+export const AGES = ["14-18", "19-21", "22-24", "25-34", "35-44", "45-54", "55-64", "65+"];
