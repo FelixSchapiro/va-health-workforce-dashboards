@@ -38,14 +38,14 @@ const hcLast = hc.at(-1), hcYearAgo = hcLast && hc.find((d) => d.year === hcLast
 
 ```js
 const spark = (marks, opts = {}) => Plot.plot({width: 260, height: 64, margin: 2, marginBottom: 4, axis: null, ...opts, marks});
-function tile({href, eyebrow, title, question, stat, statNote, chart}) {
+function tile({href, eyebrow, title, question, stat, statNote, chart, caption}) {
   return html`<a class="tile card" href="${href}">
     <div class="tile-eyebrow">${eyebrow}</div>
     <h2 class="tile-title">${title}</h2>
     <p class="tile-q">${question}</p>
     <div class="tile-body">
       <div><div class="big">${stat}</div><div class="sub">${statNote}</div></div>
-      <div class="tile-chart">${chart ?? ""}</div>
+      <div class="tile-chart">${chart ?? ""}${chart && caption ? html`<div class="tile-cap">${caption}</div>` : ""}</div>
     </div>
     <div class="tile-go">Open dashboard →</div>
   </a>`;
@@ -63,25 +63,28 @@ ${tile({
   href: "./shortages", eyebrow: "HRSA · daily", title: "Shortage areas",
   question: "Where is Virginia short of primary care, mental health and dental clinicians?",
   stat: needTotal ? f0(needTotal) : "—", statNote: `clinicians needed across ${f0(areaCount)} federal shortage designations`,
-  chart: needBy.length ? spark([Plot.barX(needBy, Plot.stackX({x: "need", fill: "discipline"}))], {height: 22, color: {range: ["var(--theme-foreground-focus)", "#7aa6f5", "#c7d7f9"]}}) : null
+  chart: needBy.length ? spark([Plot.barX(needBy, {y: "discipline", x: "need", fill: "var(--theme-foreground-focus)", fillOpacity: 0.3}), Plot.text(needBy, {y: "discipline", x: 0, text: (d) => `${d.discipline}: ${f0(d.need)}`, textAnchor: "start", dx: 6, fontSize: 12, fill: "currentColor"})], {height: 72, y: {domain: needBy.sort((a, b) => b.need - a.need).map((d) => d.discipline), padding: 0.15}}) : null
 })}
 ${tile({
   href: "./jobs-pay", eyebrow: "BLS · yearly", title: "Jobs and pay",
   question: "What do 20 health occupations pay, from entry level to most experienced, and where in Virginia?",
   stat: gaps.length ? `${below} of ${gaps.length}` : "—", statNote: "occupations pay less in Virginia than the US median",
-  chart: gaps.length ? spark([Plot.barY(gaps, {x: "occupation", y: "gap", fill: (d) => d.gap < 0 ? "var(--theme-red)" : "var(--theme-foreground-focus)"}), Plot.ruleY([0], {stroke: "var(--theme-foreground-faint)"})], {x: {type: "band", domain: gaps.map((d) => d.occupation), padding: 0.2}}) : null
+  chart: gaps.length ? spark([Plot.barY(gaps, {x: "occupation", y: "gap", fill: (d) => d.gap < 0 ? "var(--theme-red)" : "var(--theme-foreground-focus)"}), Plot.ruleY([0], {stroke: "var(--theme-foreground-faint)"})], {x: {type: "band", domain: gaps.map((d) => d.occupation), padding: 0.2}}) : null,
+  caption: "One bar per occupation. Red pays less than the US."
 })}
 ${tile({
   href: "./careers", eyebrow: "Census and BLS · quarterly and monthly", title: "Careers and turnover",
   question: "How do pay and turnover change with age in hospitals, clinics and nursing homes?",
   stat: nhRate ? fPct(nhRate) : "—", statNote: nhRate && allRate ? `of nursing home jobs turn over each quarter, versus ${fPct(allRate)} across all jobs` : "quarterly turnover in nursing and residential care",
-  chart: nhSeries.length ? spark([Plot.lineY(nhSeries, {x: "date", y: "turnover_rate", stroke: "var(--theme-foreground-focus)", strokeWidth: 2}), Plot.lineY(allSeries.sort((a, b) => a.date - b.date), {x: "date", y: "turnover_rate", stroke: "var(--theme-foreground-faint)", strokeWidth: 1.5})], {y: {zero: true}}) : null
+  chart: nhSeries.length ? spark([Plot.lineY(nhSeries, {x: "date", y: "turnover_rate", stroke: "var(--theme-foreground-focus)", strokeWidth: 2}), Plot.lineY(allSeries.sort((a, b) => a.date - b.date), {x: "date", y: "turnover_rate", stroke: "var(--theme-foreground-faint)", strokeWidth: 1.5})], {y: {zero: true}}) : null,
+  caption: "Since 2020. Blue is nursing homes, gray is all jobs."
 })}
 ${tile({
   href: "./employment", eyebrow: "BLS · quarterly", title: "Health care employment",
   question: "Is Virginia's health care and social assistance workforce still growing?",
   stat: hcLast ? f0(hcLast.employment) : "—", statNote: hcLast ? `private jobs in Q${hcLast.qtr} ${hcLast.year}${hcYearAgo ? `, ${d3.format("+.1%")(hcLast.employment / hcYearAgo.employment - 1)} from a year earlier` : ""}` : "",
-  chart: hc.length ? spark([Plot.areaY(hc, {x: "date", y: "employment", fill: "var(--theme-foreground-focus)", fillOpacity: 0.12}), Plot.lineY(hc, {x: "date", y: "employment", stroke: "var(--theme-foreground-focus)", strokeWidth: 2})], {y: {zero: false}}) : null
+  chart: hc.length ? spark([Plot.areaY(hc, {x: "date", y: "employment", fill: "var(--theme-foreground-focus)", fillOpacity: 0.12}), Plot.lineY(hc, {x: "date", y: "employment", stroke: "var(--theme-foreground-focus)", strokeWidth: 2})], {y: {zero: false}}) : null,
+  caption: hc.length ? `Since ${hc[0].year}` : null
 })}
 </div>
 

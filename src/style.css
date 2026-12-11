@@ -18,7 +18,8 @@
 .tiles {display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 1rem; margin-bottom: 1.5rem;}
 a.tile {display: flex; flex-direction: column; gap: 0.5rem; margin: 0; text-decoration: none; color: inherit; transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s;}
 a.tile:hover, a.tile:focus-visible {border-color: var(--theme-foreground-focus); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.08);}
-.tile-title {font-size: 1.35rem; font-weight: 650; margin: 0;}
+.tile.card h2.tile-title {font-size: 1.4rem; font-weight: 650; line-height: 1.2; margin: 0;}
+.tile-cap {font-size: 0.72rem; color: var(--theme-foreground-muted); margin-top: 0.25rem;}
 .tile-q {margin: 0; color: var(--theme-foreground-muted); max-width: none;}
 .tile-body {display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-top: 0.5rem; flex-wrap: wrap;}
 .tile-body .sub {max-width: 24ch;}
