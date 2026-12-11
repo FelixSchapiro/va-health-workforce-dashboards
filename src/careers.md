@@ -40,7 +40,7 @@ if (q.length) display(chosenInput);
 ```
 
 ```js
-display(q.length ? html`<div class="grid grid-cols-2">
+if (q.length) display(html`<div class="grid grid-cols-2">
   <div class="card">
     <h2>Yearly pay by age</h2>
     <h3>Average earnings of workers who held the job all quarter, ${period}</h3>
@@ -83,7 +83,7 @@ display(q.length ? html`<div class="grid grid-cols-2">
       ]
     }))}
   </div>
-</div>` : "");
+</div>`);
 ```
 
 ## Quits and openings across the country
