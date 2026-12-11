@@ -90,7 +90,9 @@ const pick = view(Inputs.select(all.map((d) => d.occupation).sort(), {label: "Oc
 
 ```js
 const o = all.find((d) => d.occupation === pick);
-const m = metro.filter((d) => d.occupation === pick && d.annual_median_wage != null).sort((a, b) => b.annual_median_wage - a.annual_median_wage);
+const regionName = (n) => n.startsWith("Washington DC") ? "Northern Virginia (DC metro)" : n.replace("(nonmetro)", "(rural areas)");
+const m = metro.filter((d) => d.occupation === pick && d.annual_median_wage != null).map((d) => ({...d, area: regionName(d.area)})).sort((a, b) => b.annual_median_wage - a.annual_median_wage);
+const hi = m[0], lo = m[m.length - 1];
 ```
 
 ```js
@@ -98,20 +100,22 @@ display(o ? html`<div class="grid grid-cols-4">
   <div class="card"><h2>Median pay in Virginia</h2><div class="big">${o.median ? fmt$(o.median) : "—"}</div><div class="sub">${o.gap != null ? html`${fmtPct(o.gap)} compared with the US median of ${fmt$(o.usMedian)}` : ""}</div></div>
   <div class="card"><h2>Career pay range</h2><div class="big">${o.p10 && o.p90 ? `${fmt$(o.p10)} to ${fmt$(o.p90)}` : "—"}</div><div class="sub">${o.growth != null ? `The top tenth earn ${d3.format(".1f")(o.p90 / o.p10)} times the bottom tenth` : "Bottom and top tenth of earners"}</div></div>
   <div class="card"><h2>Jobs in Virginia</h2><div class="big">${o.employment ? fmtN(o.employment) : "—"}</div><div class="sub">${o.lq ? (o.lq >= 1 ? `${d3.format(".0%")(o.lq - 1)} more of these jobs per worker than the US average` : `${d3.format(".0%")(1 - o.lq)} fewer of these jobs per worker than the US average`) : ""}</div></div>
-  <div class="card"><h2>Leaving each year</h2><div class="big">${o.sepRate != null ? d3.format(".1f")(o.sepRate) + "%" : "—"}</div><div class="sub">${o.leavers ? html`About <b>${fmtN(o.leavers)}</b> Virginia workers a year, ${d3.format(".1f")(o.exitRate)}% leaving work altogether and ${d3.format(".1f")(o.transferRate)}% moving to another occupation (estimate from national rates)` : "National rate from BLS projections"}</div></div>
+  ${o.sepRate != null ? html`<div class="card"><h2>Leaving each year</h2><div class="big">${d3.format(".1f")(o.sepRate)}%</div><div class="sub">About <b>${fmtN(o.leavers)}</b> Virginia workers a year, ${d3.format(".1f")(o.exitRate)}% leaving work altogether and ${d3.format(".1f")(o.transferRate)}% moving to another occupation (estimate from national rates)</div></div>`
+  : html`<div class="card"><h2>Regional pay gap</h2><div class="big">${hi && lo && hi !== lo ? fmt$(hi.annual_median_wage - lo.annual_median_wage) : "—"}</div><div class="sub">${hi && lo && hi !== lo ? `Between the median in ${hi.area} and in ${lo.area}` : "Median pay across Virginia regions"}</div></div>`}
 </div>` : empty());
 ```
 
 <div class="card">
   <h2>${pick ?? "Occupation"}: median pay by region of Virginia</h2>
-  <h3>The vertical line is the statewide median. Small regions with too few workers are left out.</h3>
+  <h3>The red line is the statewide median. Regions where BLS doesn't publish a figure are left out.</h3>
   ${m.length ? resize((width) => Plot.plot({
     width, height: 28 * m.length + 40, marginLeft: 300,
-    x: {label: "Median yearly pay ($)", grid: true, tickFormat: "$~s"},
+    x: {label: "Median yearly pay ($)", grid: true, tickFormat: "$~s", nice: true},
     y: {label: null, domain: m.map((d) => d.area)},
     marks: [
-      Plot.barX(m, {y: "area", x: "annual_median_wage", fill: "var(--theme-foreground-focus)", fillOpacity: 0.7, tip: {format: {x: "$,.0f"}}}),
-      o?.median ? Plot.ruleX([o.median], {stroke: "var(--theme-red)", strokeWidth: 2}) : null
+      o?.median ? Plot.ruleX([o.median], {stroke: "var(--theme-red)", strokeWidth: 2}) : null,
+      o?.median ? Plot.link(m, {y1: "area", y2: "area", x1: () => o.median, x2: "annual_median_wage", stroke: "var(--theme-foreground-faint)"}) : null,
+      Plot.dot(m, {y: "area", x: "annual_median_wage", fill: "var(--theme-foreground-focus)", r: 6, tip: {format: {x: "$,.0f"}}})
     ]
   })) : empty("Pay by region arrives with the next refresh.")}
 </div>
