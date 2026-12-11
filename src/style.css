@@ -1,0 +1,9 @@
+@import url("observablehq:default.css");
+@import url("observablehq:theme-air.css") (prefers-color-scheme: light);
+@import url("observablehq:theme-near-midnight.css") (prefers-color-scheme: dark);
+.asof {color: var(--theme-foreground-muted); font-size: 0.85rem; margin-top: -0.5rem;}
+.asof .warn {color: var(--theme-red);}
+.big {font-size: 2.4rem; font-weight: 600; line-height: 1.1; font-variant-numeric: tabular-nums;}
+.sub {color: var(--theme-foreground-muted); font-size: 0.85rem;}
+.empty {color: var(--theme-foreground-muted);}
+.lede {font-size: 1.1rem; max-width: 70ch;}

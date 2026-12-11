@@ -1,0 +1,133 @@
+year,qtr,industry_code,industry,ownership,employment,avg_weekly_wage,establishments
+2021,1,10,All industries,All,3774285,1282,289037
+2021,2,10,All industries,All,3855428,1257,294012
+2021,3,10,All industries,All,3847543,1263,300368
+2021,4,10,All industries,All,3923742,1425,305345
+2022,1,10,All industries,All,3900136,1365,314705
+2022,2,10,All industries,All,3970750,1314,323607
+2022,3,10,All industries,All,3983795,1376,332311
+2022,4,10,All industries,All,4020439,1416,340660
+2023,1,10,All industries,All,4007768,1477,351513
+2023,2,10,All industries,All,4084079,1370,309392
+2023,3,10,All industries,All,4058078,1383,308937
+2023,4,10,All industries,All,4093749,1482,313237
+2024,1,10,All industries,All,4074644,1552,315085
+2024,2,10,All industries,All,4143670,1435,321165
+2024,3,10,All industries,All,4114924,1443,316588
+2024,4,10,All industries,All,4144979,1545,317293
+2025,1,10,All industries,All,4125616,1601,318017
+2025,2,10,All industries,All,4194749,1470,319458
+2025,3,10,All industries,All,4141888,1505,319873
+2025,4,10,All industries,All,4167787,1585,320881
+2026,1,10,All industries,All,4119590,1664,320874
+2026,2,10,All industries,All,4197628,1523,320454
+2021,1,62,Health care and social assistance,Private,436991,1018,46847
+2021,2,62,Health care and social assistance,Private,437348,1079,47713
+2021,3,62,Health care and social assistance,Private,436875,1100,48824
+2021,4,62,Health care and social assistance,Private,443654,1252,49402
+2022,1,62,Health care and social assistance,Private,444595,1100,50963
+2022,2,62,Health care and social assistance,Private,450113,1144,52723
+2022,3,62,Health care and social assistance,Private,454469,1229,54319
+2022,4,62,Health care and social assistance,Private,460614,1245,56192
+2023,1,62,Health care and social assistance,Private,467066,1202,58470
+2023,2,62,Health care and social assistance,Private,474014,1206,49086
+2023,3,62,Health care and social assistance,Private,479803,1223,48847
+2023,4,62,Health care and social assistance,Private,488720,1284,50211
+2024,1,62,Health care and social assistance,Private,491572,1252,51475
+2024,2,62,Health care and social assistance,Private,498012,1244,53122
+2024,3,62,Health care and social assistance,Private,504263,1263,51650
+2024,4,62,Health care and social assistance,Private,509877,1328,52178
+2025,1,62,Health care and social assistance,Private,510893,1283,53002
+2025,2,62,Health care and social assistance,Private,518372,1271,53389
+2025,3,62,Health care and social assistance,Private,516564,1299,53389
+2025,4,62,Health care and social assistance,Private,523938,1370,53701
+2026,1,62,Health care and social assistance,Private,523958,1291,53980
+2026,2,62,Health care and social assistance,Private,529071,1309,54680
+2021,1,621,Ambulatory health care,Private,192820,1232,16710
+2021,2,621,Ambulatory health care,Private,193949,1309,16970
+2021,3,621,Ambulatory health care,Private,194495,1340,17388
+2021,4,621,Ambulatory health care,Private,198653,1552,17611
+2022,1,621,Ambulatory health care,Private,199506,1279,18005
+2022,2,621,Ambulatory health care,Private,200685,1348,18383
+2022,3,621,Ambulatory health care,Private,204130,1436,18781
+2022,4,621,Ambulatory health care,Private,209061,1504,19430
+2023,1,621,Ambulatory health care,Private,210306,1397,20301
+2023,2,621,Ambulatory health care,Private,213294,1403,18949
+2023,3,621,Ambulatory health care,Private,215447,1434,19023
+2023,4,621,Ambulatory health care,Private,218945,1543,19524
+2024,1,621,Ambulatory health care,Private,219666,1451,19742
+2024,2,621,Ambulatory health care,Private,222573,1440,20094
+2024,3,621,Ambulatory health care,Private,226820,1467,20048
+2024,4,621,Ambulatory health care,Private,228935,1591,20276
+2025,1,621,Ambulatory health care,Private,231945,1463,20677
+2025,2,621,Ambulatory health care,Private,235112,1464,20819
+2025,3,621,Ambulatory health care,Private,234856,1509,21099
+2025,4,621,Ambulatory health care,Private,238213,1637,21384
+2026,1,621,Ambulatory health care,Private,239078,1476,21612
+2026,2,621,Ambulatory health care,Private,241167,1506,21670
+2021,1,622,Hospitals,Private,102069,1202,295
+2021,2,622,Hospitals,Private,101703,1268,297
+2021,3,622,Hospitals,Private,100945,1286,308
+2021,4,622,Hospitals,Private,101461,1449,315
+2022,1,622,Hospitals,Private,102824,1375,339
+2022,2,622,Hospitals,Private,101880,1389,354
+2022,3,622,Hospitals,Private,103971,1488,364
+2022,4,622,Hospitals,Private,103845,1435,377
+2023,1,622,Hospitals,Private,104903,1491,392
+2023,2,622,Hospitals,Private,106046,1472,381
+2023,3,622,Hospitals,Private,108000,1481,378
+2023,4,622,Hospitals,Private,109576,1500,387
+2024,1,622,Hospitals,Private,110770,1550,396
+2024,2,622,Hospitals,Private,112269,1534,404
+2024,3,622,Hospitals,Private,112920,1545,418
+2024,4,622,Hospitals,Private,113723,1555,417
+2025,1,622,Hospitals,Private,113178,1610,412
+2025,2,622,Hospitals,Private,114339,1577,421
+2025,3,622,Hospitals,Private,113944,1584,421
+2025,4,622,Hospitals,Private,115286,1614,439
+2026,1,622,Hospitals,Private,116087,1614,454
+2026,2,622,Hospitals,Private,116776,1613,449
+2021,1,623,Nursing and residential care,Private,69451,664,1704
+2021,2,623,Nursing and residential care,Private,68135,724,1760
+2021,3,623,Nursing and residential care,Private,67340,739,1754
+2021,4,623,Nursing and residential care,Private,67793,806,1798
+2022,1,623,Nursing and residential care,Private,68062,747,1819
+2022,2,623,Nursing and residential care,Private,69538,792,1892
+2022,3,623,Nursing and residential care,Private,70575,844,1906
+2022,4,623,Nursing and residential care,Private,71099,846,1930
+2023,1,623,Nursing and residential care,Private,72394,833,2000
+2023,2,623,Nursing and residential care,Private,74536,850,1897
+2023,3,623,Nursing and residential care,Private,75990,843,1894
+2023,4,623,Nursing and residential care,Private,77173,877,1915
+2024,1,623,Nursing and residential care,Private,78508,855,1953
+2024,2,623,Nursing and residential care,Private,79634,867,1983
+2024,3,623,Nursing and residential care,Private,80357,881,2004
+2024,4,623,Nursing and residential care,Private,81085,901,2017
+2025,1,623,Nursing and residential care,Private,81651,897,2024
+2025,2,623,Nursing and residential care,Private,82878,893,2052
+2025,3,623,Nursing and residential care,Private,83110,895,2070
+2025,4,623,Nursing and residential care,Private,84035,924,2084
+2026,1,623,Nursing and residential care,Private,83905,907,2053
+2026,2,623,Nursing and residential care,Private,85767,916,2043
+2021,1,624,Social assistance,Private,72651,542,28138
+2021,2,624,Social assistance,Private,73561,547,28686
+2021,3,624,Social assistance,Private,74095,556,29374
+2021,4,624,Social assistance,Private,75747,615,29678
+2022,1,624,Social assistance,Private,74203,574,30800
+2022,2,624,Social assistance,Private,78010,617,32094
+2022,3,624,Social assistance,Private,75793,680,33268
+2022,4,624,Social assistance,Private,76609,662,34455
+2023,1,624,Social assistance,Private,79463,643,35777
+2023,2,624,Social assistance,Private,80138,660,27859
+2023,3,624,Social assistance,Private,80366,673,27552
+2023,4,624,Social assistance,Private,83026,685,28385
+2024,1,624,Social assistance,Private,82628,691,29384
+2024,2,624,Social assistance,Private,83536,689,30641
+2024,3,624,Social assistance,Private,84166,702,29180
+2024,4,624,Social assistance,Private,86134,717,29468
+2025,1,624,Social assistance,Private,84119,705,29889
+2025,2,624,Social assistance,Private,86043,696,30097
+2025,3,624,Social assistance,Private,84654,724,29799
+2025,4,624,Social assistance,Private,86404,727,29794
+2026,1,624,Social assistance,Private,84888,705,29861
+2026,2,624,Social assistance,Private,85361,718,30518

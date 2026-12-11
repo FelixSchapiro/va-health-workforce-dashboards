@@ -1,0 +1,15 @@
+{
+  "name": "virginia-health-workforce-dashboards",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "refresh": "python3 scripts/refresh.py",
+    "dev": "observable preview",
+    "build": "observable build",
+    "clean": "rm -rf src/.observablehq/cache"
+  },
+  "dependencies": {
+    "@observablehq/framework": "^1.13.4"
+  },
+  "engines": {"node": ">=20"}
+}

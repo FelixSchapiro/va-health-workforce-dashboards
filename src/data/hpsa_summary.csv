@@ -1,0 +1,16 @@
+discipline,rural_status,status,n,pop,need,underserved
+Dental Health,Non-Rural,D,19,975452.0,86.9876,359247
+Dental Health,Non-Rural,P,4,240826.0,14.9255,64676
+Dental Health,Partially Rural,D,7,309013.0,30.244600000000002,121487
+Dental Health,Partially Rural,P,1,7527.0,1.88,7527
+Dental Health,Rural,D,51,972751.0,123.4802,515962
+Dental Health,Rural,P,2,24894.0,4.9414,19740
+Mental Health,Non-Rural,D,14,668124.0,34.2312,462148
+Mental Health,Partially Rural,D,15,936155.0,54.0625,769005
+Mental Health,Rural,D,11,499049.0,34.2222,420708
+Mental Health,Rural,P,1,101986.0,5.55,76986
+Primary Care,Non-Rural,D,17,700541.0,108.1662,343553
+Primary Care,Non-Rural,P,2,30479.0,7.403499999999999,22209
+Primary Care,Partially Rural,D,9,270929.0,32.6959,100794
+Primary Care,Rural,D,56,1065954.0,105.6057,352810
+Primary Care,Rural,P,11,173607.0,28.7276,90290
