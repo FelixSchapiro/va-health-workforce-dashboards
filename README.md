@@ -9,7 +9,7 @@ Open-source dashboards on Virginia's health workforce, built only from free publ
 | Shortage areas | Where is Virginia short of primary care, mental health and dental clinicians? | HRSA shortage-area map service | Daily |
 | Jobs and pay | How does Virginia's pay for 20 health occupations compare with the US? | BLS OEWS API | Yearly |
 | Health care employment | Is health care employment growing, and in which sectors? | BLS QCEW files | Quarterly |
-| Nursing home staffing | How stable is nursing home staffing? | CMS Provider Data | Monthly |
+| Nursing home staffing (hidden) | How stable is nursing home staffing? | CMS Provider Data | Monthly. CMS blocks downloads from GitHub, so the page sits in `drafts/` until a working source is found. |
 
 ## How it works
 

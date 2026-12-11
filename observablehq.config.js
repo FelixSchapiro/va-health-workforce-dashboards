@@ -6,7 +6,6 @@ export default {
     {name: "Shortage areas", path: "/shortages"},
     {name: "Jobs and pay", path: "/jobs-pay"},
     {name: "Health care employment", path: "/employment"},
-    {name: "Nursing home staffing", path: "/nursing-homes"},
     {name: "About the data", path: "/about"}
   ],
   toc: false,

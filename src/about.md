@@ -11,10 +11,10 @@ Every number here comes from a free public source that publishes on a schedule. 
 | Shortage areas | HRSA Health Professional Shortage Areas (map service) | Daily | No |
 | Jobs and pay | BLS Occupational Employment and Wage Statistics (API) | Yearly, each spring | No (optional key raises limits) |
 | Health care employment | BLS Quarterly Census of Employment and Wages (CSV files) | Quarterly | No |
-| Nursing home staffing | CMS Provider Data, Nursing Home Provider Information | Monthly | No |
 
 ## Planned next
 
+- **Nursing home staffing:** CMS staffing and turnover for every Virginia nursing home, once a source that allows automated downloads is in place.
 - **Providers per person by county:** CMS provider registry with Census population (needs a free Census API key).
 - **Training pipeline:** graduates by health program from IPEDS.
 - **State license counts:** if license counts are published as a file or open-data table, they can feed the same refresh.

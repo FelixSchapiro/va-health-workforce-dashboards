@@ -32,11 +32,10 @@ const areas = d3.rollup(summary, (v) => d3.sum(v, (d) => d.n), (d) => d.discipli
   <a class="card" href="./shortages"><h2>Shortage areas</h2><p>Where Virginia is short of primary care, mental health and dental clinicians, and how much of the gap is rural. HRSA, daily.</p></a>
   <a class="card" href="./jobs-pay"><h2>Jobs and pay</h2><p>Employment and wages for 20 health occupations in Virginia compared with the US. BLS, yearly.</p></a>
   <a class="card" href="./employment"><h2>Health care employment</h2><p>Jobs and weekly wages in hospitals, ambulatory care and nursing facilities, by quarter. BLS, quarterly.</p></a>
-  <a class="card" href="./nursing-homes"><h2>Nursing home staffing</h2><p>Nurse staffing hours and staff turnover at every Virginia nursing home. CMS, monthly.</p></a>
 </div>
 
 ```js
-const sources = [["hpsa", "Shortage areas"], ["oews", "Jobs and pay"], ["qcew", "Health care employment"], ["nursing_homes", "Nursing home staffing"]];
+const sources = [["hpsa", "Shortage areas"], ["oews", "Jobs and pay"], ["qcew", "Health care employment"]];
 display(Inputs.table(sources.map(([k, name]) => ({
   Dashboard: name,
   "Last refreshed": log[k]?.last_success ? new Date(log[k].last_success) : null,
