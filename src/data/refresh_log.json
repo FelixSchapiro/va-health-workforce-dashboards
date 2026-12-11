@@ -1,9 +1,9 @@
 {
   "hpsa": {
-    "last_success": "2026-12-11T23:09:43Z",
+    "last_success": "2026-12-11T23:11:07Z",
     "rows": 220,
     "error": null,
-    "last_attempt": "2026-12-11T23:09:43Z"
+    "last_attempt": "2026-12-11T23:11:07Z"
   },
   "oews": {
     "last_attempt": "2026-12-11T22:53:06Z",
@@ -13,16 +13,16 @@
     "schema": 2
   },
   "qcew": {
-    "last_attempt": "2026-12-11T23:09:43Z",
+    "last_attempt": "2026-12-11T23:11:07Z",
     "rows": 132,
-    "last_success": "2026-12-11T23:09:43Z",
+    "last_success": "2026-12-11T23:11:07Z",
     "error": null
   },
   "nursing_homes": {
-    "last_attempt": "2026-12-11T23:09:43Z",
+    "last_attempt": "2026-12-11T23:11:07Z",
     "error": null,
     "rows": 289,
-    "last_success": "2026-12-11T23:09:43Z"
+    "last_success": "2026-12-11T23:11:07Z"
   },
   "oews_metro": {
     "last_attempt": "2026-12-11T22:53:06Z",
@@ -32,19 +32,19 @@
     "schema": 1
   },
   "jolts": {
-    "last_attempt": "2026-12-11T23:09:43Z",
+    "last_attempt": "2026-12-11T23:11:07Z",
     "rows": 708,
-    "last_success": "2026-12-11T23:09:43Z",
+    "last_success": "2026-12-11T23:11:07Z",
     "error": null
   },
   "separations": {
-    "last_attempt": "2026-12-11T23:09:43Z",
+    "last_attempt": "2026-12-11T23:11:07Z",
     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bls.gov/emp/ind-occ-matrix/occupation.xlsx"
   },
   "qwi": {
-    "last_attempt": "2026-12-11T23:09:43Z",
+    "last_attempt": "2026-12-11T23:11:07Z",
     "error": null,
     "rows": 1350,
-    "last_success": "2026-12-11T23:09:43Z"
+    "last_success": "2026-12-11T23:11:07Z"
   }
 }
