@@ -77,7 +77,7 @@ ${tile({
   question: "How do pay and turnover change with age in hospitals, clinics and nursing homes?",
   stat: nhRate ? fPct(nhRate) : "—", statNote: nhRate && allRate ? `of nursing home jobs turn over each quarter, versus ${fPct(allRate)} across all jobs` : "quarterly turnover in nursing and residential care",
   chart: nhSeries.length ? spark([Plot.lineY(nhSeries, {x: "date", y: "turnover_rate", stroke: "var(--theme-foreground-focus)", strokeWidth: 2}), Plot.lineY(allSeries.sort((a, b) => a.date - b.date), {x: "date", y: "turnover_rate", stroke: "var(--theme-foreground-faint)", strokeWidth: 1.5})], {y: {zero: true}}) : null,
-  caption: "Since 2020. Blue is nursing homes, gray is all jobs."
+  caption: nhSeries.length ? `Since ${nhSeries[0].year}. Blue is nursing homes, gray is all jobs.` : null
 })}
 ${tile({
   href: "./employment", eyebrow: "BLS · quarterly", title: "Health care employment",
