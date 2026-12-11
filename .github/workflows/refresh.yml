@@ -32,6 +32,7 @@ jobs:
         env:
           BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
           CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
+          DATA_CONTACT_EMAIL: ${{ secrets.DATA_CONTACT_EMAIL }}
         run: python3 scripts/refresh.py
 
       - name: Save new data to the repository

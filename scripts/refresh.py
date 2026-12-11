@@ -16,7 +16,11 @@ import pandas as pd
 import requests
 
 DATA = os.path.join(os.path.dirname(__file__), "..", "src", "data")
-UA = {"User-Agent": "virginia-health-workforce-dashboards/1.1 (public data refresh; +https://github.com/FelixSchapiro/va-health-workforce-dashboards)"}
+# BLS asks automated clients to identify themselves. An optional contact address can be
+# added as the repository secret DATA_CONTACT_EMAIL; it is only sent in this header.
+_contact = os.environ.get("DATA_CONTACT_EMAIL", "").strip()
+UA = {"User-Agent": "virginia-health-workforce-dashboards/1.1 (public data refresh; "
+      "+https://github.com/FelixSchapiro/va-health-workforce-dashboards" + (f"; {_contact}" if _contact else "") + ")"}
 STATE_FIPS = "51"  # Virginia
 NOW = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 

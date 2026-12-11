@@ -126,29 +126,31 @@ const sepRows = rows.filter((d) => d.sepRate != null).flatMap((d) => [
 const sepOrder = rows.filter((d) => d.sepRate != null).sort((a, b) => b.sepRate - a.sepRate).map((d) => d.occupation);
 ```
 
-<div class="grid grid-cols-2">
+```js
+display(sepRows.length ? html`<div class="grid grid-cols-2">
   <div class="card">
     <h2>Share of workers who leave each year</h2>
     <h3>National averages from BLS projections, split by why they leave</h3>
-    ${sepRows.length ? resize((width) => Plot.plot({
+    ${resize((width) => Plot.plot({
       width, height: 28 * sepOrder.length + 60, marginLeft: 260,
       x: {label: "Percent of workers per year", grid: true},
       y: {label: null, domain: sepOrder},
       color: {legend: true, range: ["var(--theme-foreground-focus)", "#f2a541"]},
       marks: [Plot.barX(sepRows, {y: "occupation", x: "rate", fill: "kind", tip: true}), Plot.ruleX([0])]
-    })) : empty("Turnover by occupation arrives once the BLS projections file can be downloaded by the nightly refresh.")}
+    }))}
   </div>
   <div class="card">
     <h2>Estimated Virginia workers to replace each year</h2>
     <h3>Virginia jobs times the national rate of leaving, before any growth in demand</h3>
-    ${rows.some((d) => d.leavers) ? resize((width) => Plot.plot({
+    ${resize((width) => Plot.plot({
       width, height: 28 * sepOrder.length + 60, marginLeft: 260,
       x: {label: "Workers per year", grid: true, tickFormat: "~s"},
       y: {label: null, domain: rows.filter((d) => d.leavers).sort((a, b) => b.leavers - a.leavers).map((d) => d.occupation)},
       marks: [Plot.barX(rows.filter((d) => d.leavers), {y: "occupation", x: "leavers", fill: "#f2a541", tip: {format: {x: ",.0f"}}}), Plot.ruleX([0])]
-    })) : empty("This estimate arrives with the occupation turnover data.")}
+    }))}
   </div>
-</div>
+</div>` : html`<div class="card empty">Turnover by occupation will appear here once the BLS projections file can be downloaded by the nightly refresh. Turnover by sector and age is on the <a href="./careers">Careers and turnover</a> page.</div>`);
+```
 
 <div class="card">
   <h2>All occupations</h2>
