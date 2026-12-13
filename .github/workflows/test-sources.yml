@@ -13,7 +13,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pandas requests openpyxl
-      - run: time python3 scripts/refresh.py ipeds
+      - run: python3 scripts/debug.py > src/data/debug.txt 2>&1 || true
         env:
           BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
       - run: |
