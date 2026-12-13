@@ -614,14 +614,293 @@ def hrsa_projections():
     return len(out)
 
 
+# ---------------------------------------------------------------- Virginia vs neighbor states
+NEIGHBORS = {"51": "Virginia", "24": "Maryland", "11": "District of Columbia", "37": "North Carolina",
+             "47": "Tennessee", "21": "Kentucky", "54": "West Virginia"}
+RUN_FETCHED = set()  # sources fetched in this run (BLS allows few requests a day without a key)
+
+
+class Deferred(Exception):
+    """A source chose to wait for another night; not a failure."""
+
+
+def oews_states():
+    if not os.environ.get("BLS_API_KEY") and RUN_FETCHED & {"oews", "oews_metro"}:
+        raise Deferred("waiting a night so BLS's daily request limit isn't exceeded")
+    ids, meta = [], {}
+    for fips, state in NEIGHBORS.items():
+        for occ in OCCUPATIONS:
+            for dt, col in (("13", "annual_median_wage"), ("16", "per_1000_jobs")):
+                sid = f"OEUS{fips}00000000000{occ}{dt}"
+                ids.append(sid)
+                meta[sid] = (occ, fips, state, col)
+    rows = {}
+    for sid, data in bls_fetch(ids).items():
+        occ, fips, state, col = meta[sid]
+        r = rows.setdefault((occ, fips), {"soc": f"{occ[:2]}-{occ[2:]}", "occupation": OCCUPATIONS[occ],
+                                          "fips": fips, "state": state, "year": data[0]["year"]})
+        r[col] = num(data[0]["value"])
+    if len({k[1] for k in rows}) < 5:
+        raise RuntimeError("BLS returned too few states")
+    pd.DataFrame(rows.values()).to_csv(path("oews_states.csv"), index=False)
+    return len(rows)
+
+
+J2J = "https://lehd.ces.census.gov/data/j2j/latest_release/va/j2jod/"
+
+
+def j2j():
+    """Census job-to-job flows: health care workers moving between Virginia and other states."""
+    version = get(J2J + "version_j2jod.txt").text.strip()
+    raw = get(J2J + "j2jod_va_d_f_gs_ns_oslp_u.csv.gz").content
+    keep = []
+    totals = dict(periodicity="Q", seasonadj="U", geo_level="S", geo_level_orig="S", ownercode="A00", sex="0",
+                  agegrp="A00", race="A0", ethnicity="A0", education="E0", firmage="0", firmsize="0", industry="62")
+    for chunk in pd.read_csv(io.BytesIO(raw), compression="gzip", dtype=str, chunksize=250_000):
+        m = pd.Series(True, index=chunk.index)
+        for c, v in totals.items():
+            if c in chunk:
+                m &= chunk[c] == v
+        m &= chunk["industry_orig"].isin(["62", "00"])
+        keep.append(chunk[m])
+    df = pd.concat(keep, ignore_index=True)
+    if df.empty:
+        raise RuntimeError("no health care flows found in the Census file")
+    for c in ["EE", "AQHire", "EESEarn_Orig", "EESEarn_Dest"]:
+        df[c] = pd.to_numeric(df[c], errors="coerce")
+    out = pd.DataFrame({
+        "year": df["year"].astype(int), "quarter": df["quarter"].astype(int),
+        "from_fips": df["geography_orig"].str.zfill(2), "to_fips": df["geography"].str.zfill(2),
+        "from_industry": df["industry_orig"].map({"62": "Health care and social assistance", "00": "Any industry"}),
+        "direct_moves": df["EE"], "moves_after_short_break": df["AQHire"],
+        "earnings_before": df["EESEarn_Orig"], "earnings_after": df["EESEarn_Dest"],
+    })
+    out["moves"] = out["direct_moves"].fillna(0) + out["moves_after_short_break"].fillna(0)
+    out = out[(out["from_fips"] == "51") | (out["to_fips"] == "51")]
+    out = out[out["year"] >= out["year"].max() - 6].sort_values(["year", "quarter", "from_fips", "to_fips"])
+    out.to_csv(path("j2j_flows.csv"), index=False)
+    json.dump({"release": version}, open(path("j2j_meta.json"), "w"))
+    return len(out)
+
+
+# ---------------------------------------------------------------- IPEDS: the training pipeline
+IPEDS = "https://nces.ed.gov/ipeds/datacenter/data/"
+# Plain-language program groups, matched on the start of the CIP code (longest match wins).
+CIP_GROUPS = [
+    ("51.0912", "Physician assistants"),
+    ("51.38", "Registered nursing"), ("51.39", "Practical nursing and nursing assistants"),
+    ("51.12", "Medicine (MD and DO)"), ("51.19", "Medicine (MD and DO)"),
+    ("51.04", "Dentistry"), ("51.05", "Dentistry"), ("51.06", "Dental hygiene and assisting"),
+    ("51.20", "Pharmacy"), ("51.23", "Therapy and rehabilitation"), ("51.02", "Therapy and rehabilitation"),
+    ("51.15", "Behavioral health"), ("51.08", "Medical assisting and health aides"),
+    ("51.26", "Medical assisting and health aides"), ("51.09", "Imaging, surgical and emergency care"),
+    ("51.10", "Clinical laboratory science"), ("51.07", "Health administration and records"),
+    ("51.27", "Health administration and records"), ("51.22", "Public health"),
+]
+CIP_SKIP = ("51.11", "51.24", "51.25")  # pre-health preparatory and veterinary programs
+AWARD_LEVELS = {"1": "Certificate", "2": "Certificate", "4": "Certificate", "20": "Certificate", "21": "Certificate",
+                "3": "Associate degree", "5": "Bachelor's degree", "6": "Graduate certificate",
+                "8": "Graduate certificate", "7": "Master's degree", "17": "Doctorate", "18": "Doctorate",
+                "19": "Doctorate"}
+CONTROL = {"1": "Public", "2": "Private nonprofit", "3": "Private for-profit"}
+
+
+def ipeds_csv(name):
+    import zipfile
+    r = requests.get(IPEDS + name + ".zip", headers=UA, timeout=300)
+    if r.status_code == 404:
+        return None
+    r.raise_for_status()
+    z = zipfile.ZipFile(io.BytesIO(r.content))
+    files = [n for n in z.namelist() if n.lower().endswith(".csv")]
+    files.sort(key=lambda n: ("_rv" not in n.lower(), n))  # prefer the revised file when there is one
+    df = pd.read_csv(z.open(files[0]), dtype=str, encoding="latin-1")
+    df.columns = [c.replace("ï»¿", "").replace("﻿", "").strip().upper() for c in df.columns]
+    return df
+
+
+def cip_group(cip):
+    if not cip.startswith("51.") or cip.startswith(CIP_SKIP):
+        return None
+    best = max((k for k, _ in CIP_GROUPS if cip.startswith(k)), key=len, default=None)
+    return dict(CIP_GROUPS)[best] if best else "Other health programs"
+
+
+def ipeds():
+    this_year = datetime.now(timezone.utc).year
+    frames, hd = [], None
+    for year in range(this_year, this_year - 12, -1):
+        c = ipeds_csv(f"C{year}_A")
+        if c is None:
+            continue
+        if hd is None:
+            hd = ipeds_csv(f"HD{year}")
+            if hd is not None:
+                hd = hd[hd["STABBR"] == "VA"]
+        for col in ("MAJORNUM", "AWLEVEL"):  # older files pad codes ("03"), newer ones don't
+            c[col] = pd.to_numeric(c[col], errors="coerce").astype("Int64").astype(str)
+        c["CIPCODE"] = c["CIPCODE"].str.strip()
+        c = c[(c["MAJORNUM"] == "1") & c["CIPCODE"].str.startswith("51.")].copy()
+        c["year"] = year
+        frames.append(c)
+        if len(frames) == 6:
+            break
+    if not frames or hd is None:
+        raise RuntimeError("no IPEDS completions files found")
+    c = pd.concat(frames, ignore_index=True)
+    c = c[c["UNITID"].isin(hd["UNITID"])]
+    c["program_group"] = c["CIPCODE"].map(cip_group)
+    c["award_level"] = c["AWLEVEL"].map(AWARD_LEVELS)
+    c["graduates"] = pd.to_numeric(c["CTOTALT"], errors="coerce").fillna(0)
+    c = c.dropna(subset=["program_group", "award_level"])
+    g = (c.groupby(["year", "UNITID", "program_group", "award_level"], as_index=False)["graduates"].sum())
+    hd = hd.assign(control=hd["CONTROL"].map(CONTROL))
+    g = g.merge(hd[["UNITID", "INSTNM", "CITY", "COUNTYCD", "control"]], on="UNITID", how="left")
+    g = g.rename(columns={"UNITID": "unitid", "INSTNM": "institution", "CITY": "city", "COUNTYCD": "county_fips"})
+    g["school_year"] = (g["year"] - 1).astype(str) + "-" + g["year"].astype(str).str[-2:]
+    g = g[g["graduates"] > 0].sort_values(["year", "program_group", "institution"])
+    g.to_csv(path("ipeds_completions.csv"), index=False)
+    return len(g)
+
+
+# ---------------------------------------------------------------- Indeed Hiring Lab job postings
+INDEED = "https://raw.githubusercontent.com/hiring-lab/job_postings_tracker/master/US/"
+INDEED_SECTORS = ["Nursing", "Physicians & Surgeons", "Personal Care & Home Health", "Therapy", "Pharmacy",
+                  "Dental", "Medical Technician", "Medical Information"]
+INDEED_STATES = {"VA": "Virginia", "MD": "Maryland", "DC": "District of Columbia", "NC": "North Carolina",
+                 "TN": "Tennessee", "KY": "Kentucky", "WV": "West Virginia"}
+
+
+def weekly(df, by):
+    """Keep one reading a week (Indeed's index is already a 7-day average)."""
+    df["date"] = pd.to_datetime(df["date"])
+    last = df["date"].max()
+    return df[(last - df["date"]).dt.days % 7 == 0].sort_values([by, "date"])
+
+
+def indeed():
+    s = pd.read_csv(io.StringIO(get(INDEED + "job_postings_by_sector_US.csv").text))
+    s = s[(s["variable"] == "total postings") & s["display_name"].isin(INDEED_SECTORS)]
+    s = s.rename(columns={"display_name": "series", "indeed_job_postings_index": "index"})[["date", "series", "index"]]
+    a = pd.read_csv(io.StringIO(get(INDEED + "aggregate_job_postings_US.csv").text))
+    a = a[a["variable"] == "total postings"].rename(columns={"indeed_job_postings_index_SA": "index"})
+    a = a.assign(series="All jobs")[["date", "series", "index"]]
+    sectors = weekly(pd.concat([a, s], ignore_index=True), "series")
+    if sectors["series"].nunique() < 5:
+        raise RuntimeError("Indeed sector file is missing health sectors")
+    st = pd.read_csv(io.StringIO(get(INDEED + "state_job_postings_us.csv").text))
+    st["state"] = st["state"].str.upper()
+    st = st[st["state"].isin(INDEED_STATES)].assign(area=lambda d: d["state"].map(INDEED_STATES), kind="State")
+    mt = pd.read_csv(io.StringIO(get(INDEED + "metro_job_postings_us.csv").text), dtype={"cbsa_code": str})
+    mt = mt[mt["metro"].str.contains(r"\bVA\b", regex=True)].assign(area=lambda d: d["metro"], kind="Metro area")
+    regions = pd.concat([st[["date", "area", "kind", "indeed_job_postings_index"]],
+                         mt[["date", "area", "kind", "indeed_job_postings_index"]]], ignore_index=True)
+    regions = weekly(regions.rename(columns={"indeed_job_postings_index": "index"}), "area")
+    for d in (sectors, regions):
+        d["date"] = d["date"].dt.strftime("%Y-%m-%d")
+    sectors.to_csv(path("indeed_sectors.csv"), index=False)
+    regions.to_csv(path("indeed_regions.csv"), index=False)
+    return len(sectors) + len(regions)
+
+
+# ---------------------------------------------------------------- NPPES: where clinicians practice
+NPPES = "https://download.cms.gov/nppes/"
+ZCTA_COUNTY = "https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_county20_natl.txt"
+# Primary taxonomy code prefixes (longest match wins). Nurses (RN, LPN) are left out: many have no NPI.
+TAXONOMY_GROUPS = [
+    ("207Q", "Primary care physicians"), ("207R00000X", "Primary care physicians"),
+    ("207RG0300X", "Primary care physicians"), ("208000000X", "Primary care physicians"),
+    ("208D", "Primary care physicians"), ("2084P08", "Psychiatrists"), ("207V", "OB-GYNs"),
+    ("207", "Other physicians"), ("208", "Other physicians"),
+    ("363L", "Nurse practitioners"), ("363A", "Physician assistants"),
+    ("367", "Nurse anesthetists and midwives"), ("1223", "Dentists"),
+    ("1835", "Pharmacists"), ("103T", "Psychologists"), ("101Y", "Counselors and therapists (behavioral)"),
+    ("106H", "Counselors and therapists (behavioral)"), ("1041", "Social workers"),
+    ("2251", "Physical therapists"), ("225X", "Occupational therapists"), ("235Z", "Speech-language pathologists"),
+]
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+          "November", "December"]
+
+
+def nppes_url():
+    now = datetime.now(timezone.utc)
+    for back in range(0, 4):
+        y, m = now.year, now.month - back
+        while m < 1:
+            m, y = m + 12, y - 1
+        for suf in ("_V2", ""):
+            name = f"NPPES_Data_Dissemination_{MONTHS[m - 1]}_{y}{suf}.zip"
+            r = requests.head(NPPES + name, headers=UA, timeout=60, allow_redirects=True)
+            if r.status_code == 200:
+                return name, f"{MONTHS[m - 1]} {y}"
+    raise RuntimeError("no NPPES monthly file found for the last four months")
+
+
+def taxonomy_group(code):
+    code = code or ""
+    best = max((k for k, _ in TAXONOMY_GROUPS if code.startswith(k)), key=len, default=None)
+    return dict(TAXONOMY_GROUPS)[best] if best else None
+
+
+def nppes():
+    import tempfile, zipfile
+    name, label = nppes_url()
+    meta_path = path("npi_meta.json")
+    if os.path.exists(meta_path) and json.load(open(meta_path)).get("file") == name and os.path.exists(path("npi_county.csv")):
+        return len(pd.read_csv(path("npi_county.csv")))  # this month's file is already in
+    tmp = os.path.join(tempfile.gettempdir(), name)
+    with requests.get(NPPES + name, headers=UA, timeout=600, stream=True) as r:
+        r.raise_for_status()
+        with open(tmp, "wb") as f:
+            for block in r.iter_content(1 << 22):
+                f.write(block)
+    z = zipfile.ZipFile(tmp)
+    main_csv = [n for n in z.namelist() if n.lower().startswith("npidata_pfile") and "fileheader" not in n.lower()][0]
+    state_col = "Provider Business Practice Location Address State Name"
+    zip_col = "Provider Business Practice Location Address Postal Code"
+    base = {"NPI", "Entity Type Code", state_col, zip_col, "NPI Deactivation Date", "NPI Reactivation Date"}
+    want = lambda c: c in base or c.startswith(("Healthcare Provider Taxonomy Code_", "Healthcare Provider Primary Taxonomy Switch_"))
+    rows = []
+    for chunk in pd.read_csv(z.open(main_csv), dtype=str, usecols=want, chunksize=250_000):
+        chunk = chunk[(chunk["Entity Type Code"] == "1") & (chunk[state_col] == "VA")]
+        active = chunk["NPI Deactivation Date"].isna() | chunk["NPI Reactivation Date"].notna()
+        chunk = chunk[active]
+        if chunk.empty:
+            continue
+        primary = chunk["Healthcare Provider Taxonomy Code_1"].copy()
+        for i in range(15, 0, -1):
+            sw, code = f"Healthcare Provider Primary Taxonomy Switch_{i}", f"Healthcare Provider Taxonomy Code_{i}"
+            if sw in chunk:
+                primary = primary.where(chunk[sw] != "Y", chunk[code])
+        rows.append(pd.DataFrame({"zip": chunk[zip_col].str[:5], "taxonomy": primary}))
+    os.remove(tmp)
+    df = pd.concat(rows, ignore_index=True)
+    df["group"] = df["taxonomy"].map(taxonomy_group)
+    df = df.dropna(subset=["group"])
+    xw = pd.read_csv(io.StringIO(get(ZCTA_COUNTY).text), sep="|", dtype=str)
+    xw["land"] = pd.to_numeric(xw["AREALAND_PART"], errors="coerce")
+    xw = xw.dropna(subset=["GEOID_ZCTA5_20", "GEOID_COUNTY_20"]).sort_values("land", ascending=False)
+    zip_county = xw.drop_duplicates("GEOID_ZCTA5_20").set_index("GEOID_ZCTA5_20")["GEOID_COUNTY_20"]
+    df["fips"] = df["zip"].map(zip_county)
+    matched = df[df["fips"].fillna("").str.startswith("51")]
+    county = matched.groupby(["fips", "group"], as_index=False).size().rename(columns={"size": "providers"})
+    state = df.groupby("group", as_index=False).size().rename(columns={"size": "providers"})
+    county.to_csv(path("npi_county.csv"), index=False)
+    state.to_csv(path("npi_state.csv"), index=False)
+    json.dump({"file": name, "month": label, "providers": int(len(df)), "matched_to_locality": int(len(matched))},
+              open(meta_path, "w"))
+    return len(county)
+
+
 SOURCES = {"hpsa": hpsa, "oews": oews, "oews_metro": oews_metro, "qcew": qcew, "jolts": jolts,
            "separations": separations, "qwi": qwi, "nursing_homes": nursing_homes,
            "ces": ces, "acs_people": acs_people, "acs_localities": acs_localities,
-           "hrsa_projections": hrsa_projections}
+           "hrsa_projections": hrsa_projections, "oews_states": oews_states, "j2j": j2j, "ipeds": ipeds,
+           "indeed": indeed, "nppes": nppes}
 # Yearly sources are fetched at most once a week (keeps within BLS's daily limits).
 # Bump a schema number when a source's output columns change, to force a fresh fetch.
 WEEKLY = {"oews": 2, "oews_metro": 1, "separations": 1, "acs_people": 1, "acs_localities": 1,
-          "hrsa_projections": 1}
+          "hrsa_projections": 1, "oews_states": 1, "j2j": 1, "ipeds": 2, "nppes": 2}
 
 
 def fresh(name, entry):
@@ -638,7 +917,10 @@ def main():
     log_path = path("refresh_log.json")
     log = json.load(open(log_path)) if os.path.exists(log_path) else {}
     failures = 0
+    only = set(sys.argv[1].split(",")) if len(sys.argv) > 1 else None
     for name, fn in SOURCES.items():
+        if only and name not in only:
+            continue
         entry = log.get(name, {})
         if fresh(name, entry):
             print(f"{name}: fetched this week, skipped")
@@ -649,9 +931,13 @@ def main():
             entry["last_success"] = NOW
             entry["error"] = None
             entry.pop("note", None)
+            RUN_FETCHED.add(name)
             if name in WEEKLY:
                 entry["schema"] = WEEKLY[name]
             print(f"{name}: ok, {entry['rows']} rows")
+        except Deferred as e:
+            entry["note"] = str(e)
+            print(f"{name}: {e}")
         except Exception as e:  # keep the last good file
             failures += 1
             entry["error"] = f"{type(e).__name__}: {e}"[:300]

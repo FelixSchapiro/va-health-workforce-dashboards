@@ -12,6 +12,11 @@ const qwi = FileAttachment("data/qwi.csv").csv({typed: true});
 const ces = FileAttachment("data/ces.csv").csv({typed: true});
 const proj = FileAttachment("data/hrsa_projections.csv").csv({typed: true});
 const acs = FileAttachment("data/acs_profile.csv").csv({typed: true});
+const npi = FileAttachment("data/npi_county.csv").csv({typed: true});
+const locs = FileAttachment("data/acs_localities.csv").csv({typed: true});
+const grads = FileAttachment("data/ipeds_completions.csv").csv({typed: true});
+const statePay = FileAttachment("data/oews_states.csv").csv({typed: true});
+const postings = FileAttachment("data/indeed_sectors.csv").csv({typed: true});
 const log = FileAttachment("data/refresh_log.json").json();
 ```
 
@@ -46,6 +51,22 @@ const projShort = projEndRows.filter((d) => d.Supply / d.Demand < 0.95).length;
 const physLine = projVa.filter((d) => d.Profession === "All Physicians").sort((a, b) => a.Year - b.Year).flatMap((d) => [{year: d.Year, m: "Supply", v: d.Supply}, {year: d.Year, m: "Demand", v: d.Demand}]);
 // Who the workforce is
 const acsHc = acs.find((d) => d.group === "All health care workers"), acsAll = acs.find((d) => d.group === "All Virginia workers");
+// Providers by county
+const pcBy = new Map(npi.filter((d) => d.group === "Primary care physicians").map((d) => [+d.fips, d.providers]));
+const pcRates = locs.filter((l) => l.population).map((l) => ({locality: l.locality, rate: (pcBy.get(+l.fips) ?? 0) / l.population * 10000})).sort((a, b) => a.rate - b.rate);
+const pcNone = pcRates.filter((d) => d.rate === 0).length;
+const pcState = d3.sum(locs, (l) => pcBy.get(+l.fips) ?? 0) / d3.sum(locs, (l) => l.population) * 10000;
+// Training pipeline
+const gYears = d3.rollups(grads, (v) => d3.sum(v, (d) => d.graduates), (d) => d.school_year).sort(([a], [b]) => d3.ascending(a, b));
+const rnYears = d3.rollups(grads.filter((d) => d.program_group === "Registered nursing"), (v) => d3.sum(v, (d) => d.graduates), (d) => d.school_year).sort(([a], [b]) => d3.ascending(a, b)).map(([y, n]) => ({y, n}));
+// Virginia and its neighbors
+const rnStates = statePay.filter((d) => d.occupation === "Registered nurses" && d.annual_median_wage).sort((a, b) => b.annual_median_wage - a.annual_median_wage);
+const nbRanks = d3.rollups(statePay.filter((d) => d.annual_median_wage), (v) => { v.sort((a, b) => b.annual_median_wage - a.annual_median_wage); const i = v.findIndex((d) => d.state === "Virginia"); return i < 0 ? null : i + 1 <= Math.ceil(v.length / 2); }, (d) => d.occupation).filter(([, top]) => top != null);
+const nbTop = nbRanks.filter(([, top]) => top).length;
+// Job postings
+const nurse = postings.filter((d) => d.series === "Nursing").sort((a, b) => a.date - b.date);
+const allJobs = postings.filter((d) => d.series === "All jobs").sort((a, b) => a.date - b.date);
+const nurseNow = nurse.at(-1);
 const acsBars = acs.filter((d) => !["All health care workers", "All Virginia workers"].includes(d.group)).sort((a, b) => b.share_55_plus - a.share_55_plus);
 ```
 
@@ -68,7 +89,7 @@ function tile({href, eyebrow, title, question, stat, statNote, chart, caption}) 
 <div class="hero">
   <div class="hero-eyebrow">Virginia · public data · updated nightly</div>
   <h1>Virginia health workforce</h1>
-  <p class="lede">Where the state is short of clinicians today and in the years ahead, who does the work, what health workers earn as their careers grow, how often they leave, and whether the sector is still adding jobs. Pick a dashboard to start.</p>
+  <p class="lede">Where the state is short of clinicians today and in the years ahead, where clinicians practice and how many new ones schools are training, who does the work, how pay compares with nearby states, how often workers leave, and whether employers are still hiring. Pick a dashboard to start.</p>
 </div>
 
 <div class="tiles">
@@ -86,6 +107,20 @@ ${tile({
   caption: physLine.length ? `Physicians. Blue is supply, red is demand, ${physLine[0].year} to ${projEnd}.` : null
 })}
 ${tile({
+  href: "./providers", eyebrow: "CMS · monthly", title: "Providers by county",
+  question: "Where do Virginia's physicians, nurse practitioners, dentists and other clinicians practice?",
+  stat: pcRates.length ? String(pcNone) : "—", statNote: pcRates.length ? `counties and cities with no primary care physician listed (statewide ${pcState.toFixed(1)} per 10,000 residents)` : "",
+  chart: pcRates.length ? spark([Plot.barY(pcRates, {x: "locality", y: "rate", fill: (d) => d.rate < pcState / 2 ? "var(--theme-red)" : "var(--theme-foreground-focus)", fillOpacity: 0.7}), Plot.ruleY([pcState], {stroke: "var(--theme-foreground-muted)", strokeDasharray: "3,2"})], {x: {type: "band", domain: pcRates.map((d) => d.locality), padding: 0.1}, y: {type: "sqrt"}}) : null,
+  caption: "Primary care physicians per resident, one bar per county or city. Red is under half the state rate."
+})}
+${tile({
+  href: "./pipeline", eyebrow: "NCES · yearly", title: "Training pipeline",
+  question: "How many nurses, physicians and other health workers are Virginia schools graduating?",
+  stat: gYears.length ? d3.format(",")(gYears.at(-1)[1]) : "—", statNote: gYears.length ? `health credentials awarded in ${gYears.at(-1)[0]}` : "",
+  chart: rnYears.length ? spark([Plot.barY(rnYears, {x: "y", y: "n", fill: "var(--theme-foreground-focus)", fillOpacity: 0.7}), Plot.text(rnYears, {x: "y", y: "n", text: (d) => d3.format(",")(d.n), dy: -6, fontSize: 9, fill: "currentColor"})], {x: {type: "band", padding: 0.2}, marginTop: 12}) : null,
+  caption: rnYears.length ? `Registered nursing graduates, ${rnYears[0].y} to ${rnYears.at(-1).y}` : null
+})}
+${tile({
   href: "./workforce", eyebrow: "Census · yearly", title: "Who the workforce is",
   question: "How old is Virginia's health workforce, who does the work, and where do health workers live?",
   stat: acsHc ? fPct(acsHc.share_55_plus) : "—", statNote: acsHc && acsAll ? `of health care workers are 55 or older, versus ${fPct(acsAll.share_55_plus)} of all workers` : "",
@@ -98,6 +133,13 @@ ${tile({
   stat: gaps.length ? `${below} of ${gaps.length}` : "—", statNote: "occupations pay less in Virginia than the US median",
   chart: gaps.length ? spark([Plot.barY(gaps, {x: "occupation", y: "gap", fill: (d) => d.gap < 0 ? "var(--theme-red)" : "var(--theme-foreground-focus)"}), Plot.ruleY([0], {stroke: "var(--theme-foreground-faint)"})], {x: {type: "band", domain: gaps.map((d) => d.occupation), padding: 0.2}}) : null,
   caption: "One bar per occupation. Red pays less than the US."
+})}
+${tile({
+  href: "./neighbors", eyebrow: "BLS and Census · yearly and quarterly", title: "Virginia and its neighbors",
+  question: "How does Virginia's health care pay compare with nearby states, and are health workers moving in or out?",
+  stat: nbRanks.length ? `${nbTop} of ${nbRanks.length}` : "—", statNote: "occupations where Virginia pays in the top half of the region",
+  chart: rnStates.length ? spark([Plot.barX(rnStates, {y: "state", x: "annual_median_wage", fill: (d) => d.state === "Virginia" ? "var(--theme-foreground-focus)" : "var(--theme-foreground-faint)"}), Plot.text(rnStates, {y: "state", x: 0, text: (d) => `${d.state} ${d3.format("$,.0f")(d.annual_median_wage)}`, textAnchor: "start", dx: 4, fontSize: 9, fill: "currentColor"})], {height: 96, y: {domain: rnStates.map((d) => d.state), padding: 0.1}}) : null,
+  caption: "Registered nurse median pay"
 })}
 ${tile({
   href: "./careers", eyebrow: "Census and BLS · quarterly and monthly", title: "Careers and turnover",
@@ -113,10 +155,17 @@ ${tile({
   chart: hc.length ? spark([Plot.areaY(hc, {x: "date", y: "employment", fill: "var(--theme-foreground-focus)", fillOpacity: 0.12}), Plot.lineY(hc, {x: "date", y: "employment", stroke: "var(--theme-foreground-focus)", strokeWidth: 2})], {y: {zero: false}}) : null,
   caption: hc.length ? `Monthly since ${hc[0].year}` : null
 })}
+${tile({
+  href: "./postings", eyebrow: "Indeed Hiring Lab · weekly", title: "Job postings",
+  question: "Are employers posting more or fewer jobs for nurses, physicians and other health workers?",
+  stat: nurseNow ? `${nurseNow.index >= 100 ? "+" : "−"}${Math.abs(Math.round(nurseNow.index - 100))}%` : "—", statNote: "nursing job postings in the US compared with February 2020",
+  chart: nurse.length ? spark([Plot.ruleY([100], {stroke: "var(--theme-foreground-faint)", strokeDasharray: "3,2"}), Plot.lineY(allJobs, {x: "date", y: "index", stroke: "var(--theme-foreground-faint)", strokeWidth: 1.5}), Plot.lineY(nurse, {x: "date", y: "index", stroke: "var(--theme-foreground-focus)", strokeWidth: 2})]) : null,
+  caption: nurse.length ? `Since ${nurse[0].date.getUTCFullYear()}. Blue is nursing, gray is all jobs.` : null
+})}
 </div>
 
 ```js
-const sources = [["hpsa", "Shortage areas"], ["hrsa_projections", "Workforce projections"], ["acs_people", "Workforce profile"], ["acs_localities", "Workers by county"], ["oews", "Pay and jobs"], ["oews_metro", "Pay by region"], ["qwi", "Pay and turnover by age"], ["jolts", "Quits and openings"], ["ces", "Monthly jobs"], ["qcew", "Quarterly jobs and wages"]];
+const sources = [["hpsa", "Shortage areas"], ["hrsa_projections", "Workforce projections"], ["nppes", "Provider registry"], ["ipeds", "Graduates"], ["acs_people", "Workforce profile"], ["acs_localities", "Workers by county"], ["oews", "Pay and jobs"], ["oews_metro", "Pay by region"], ["oews_states", "Pay in nearby states"], ["j2j", "Moves between states"], ["qwi", "Pay and turnover by age"], ["jolts", "Quits and openings"], ["ces", "Monthly jobs"], ["qcew", "Quarterly jobs and wages"], ["indeed", "Job postings"]];
 const latest = d3.max(sources, ([k]) => log[k]?.last_success ? new Date(log[k].last_success) : null);
 display(html`<div class="fresh">
   <span class="fresh-label">${latest ? `Last refreshed ${latest.toLocaleDateString("en-US", {month: "long", day: "numeric", year: "numeric"})}` : "Waiting for the first refresh"}</span>

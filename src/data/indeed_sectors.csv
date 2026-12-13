@@ -1,0 +1,3214 @@
+date,series,index
+2020-02-07,All jobs,100.19
+2020-02-14,All jobs,100.55
+2020-02-21,All jobs,99.67
+2020-02-28,All jobs,99.83
+2020-03-06,All jobs,99.86
+2020-03-13,All jobs,98.8
+2020-03-20,All jobs,95.08
+2020-03-27,All jobs,85.18
+2020-04-03,All jobs,76.74
+2020-04-10,All jobs,69.69
+2020-04-17,All jobs,66.32
+2020-04-24,All jobs,63.84
+2020-05-01,All jobs,62.32
+2020-05-08,All jobs,61.82
+2020-05-15,All jobs,62.11
+2020-05-22,All jobs,63.72
+2020-05-29,All jobs,64.48
+2020-06-05,All jobs,67.08
+2020-06-12,All jobs,68.58
+2020-06-19,All jobs,71.29
+2020-06-26,All jobs,73.52
+2020-07-03,All jobs,75.03
+2020-07-10,All jobs,76.69
+2020-07-17,All jobs,78.56
+2020-07-24,All jobs,80.05
+2020-07-31,All jobs,82.15
+2020-08-07,All jobs,82.67
+2020-08-14,All jobs,82.69
+2020-08-21,All jobs,82.96
+2020-08-28,All jobs,83.71
+2020-09-04,All jobs,84.71
+2020-09-11,All jobs,85.5
+2020-09-18,All jobs,86.64
+2020-09-25,All jobs,87.85
+2020-10-02,All jobs,88.81
+2020-10-09,All jobs,89.7
+2020-10-16,All jobs,90.74
+2020-10-23,All jobs,91.15
+2020-10-30,All jobs,91.75
+2020-11-06,All jobs,92.75
+2020-11-13,All jobs,93.71
+2020-11-20,All jobs,93.66
+2020-11-27,All jobs,94.57
+2020-12-04,All jobs,94.1
+2020-12-11,All jobs,94.56
+2020-12-18,All jobs,95.33
+2020-12-25,All jobs,95.07
+2021-01-01,All jobs,95.3
+2021-01-08,All jobs,95.79
+2021-01-15,All jobs,98.07
+2021-01-22,All jobs,98.99
+2021-01-29,All jobs,99.56
+2021-02-05,All jobs,101.07
+2021-02-12,All jobs,102.74
+2021-02-19,All jobs,104.51
+2021-02-26,All jobs,105.43
+2021-03-05,All jobs,106.81
+2021-03-12,All jobs,108.86
+2021-03-19,All jobs,111.31
+2021-03-26,All jobs,114.18
+2021-04-02,All jobs,117.52
+2021-04-09,All jobs,120.04
+2021-04-16,All jobs,121.78
+2021-04-23,All jobs,124.75
+2021-04-30,All jobs,126.23
+2021-05-07,All jobs,126.89
+2021-05-14,All jobs,129.0
+2021-05-21,All jobs,129.53
+2021-05-28,All jobs,130.22
+2021-06-04,All jobs,131.74
+2021-06-11,All jobs,132.39
+2021-06-18,All jobs,133.68
+2021-06-25,All jobs,134.93
+2021-07-02,All jobs,136.66
+2021-07-09,All jobs,137.36
+2021-07-16,All jobs,137.41
+2021-07-23,All jobs,138.3
+2021-07-30,All jobs,136.46
+2021-08-06,All jobs,137.53
+2021-08-13,All jobs,138.45
+2021-08-20,All jobs,139.73
+2021-08-27,All jobs,141.24
+2021-09-03,All jobs,141.84
+2021-09-10,All jobs,142.55
+2021-09-17,All jobs,143.03
+2021-09-24,All jobs,144.31
+2021-10-01,All jobs,144.84
+2021-10-08,All jobs,146.04
+2021-10-15,All jobs,146.71
+2021-10-22,All jobs,147.67
+2021-10-29,All jobs,148.81
+2021-11-05,All jobs,150.66
+2021-11-12,All jobs,152.22
+2021-11-19,All jobs,154.05
+2021-11-26,All jobs,155.1
+2021-12-03,All jobs,154.98
+2021-12-10,All jobs,157.36
+2021-12-17,All jobs,158.21
+2021-12-24,All jobs,157.66
+2021-12-31,All jobs,157.36
+2022-01-07,All jobs,156.23
+2022-01-14,All jobs,156.13
+2022-01-21,All jobs,156.49
+2022-01-28,All jobs,156.74
+2022-02-04,All jobs,158.09
+2022-02-11,All jobs,158.85
+2022-02-18,All jobs,159.7
+2022-02-25,All jobs,160.18
+2022-03-04,All jobs,160.32
+2022-03-11,All jobs,160.26
+2022-03-18,All jobs,160.49
+2022-03-25,All jobs,160.19
+2022-04-01,All jobs,161.11
+2022-04-08,All jobs,160.22
+2022-04-15,All jobs,157.96
+2022-04-22,All jobs,160.19
+2022-04-29,All jobs,160.09
+2022-05-06,All jobs,160.57
+2022-05-13,All jobs,160.01
+2022-05-20,All jobs,160.8
+2022-05-27,All jobs,160.53
+2022-06-03,All jobs,159.9
+2022-06-10,All jobs,158.94
+2022-06-17,All jobs,158.41
+2022-06-24,All jobs,158.18
+2022-07-01,All jobs,157.26
+2022-07-08,All jobs,156.54
+2022-07-15,All jobs,155.52
+2022-07-22,All jobs,154.75
+2022-07-29,All jobs,154.61
+2022-08-05,All jobs,154.68
+2022-08-12,All jobs,154.16
+2022-08-19,All jobs,152.9
+2022-08-26,All jobs,152.31
+2022-09-02,All jobs,151.86
+2022-09-09,All jobs,151.21
+2022-09-16,All jobs,150.61
+2022-09-23,All jobs,149.63
+2022-09-30,All jobs,149.43
+2022-10-07,All jobs,148.93
+2022-10-14,All jobs,148.78
+2022-10-21,All jobs,148.47
+2022-10-28,All jobs,147.58
+2022-11-04,All jobs,147.83
+2022-11-11,All jobs,148.12
+2022-11-18,All jobs,148.05
+2022-11-25,All jobs,147.29
+2022-12-02,All jobs,146.23
+2022-12-09,All jobs,144.73
+2022-12-16,All jobs,144.5
+2022-12-23,All jobs,143.84
+2022-12-30,All jobs,142.95
+2023-01-06,All jobs,141.2
+2023-01-13,All jobs,140.84
+2023-01-20,All jobs,140.19
+2023-01-27,All jobs,139.68
+2023-02-03,All jobs,138.82
+2023-02-10,All jobs,137.24
+2023-02-17,All jobs,135.95
+2023-02-24,All jobs,135.0
+2023-03-03,All jobs,133.74
+2023-03-10,All jobs,133.38
+2023-03-17,All jobs,136.48
+2023-03-24,All jobs,135.76
+2023-03-31,All jobs,135.53
+2023-04-07,All jobs,135.6
+2023-04-14,All jobs,136.45
+2023-04-21,All jobs,135.99
+2023-04-28,All jobs,136.32
+2023-05-05,All jobs,135.57
+2023-05-12,All jobs,134.4
+2023-05-19,All jobs,134.19
+2023-05-26,All jobs,134.54
+2023-06-02,All jobs,133.56
+2023-06-09,All jobs,132.32
+2023-06-16,All jobs,131.69
+2023-06-23,All jobs,131.12
+2023-06-30,All jobs,130.29
+2023-07-07,All jobs,129.34
+2023-07-14,All jobs,129.49
+2023-07-21,All jobs,129.31
+2023-07-28,All jobs,129.19
+2023-08-04,All jobs,129.3
+2023-08-11,All jobs,128.85
+2023-08-18,All jobs,128.34
+2023-08-25,All jobs,127.86
+2023-09-01,All jobs,127.74
+2023-09-08,All jobs,127.71
+2023-09-15,All jobs,127.95
+2023-09-22,All jobs,125.94
+2023-09-29,All jobs,125.77
+2023-10-06,All jobs,125.35
+2023-10-13,All jobs,125.11
+2023-10-20,All jobs,124.84
+2023-10-27,All jobs,124.33
+2023-11-03,All jobs,124.39
+2023-11-10,All jobs,123.68
+2023-11-17,All jobs,123.28
+2023-11-24,All jobs,122.4
+2023-12-01,All jobs,121.87
+2023-12-08,All jobs,121.83
+2023-12-15,All jobs,121.8
+2023-12-22,All jobs,120.42
+2023-12-29,All jobs,120.7
+2024-01-05,All jobs,119.92
+2024-01-12,All jobs,119.79
+2024-01-19,All jobs,119.17
+2024-01-26,All jobs,118.64
+2024-02-02,All jobs,118.18
+2024-02-09,All jobs,118.19
+2024-02-16,All jobs,118.46
+2024-02-23,All jobs,118.1
+2024-03-01,All jobs,118.02
+2024-03-08,All jobs,118.4
+2024-03-15,All jobs,118.94
+2024-03-22,All jobs,118.59
+2024-03-29,All jobs,118.74
+2024-04-05,All jobs,119.17
+2024-04-12,All jobs,119.25
+2024-04-19,All jobs,118.37
+2024-04-26,All jobs,117.42
+2024-05-03,All jobs,117.16
+2024-05-10,All jobs,116.68
+2024-05-17,All jobs,116.31
+2024-05-24,All jobs,114.04
+2024-05-31,All jobs,114.8
+2024-06-07,All jobs,114.81
+2024-06-14,All jobs,114.54
+2024-06-21,All jobs,113.88
+2024-06-28,All jobs,113.26
+2024-07-05,All jobs,113.75
+2024-07-12,All jobs,113.43
+2024-07-19,All jobs,113.41
+2024-07-26,All jobs,114.02
+2024-08-02,All jobs,114.32
+2024-08-09,All jobs,113.91
+2024-08-16,All jobs,113.44
+2024-08-23,All jobs,112.78
+2024-08-30,All jobs,112.29
+2024-09-06,All jobs,112.12
+2024-09-13,All jobs,112.39
+2024-09-20,All jobs,112.71
+2024-09-27,All jobs,112.47
+2024-10-04,All jobs,112.08
+2024-10-11,All jobs,111.07
+2024-10-18,All jobs,109.52
+2024-10-25,All jobs,108.17
+2024-11-01,All jobs,108.55
+2024-11-08,All jobs,109.16
+2024-11-15,All jobs,109.61
+2024-11-22,All jobs,109.69
+2024-11-29,All jobs,110.32
+2024-12-06,All jobs,110.19
+2024-12-13,All jobs,110.38
+2024-12-20,All jobs,109.87
+2024-12-27,All jobs,110.51
+2025-01-03,All jobs,110.57
+2025-01-10,All jobs,110.33
+2025-01-17,All jobs,110.18
+2025-01-24,All jobs,109.93
+2025-01-31,All jobs,109.6
+2025-02-07,All jobs,109.39
+2025-02-14,All jobs,109.53
+2025-02-21,All jobs,109.03
+2025-02-28,All jobs,108.99
+2025-03-07,All jobs,108.36
+2025-03-14,All jobs,107.79
+2025-03-21,All jobs,107.52
+2025-03-28,All jobs,106.9
+2025-04-04,All jobs,106.89
+2025-04-11,All jobs,107.06
+2025-04-18,All jobs,106.96
+2025-04-25,All jobs,106.3
+2025-05-02,All jobs,105.94
+2025-05-09,All jobs,105.87
+2025-05-16,All jobs,105.97
+2025-05-23,All jobs,105.99
+2025-05-30,All jobs,105.53
+2025-06-06,All jobs,105.8
+2025-06-13,All jobs,105.31
+2025-06-20,All jobs,105.13
+2025-06-27,All jobs,104.97
+2025-07-04,All jobs,104.72
+2025-07-11,All jobs,104.03
+2025-07-18,All jobs,103.95
+2025-07-25,All jobs,104.33
+2025-08-01,All jobs,104.75
+2025-08-08,All jobs,104.68
+2025-08-15,All jobs,104.8
+2025-08-22,All jobs,105.09
+2025-08-29,All jobs,104.44
+2025-09-05,All jobs,103.57
+2025-09-12,All jobs,103.35
+2025-09-19,All jobs,102.58
+2025-09-26,All jobs,101.75
+2025-10-03,All jobs,101.32
+2025-10-10,All jobs,101.22
+2025-10-17,All jobs,100.96
+2025-10-24,All jobs,100.54
+2025-10-31,All jobs,100.58
+2025-11-07,All jobs,100.71
+2025-11-14,All jobs,101.0
+2025-11-21,All jobs,101.72
+2025-11-28,All jobs,102.4
+2025-12-05,All jobs,102.06
+2025-12-12,All jobs,102.15
+2025-12-19,All jobs,103.31
+2025-12-26,All jobs,104.08
+2026-01-02,All jobs,103.03
+2026-01-09,All jobs,102.37
+2026-01-16,All jobs,103.28
+2026-01-23,All jobs,104.27
+2026-01-30,All jobs,103.88
+2026-02-06,All jobs,103.67
+2026-02-13,All jobs,104.56
+2026-02-20,All jobs,105.29
+2026-02-27,All jobs,105.47
+2026-03-06,All jobs,105.32
+2026-03-13,All jobs,104.76
+2026-03-20,All jobs,104.25
+2026-03-27,All jobs,103.91
+2026-04-03,All jobs,104.09
+2026-04-10,All jobs,105.17
+2026-04-17,All jobs,105.02
+2026-04-24,All jobs,105.17
+2026-05-01,All jobs,104.59
+2026-05-08,All jobs,104.6
+2026-05-15,All jobs,103.81
+2026-05-22,All jobs,103.93
+2026-05-29,All jobs,102.59
+2026-06-05,All jobs,102.17
+2026-06-12,All jobs,102.41
+2026-06-19,All jobs,103.04
+2026-06-26,All jobs,103.28
+2026-07-03,All jobs,102.95
+2026-07-10,All jobs,103.17
+2026-07-17,All jobs,103.62
+2026-07-24,All jobs,104.01
+2026-07-31,All jobs,103.98
+2026-08-07,All jobs,103.6
+2026-08-14,All jobs,103.72
+2026-08-21,All jobs,103.79
+2026-08-28,All jobs,103.87
+2026-09-04,All jobs,104.37
+2026-09-11,All jobs,105.47
+2026-09-18,All jobs,105.89
+2026-09-25,All jobs,106.21
+2026-10-02,All jobs,106.19
+2026-10-09,All jobs,106.45
+2026-10-16,All jobs,106.1
+2026-10-23,All jobs,105.96
+2026-10-30,All jobs,106.06
+2026-11-06,All jobs,106.53
+2026-11-13,All jobs,107.45
+2026-11-20,All jobs,107.64
+2026-11-27,All jobs,108.03
+2026-12-04,All jobs,107.13
+2020-02-07,Dental,101.07
+2020-02-14,Dental,99.75
+2020-02-21,Dental,99.48
+2020-02-28,Dental,100.03
+2020-03-06,Dental,100.03
+2020-03-13,Dental,96.8
+2020-03-20,Dental,91.34
+2020-03-27,Dental,73.15
+2020-04-03,Dental,58.43
+2020-04-10,Dental,46.1
+2020-04-17,Dental,36.86
+2020-04-24,Dental,34.72
+2020-05-01,Dental,35.51
+2020-05-08,Dental,39.18
+2020-05-15,Dental,43.88
+2020-05-22,Dental,53.21
+2020-05-29,Dental,61.15
+2020-06-05,Dental,71.01
+2020-06-12,Dental,77.64
+2020-06-19,Dental,82.75
+2020-06-26,Dental,87.9
+2020-07-03,Dental,91.7
+2020-07-10,Dental,95.89
+2020-07-17,Dental,97.35
+2020-07-24,Dental,100.35
+2020-07-31,Dental,102.23
+2020-08-07,Dental,103.51
+2020-08-14,Dental,105.9
+2020-08-21,Dental,106.18
+2020-08-28,Dental,106.34
+2020-09-04,Dental,108.52
+2020-09-11,Dental,108.99
+2020-09-18,Dental,110.08
+2020-09-25,Dental,112.14
+2020-10-02,Dental,112.18
+2020-10-09,Dental,111.84
+2020-10-16,Dental,113.2
+2020-10-23,Dental,112.25
+2020-10-30,Dental,111.2
+2020-11-06,Dental,111.07
+2020-11-13,Dental,109.37
+2020-11-20,Dental,108.78
+2020-11-27,Dental,107.29
+2020-12-04,Dental,104.81
+2020-12-11,Dental,104.53
+2020-12-18,Dental,105.75
+2020-12-25,Dental,105.72
+2021-01-01,Dental,105.71
+2021-01-08,Dental,106.49
+2021-01-15,Dental,110.84
+2021-01-22,Dental,116.9
+2021-01-29,Dental,118.79
+2021-02-05,Dental,120.29
+2021-02-12,Dental,121.93
+2021-02-19,Dental,122.83
+2021-02-26,Dental,124.39
+2021-03-05,Dental,125.2
+2021-03-12,Dental,127.09
+2021-03-19,Dental,127.87
+2021-03-26,Dental,129.16
+2021-04-02,Dental,130.46
+2021-04-09,Dental,133.45
+2021-04-16,Dental,134.99
+2021-04-23,Dental,137.12
+2021-04-30,Dental,138.44
+2021-05-07,Dental,139.55
+2021-05-14,Dental,140.62
+2021-05-21,Dental,140.84
+2021-05-28,Dental,140.53
+2021-06-04,Dental,141.54
+2021-06-11,Dental,141.27
+2021-06-18,Dental,143.27
+2021-06-25,Dental,143.52
+2021-07-02,Dental,145.41
+2021-07-09,Dental,148.4
+2021-07-16,Dental,145.71
+2021-07-23,Dental,147.7
+2021-07-30,Dental,141.44
+2021-08-06,Dental,141.63
+2021-08-13,Dental,143.71
+2021-08-20,Dental,144.51
+2021-08-27,Dental,144.87
+2021-09-03,Dental,145.57
+2021-09-10,Dental,145.68
+2021-09-17,Dental,145.67
+2021-09-24,Dental,146.96
+2021-10-01,Dental,148.6
+2021-10-08,Dental,148.23
+2021-10-15,Dental,146.42
+2021-10-22,Dental,147.03
+2021-10-29,Dental,147.91
+2021-11-05,Dental,149.89
+2021-11-12,Dental,150.55
+2021-11-19,Dental,148.98
+2021-11-26,Dental,148.76
+2021-12-03,Dental,148.81
+2021-12-10,Dental,151.53
+2021-12-17,Dental,147.88
+2021-12-24,Dental,148.11
+2021-12-31,Dental,148.57
+2022-01-07,Dental,147.78
+2022-01-14,Dental,145.16
+2022-01-21,Dental,143.32
+2022-01-28,Dental,141.98
+2022-02-04,Dental,141.55
+2022-02-11,Dental,143.2
+2022-02-18,Dental,145.09
+2022-02-25,Dental,146.18
+2022-03-04,Dental,142.7
+2022-03-11,Dental,147.0
+2022-03-18,Dental,147.22
+2022-03-25,Dental,147.06
+2022-04-01,Dental,147.71
+2022-04-08,Dental,148.64
+2022-04-15,Dental,146.72
+2022-04-22,Dental,152.89
+2022-04-29,Dental,155.53
+2022-05-06,Dental,149.81
+2022-05-13,Dental,147.57
+2022-05-20,Dental,149.08
+2022-05-27,Dental,150.38
+2022-06-03,Dental,154.5
+2022-06-10,Dental,156.27
+2022-06-17,Dental,158.01
+2022-06-24,Dental,158.53
+2022-07-01,Dental,162.53
+2022-07-08,Dental,172.71
+2022-07-15,Dental,169.86
+2022-07-22,Dental,172.63
+2022-07-29,Dental,173.65
+2022-08-05,Dental,173.58
+2022-08-12,Dental,173.78
+2022-08-19,Dental,173.64
+2022-08-26,Dental,172.39
+2022-09-02,Dental,175.14
+2022-09-09,Dental,173.23
+2022-09-16,Dental,164.88
+2022-09-23,Dental,162.14
+2022-09-30,Dental,161.56
+2022-10-07,Dental,161.79
+2022-10-14,Dental,162.24
+2022-10-21,Dental,163.08
+2022-10-28,Dental,166.19
+2022-11-04,Dental,168.02
+2022-11-11,Dental,174.76
+2022-11-18,Dental,166.91
+2022-11-25,Dental,167.06
+2022-12-02,Dental,166.89
+2022-12-09,Dental,166.45
+2022-12-16,Dental,168.25
+2022-12-23,Dental,168.14
+2022-12-30,Dental,167.96
+2023-01-06,Dental,167.76
+2023-01-13,Dental,170.55
+2023-01-20,Dental,174.27
+2023-01-27,Dental,173.23
+2023-02-03,Dental,171.44
+2023-02-10,Dental,170.81
+2023-02-17,Dental,170.8
+2023-02-24,Dental,170.78
+2023-03-03,Dental,169.62
+2023-03-10,Dental,169.14
+2023-03-17,Dental,172.92
+2023-03-24,Dental,172.0
+2023-03-31,Dental,172.86
+2023-04-07,Dental,172.57
+2023-04-14,Dental,171.37
+2023-04-21,Dental,170.38
+2023-04-28,Dental,171.33
+2023-05-05,Dental,170.57
+2023-05-12,Dental,168.28
+2023-05-19,Dental,168.08
+2023-05-26,Dental,168.52
+2023-06-02,Dental,169.04
+2023-06-09,Dental,168.28
+2023-06-16,Dental,168.12
+2023-06-23,Dental,169.28
+2023-06-30,Dental,169.21
+2023-07-07,Dental,168.56
+2023-07-14,Dental,170.15
+2023-07-21,Dental,173.74
+2023-07-28,Dental,175.03
+2023-08-04,Dental,176.34
+2023-08-11,Dental,176.77
+2023-08-18,Dental,177.68
+2023-08-25,Dental,179.64
+2023-09-01,Dental,181.01
+2023-09-08,Dental,181.78
+2023-09-15,Dental,180.13
+2023-09-22,Dental,177.53
+2023-09-29,Dental,176.66
+2023-10-06,Dental,174.37
+2023-10-13,Dental,172.33
+2023-10-20,Dental,172.28
+2023-10-27,Dental,171.6
+2023-11-03,Dental,172.67
+2023-11-10,Dental,171.15
+2023-11-17,Dental,165.38
+2023-11-24,Dental,162.22
+2023-12-01,Dental,159.01
+2023-12-08,Dental,157.89
+2023-12-15,Dental,155.09
+2023-12-22,Dental,154.15
+2023-12-29,Dental,153.93
+2024-01-05,Dental,151.31
+2024-01-12,Dental,153.03
+2024-01-19,Dental,153.3
+2024-01-26,Dental,153.52
+2024-02-02,Dental,152.42
+2024-02-09,Dental,151.05
+2024-02-16,Dental,150.94
+2024-02-23,Dental,149.26
+2024-03-01,Dental,150.8
+2024-03-08,Dental,150.95
+2024-03-15,Dental,150.32
+2024-03-22,Dental,151.3
+2024-03-29,Dental,152.61
+2024-04-05,Dental,151.2
+2024-04-12,Dental,151.0
+2024-04-19,Dental,151.36
+2024-04-26,Dental,150.43
+2024-05-03,Dental,151.11
+2024-05-10,Dental,149.92
+2024-05-17,Dental,148.58
+2024-05-24,Dental,146.15
+2024-05-31,Dental,147.16
+2024-06-07,Dental,147.22
+2024-06-14,Dental,146.87
+2024-06-21,Dental,146.15
+2024-06-28,Dental,145.02
+2024-07-05,Dental,143.87
+2024-07-12,Dental,144.19
+2024-07-19,Dental,145.52
+2024-07-26,Dental,145.58
+2024-08-02,Dental,145.53
+2024-08-09,Dental,145.56
+2024-08-16,Dental,145.08
+2024-08-23,Dental,145.34
+2024-08-30,Dental,144.96
+2024-09-06,Dental,143.98
+2024-09-13,Dental,144.62
+2024-09-20,Dental,144.56
+2024-09-27,Dental,143.76
+2024-10-04,Dental,141.16
+2024-10-11,Dental,139.57
+2024-10-18,Dental,137.84
+2024-10-25,Dental,136.12
+2024-11-01,Dental,138.6
+2024-11-08,Dental,140.35
+2024-11-15,Dental,142.14
+2024-11-22,Dental,142.87
+2024-11-29,Dental,144.92
+2024-12-06,Dental,145.0
+2024-12-13,Dental,147.51
+2024-12-20,Dental,149.38
+2024-12-27,Dental,149.84
+2025-01-03,Dental,148.85
+2025-01-10,Dental,149.06
+2025-01-17,Dental,151.23
+2025-01-24,Dental,153.71
+2025-01-31,Dental,151.94
+2025-02-07,Dental,151.74
+2025-02-14,Dental,150.98
+2025-02-21,Dental,149.59
+2025-02-28,Dental,147.37
+2025-03-07,Dental,147.07
+2025-03-14,Dental,145.35
+2025-03-21,Dental,143.34
+2025-03-28,Dental,140.89
+2025-04-04,Dental,140.72
+2025-04-11,Dental,139.64
+2025-04-18,Dental,138.69
+2025-04-25,Dental,137.77
+2025-05-02,Dental,138.3
+2025-05-09,Dental,138.83
+2025-05-16,Dental,141.58
+2025-05-23,Dental,144.32
+2025-05-30,Dental,142.74
+2025-06-06,Dental,142.38
+2025-06-13,Dental,140.76
+2025-06-20,Dental,139.62
+2025-06-27,Dental,138.42
+2025-07-04,Dental,137.3
+2025-07-11,Dental,137.11
+2025-07-18,Dental,136.34
+2025-07-25,Dental,137.89
+2025-08-01,Dental,138.96
+2025-08-08,Dental,139.13
+2025-08-15,Dental,138.11
+2025-08-22,Dental,137.4
+2025-08-29,Dental,137.02
+2025-09-05,Dental,136.56
+2025-09-12,Dental,136.33
+2025-09-19,Dental,136.47
+2025-09-26,Dental,136.97
+2025-10-03,Dental,137.43
+2025-10-10,Dental,137.7
+2025-10-17,Dental,137.97
+2025-10-24,Dental,136.54
+2025-10-31,Dental,135.47
+2025-11-07,Dental,133.72
+2025-11-14,Dental,132.22
+2025-11-21,Dental,132.22
+2025-11-28,Dental,132.71
+2025-12-05,Dental,131.61
+2025-12-12,Dental,131.26
+2025-12-19,Dental,132.97
+2025-12-26,Dental,132.38
+2026-01-02,Dental,130.43
+2026-01-09,Dental,128.79
+2026-01-16,Dental,134.56
+2026-01-23,Dental,141.15
+2026-01-30,Dental,141.54
+2026-02-06,Dental,139.55
+2026-02-13,Dental,140.55
+2026-02-20,Dental,141.61
+2026-02-27,Dental,139.02
+2026-03-06,Dental,138.17
+2026-03-13,Dental,136.0
+2026-03-20,Dental,135.16
+2026-03-27,Dental,132.84
+2026-04-03,Dental,129.47
+2026-04-10,Dental,127.81
+2026-04-17,Dental,126.44
+2026-04-24,Dental,126.25
+2026-05-01,Dental,126.34
+2026-05-08,Dental,124.48
+2026-05-15,Dental,123.37
+2026-05-22,Dental,122.67
+2026-05-29,Dental,121.55
+2026-06-05,Dental,123.72
+2026-06-12,Dental,123.72
+2026-06-19,Dental,122.38
+2026-06-26,Dental,123.11
+2026-07-03,Dental,121.09
+2026-07-10,Dental,122.83
+2026-07-17,Dental,124.6
+2026-07-24,Dental,126.7
+2026-07-31,Dental,127.55
+2026-08-07,Dental,127.45
+2026-08-14,Dental,126.84
+2026-08-21,Dental,128.42
+2026-08-28,Dental,128.49
+2026-09-04,Dental,128.68
+2026-09-11,Dental,129.28
+2026-09-18,Dental,129.24
+2026-09-25,Dental,128.62
+2026-10-02,Dental,128.36
+2026-10-09,Dental,128.04
+2026-10-16,Dental,128.45
+2026-10-23,Dental,128.79
+2026-10-30,Dental,128.73
+2026-11-06,Dental,129.63
+2026-11-13,Dental,129.77
+2026-11-20,Dental,128.93
+2026-11-27,Dental,128.4
+2026-12-04,Dental,127.17
+2020-02-07,Medical Information,100.29
+2020-02-14,Medical Information,101.11
+2020-02-21,Medical Information,101.94
+2020-02-28,Medical Information,102.57
+2020-03-06,Medical Information,103.45
+2020-03-13,Medical Information,102.05
+2020-03-20,Medical Information,100.94
+2020-03-27,Medical Information,90.38
+2020-04-03,Medical Information,74.97
+2020-04-10,Medical Information,64.42
+2020-04-17,Medical Information,58.15
+2020-04-24,Medical Information,53.96
+2020-05-01,Medical Information,51.19
+2020-05-08,Medical Information,49.99
+2020-05-15,Medical Information,49.42
+2020-05-22,Medical Information,51.29
+2020-05-29,Medical Information,52.76
+2020-06-05,Medical Information,55.48
+2020-06-12,Medical Information,57.94
+2020-06-19,Medical Information,61.2
+2020-06-26,Medical Information,64.93
+2020-07-03,Medical Information,67.79
+2020-07-10,Medical Information,71.35
+2020-07-17,Medical Information,75.63
+2020-07-24,Medical Information,78.8
+2020-07-31,Medical Information,81.85
+2020-08-07,Medical Information,83.79
+2020-08-14,Medical Information,86.14
+2020-08-21,Medical Information,88.66
+2020-08-28,Medical Information,91.04
+2020-09-04,Medical Information,93.74
+2020-09-11,Medical Information,95.97
+2020-09-18,Medical Information,97.74
+2020-09-25,Medical Information,99.44
+2020-10-02,Medical Information,100.49
+2020-10-09,Medical Information,102.48
+2020-10-16,Medical Information,104.2
+2020-10-23,Medical Information,105.43
+2020-10-30,Medical Information,106.97
+2020-11-06,Medical Information,108.04
+2020-11-13,Medical Information,108.08
+2020-11-20,Medical Information,108.79
+2020-11-27,Medical Information,109.99
+2020-12-04,Medical Information,108.94
+2020-12-11,Medical Information,109.27
+2020-12-18,Medical Information,109.78
+2020-12-25,Medical Information,110.39
+2021-01-01,Medical Information,110.22
+2021-01-08,Medical Information,110.27
+2021-01-15,Medical Information,113.2
+2021-01-22,Medical Information,116.07
+2021-01-29,Medical Information,118.76
+2021-02-05,Medical Information,120.54
+2021-02-12,Medical Information,122.73
+2021-02-19,Medical Information,123.62
+2021-02-26,Medical Information,123.59
+2021-03-05,Medical Information,124.63
+2021-03-12,Medical Information,125.53
+2021-03-19,Medical Information,127.11
+2021-03-26,Medical Information,129.34
+2021-04-02,Medical Information,132.58
+2021-04-09,Medical Information,135.2
+2021-04-16,Medical Information,137.44
+2021-04-23,Medical Information,139.82
+2021-04-30,Medical Information,141.49
+2021-05-07,Medical Information,143.93
+2021-05-14,Medical Information,145.87
+2021-05-21,Medical Information,146.14
+2021-05-28,Medical Information,147.04
+2021-06-04,Medical Information,148.51
+2021-06-11,Medical Information,149.11
+2021-06-18,Medical Information,150.23
+2021-06-25,Medical Information,150.12
+2021-07-02,Medical Information,152.77
+2021-07-09,Medical Information,155.98
+2021-07-16,Medical Information,156.93
+2021-07-23,Medical Information,158.44
+2021-07-30,Medical Information,158.85
+2021-08-06,Medical Information,161.33
+2021-08-13,Medical Information,163.91
+2021-08-20,Medical Information,168.85
+2021-08-27,Medical Information,173.19
+2021-09-03,Medical Information,176.93
+2021-09-10,Medical Information,178.52
+2021-09-17,Medical Information,181.25
+2021-09-24,Medical Information,181.87
+2021-10-01,Medical Information,184.45
+2021-10-08,Medical Information,185.97
+2021-10-15,Medical Information,186.32
+2021-10-22,Medical Information,187.17
+2021-10-29,Medical Information,187.37
+2021-11-05,Medical Information,186.26
+2021-11-12,Medical Information,186.17
+2021-11-19,Medical Information,186.97
+2021-11-26,Medical Information,187.34
+2021-12-03,Medical Information,188.64
+2021-12-10,Medical Information,189.58
+2021-12-17,Medical Information,190.37
+2021-12-24,Medical Information,189.4
+2021-12-31,Medical Information,190.43
+2022-01-07,Medical Information,190.06
+2022-01-14,Medical Information,191.02
+2022-01-21,Medical Information,191.03
+2022-01-28,Medical Information,191.54
+2022-02-04,Medical Information,190.43
+2022-02-11,Medical Information,189.91
+2022-02-18,Medical Information,186.64
+2022-02-25,Medical Information,186.66
+2022-03-04,Medical Information,186.99
+2022-03-11,Medical Information,186.67
+2022-03-18,Medical Information,185.78
+2022-03-25,Medical Information,185.23
+2022-04-01,Medical Information,183.29
+2022-04-08,Medical Information,180.97
+2022-04-15,Medical Information,176.82
+2022-04-22,Medical Information,178.23
+2022-04-29,Medical Information,178.0
+2022-05-06,Medical Information,178.09
+2022-05-13,Medical Information,177.0
+2022-05-20,Medical Information,178.08
+2022-05-27,Medical Information,179.1
+2022-06-03,Medical Information,189.02
+2022-06-10,Medical Information,188.15
+2022-06-17,Medical Information,186.71
+2022-06-24,Medical Information,185.12
+2022-07-01,Medical Information,178.67
+2022-07-08,Medical Information,183.15
+2022-07-15,Medical Information,181.29
+2022-07-22,Medical Information,182.03
+2022-07-29,Medical Information,181.77
+2022-08-05,Medical Information,182.11
+2022-08-12,Medical Information,181.87
+2022-08-19,Medical Information,181.65
+2022-08-26,Medical Information,179.54
+2022-09-02,Medical Information,181.88
+2022-09-09,Medical Information,183.0
+2022-09-16,Medical Information,182.26
+2022-09-23,Medical Information,180.51
+2022-09-30,Medical Information,182.4
+2022-10-07,Medical Information,181.9
+2022-10-14,Medical Information,177.94
+2022-10-21,Medical Information,175.02
+2022-10-28,Medical Information,174.91
+2022-11-04,Medical Information,173.42
+2022-11-11,Medical Information,171.93
+2022-11-18,Medical Information,171.47
+2022-11-25,Medical Information,170.13
+2022-12-02,Medical Information,169.73
+2022-12-09,Medical Information,167.81
+2022-12-16,Medical Information,168.4
+2022-12-23,Medical Information,167.29
+2022-12-30,Medical Information,166.77
+2023-01-06,Medical Information,165.99
+2023-01-13,Medical Information,166.94
+2023-01-20,Medical Information,164.94
+2023-01-27,Medical Information,164.08
+2023-02-03,Medical Information,163.73
+2023-02-10,Medical Information,162.12
+2023-02-17,Medical Information,161.92
+2023-02-24,Medical Information,162.29
+2023-03-03,Medical Information,160.52
+2023-03-10,Medical Information,160.17
+2023-03-17,Medical Information,160.16
+2023-03-24,Medical Information,159.71
+2023-03-31,Medical Information,157.95
+2023-04-07,Medical Information,156.11
+2023-04-14,Medical Information,155.84
+2023-04-21,Medical Information,153.17
+2023-04-28,Medical Information,153.51
+2023-05-05,Medical Information,150.25
+2023-05-12,Medical Information,144.86
+2023-05-19,Medical Information,144.14
+2023-05-26,Medical Information,142.86
+2023-06-02,Medical Information,142.63
+2023-06-09,Medical Information,141.56
+2023-06-16,Medical Information,141.16
+2023-06-23,Medical Information,141.32
+2023-06-30,Medical Information,139.72
+2023-07-07,Medical Information,137.79
+2023-07-14,Medical Information,137.31
+2023-07-21,Medical Information,137.01
+2023-07-28,Medical Information,135.98
+2023-08-04,Medical Information,136.43
+2023-08-11,Medical Information,136.44
+2023-08-18,Medical Information,134.32
+2023-08-25,Medical Information,133.4
+2023-09-01,Medical Information,132.89
+2023-09-08,Medical Information,132.4
+2023-09-15,Medical Information,132.7
+2023-09-22,Medical Information,130.36
+2023-09-29,Medical Information,130.12
+2023-10-06,Medical Information,129.27
+2023-10-13,Medical Information,128.15
+2023-10-20,Medical Information,127.24
+2023-10-27,Medical Information,126.91
+2023-11-03,Medical Information,126.4
+2023-11-10,Medical Information,124.95
+2023-11-17,Medical Information,123.29
+2023-11-24,Medical Information,122.78
+2023-12-01,Medical Information,122.7
+2023-12-08,Medical Information,123.88
+2023-12-15,Medical Information,123.45
+2023-12-22,Medical Information,122.31
+2023-12-29,Medical Information,121.88
+2024-01-05,Medical Information,121.3
+2024-01-12,Medical Information,121.14
+2024-01-19,Medical Information,120.3
+2024-01-26,Medical Information,120.24
+2024-02-02,Medical Information,119.75
+2024-02-09,Medical Information,119.7
+2024-02-16,Medical Information,118.78
+2024-02-23,Medical Information,118.01
+2024-03-01,Medical Information,118.92
+2024-03-08,Medical Information,118.49
+2024-03-15,Medical Information,118.53
+2024-03-22,Medical Information,118.64
+2024-03-29,Medical Information,118.3
+2024-04-05,Medical Information,117.44
+2024-04-12,Medical Information,116.75
+2024-04-19,Medical Information,115.87
+2024-04-26,Medical Information,114.46
+2024-05-03,Medical Information,114.14
+2024-05-10,Medical Information,113.4
+2024-05-17,Medical Information,113.5
+2024-05-24,Medical Information,110.33
+2024-05-31,Medical Information,112.42
+2024-06-07,Medical Information,112.74
+2024-06-14,Medical Information,112.76
+2024-06-21,Medical Information,112.02
+2024-06-28,Medical Information,111.86
+2024-07-05,Medical Information,110.81
+2024-07-12,Medical Information,110.74
+2024-07-19,Medical Information,111.1
+2024-07-26,Medical Information,110.14
+2024-08-02,Medical Information,109.3
+2024-08-09,Medical Information,108.69
+2024-08-16,Medical Information,108.5
+2024-08-23,Medical Information,108.83
+2024-08-30,Medical Information,109.06
+2024-09-06,Medical Information,109.34
+2024-09-13,Medical Information,109.87
+2024-09-20,Medical Information,110.09
+2024-09-27,Medical Information,108.85
+2024-10-04,Medical Information,107.18
+2024-10-11,Medical Information,107.4
+2024-10-18,Medical Information,107.08
+2024-10-25,Medical Information,105.62
+2024-11-01,Medical Information,106.04
+2024-11-08,Medical Information,105.72
+2024-11-15,Medical Information,105.42
+2024-11-22,Medical Information,105.48
+2024-11-29,Medical Information,106.24
+2024-12-06,Medical Information,105.79
+2024-12-13,Medical Information,105.47
+2024-12-20,Medical Information,105.46
+2024-12-27,Medical Information,105.38
+2025-01-03,Medical Information,104.01
+2025-01-10,Medical Information,102.94
+2025-01-17,Medical Information,103.52
+2025-01-24,Medical Information,104.28
+2025-01-31,Medical Information,103.6
+2025-02-07,Medical Information,102.39
+2025-02-14,Medical Information,102.95
+2025-02-21,Medical Information,102.1
+2025-02-28,Medical Information,101.13
+2025-03-07,Medical Information,100.45
+2025-03-14,Medical Information,100.24
+2025-03-21,Medical Information,99.8
+2025-03-28,Medical Information,99.35
+2025-04-04,Medical Information,99.29
+2025-04-11,Medical Information,98.56
+2025-04-18,Medical Information,98.4
+2025-04-25,Medical Information,97.9
+2025-05-02,Medical Information,97.64
+2025-05-09,Medical Information,97.58
+2025-05-16,Medical Information,97.1
+2025-05-23,Medical Information,97.33
+2025-05-30,Medical Information,97.16
+2025-06-06,Medical Information,97.34
+2025-06-13,Medical Information,96.72
+2025-06-20,Medical Information,96.55
+2025-06-27,Medical Information,96.86
+2025-07-04,Medical Information,96.85
+2025-07-11,Medical Information,97.5
+2025-07-18,Medical Information,95.61
+2025-07-25,Medical Information,95.94
+2025-08-01,Medical Information,95.76
+2025-08-08,Medical Information,95.51
+2025-08-15,Medical Information,95.68
+2025-08-22,Medical Information,96.35
+2025-08-29,Medical Information,95.6
+2025-09-05,Medical Information,94.8
+2025-09-12,Medical Information,95.08
+2025-09-19,Medical Information,94.12
+2025-09-26,Medical Information,93.8
+2025-10-03,Medical Information,94.81
+2025-10-10,Medical Information,94.59
+2025-10-17,Medical Information,94.58
+2025-10-24,Medical Information,94.86
+2025-10-31,Medical Information,94.44
+2025-11-07,Medical Information,95.06
+2025-11-14,Medical Information,95.11
+2025-11-21,Medical Information,95.65
+2025-11-28,Medical Information,96.25
+2025-12-05,Medical Information,95.06
+2025-12-12,Medical Information,93.7
+2025-12-19,Medical Information,93.32
+2025-12-26,Medical Information,93.72
+2026-01-02,Medical Information,92.13
+2026-01-09,Medical Information,90.19
+2026-01-16,Medical Information,91.73
+2026-01-23,Medical Information,93.24
+2026-01-30,Medical Information,92.71
+2026-02-06,Medical Information,92.59
+2026-02-13,Medical Information,92.75
+2026-02-20,Medical Information,93.0
+2026-02-27,Medical Information,93.81
+2026-03-06,Medical Information,93.94
+2026-03-13,Medical Information,93.11
+2026-03-20,Medical Information,92.87
+2026-03-27,Medical Information,91.6
+2026-04-03,Medical Information,92.49
+2026-04-10,Medical Information,92.99
+2026-04-17,Medical Information,92.69
+2026-04-24,Medical Information,92.59
+2026-05-01,Medical Information,91.71
+2026-05-08,Medical Information,91.34
+2026-05-15,Medical Information,92.3
+2026-05-22,Medical Information,92.1
+2026-05-29,Medical Information,90.24
+2026-06-05,Medical Information,89.49
+2026-06-12,Medical Information,91.44
+2026-06-19,Medical Information,94.0
+2026-06-26,Medical Information,94.42
+2026-07-03,Medical Information,92.96
+2026-07-10,Medical Information,91.39
+2026-07-17,Medical Information,90.76
+2026-07-24,Medical Information,89.32
+2026-07-31,Medical Information,88.75
+2026-08-07,Medical Information,88.22
+2026-08-14,Medical Information,87.94
+2026-08-21,Medical Information,88.41
+2026-08-28,Medical Information,88.3
+2026-09-04,Medical Information,88.7
+2026-09-11,Medical Information,89.54
+2026-09-18,Medical Information,89.67
+2026-09-25,Medical Information,90.04
+2026-10-02,Medical Information,90.67
+2026-10-09,Medical Information,90.34
+2026-10-16,Medical Information,89.53
+2026-10-23,Medical Information,90.54
+2026-10-30,Medical Information,90.61
+2026-11-06,Medical Information,91.05
+2026-11-13,Medical Information,91.3
+2026-11-20,Medical Information,91.73
+2026-11-27,Medical Information,93.1
+2026-12-04,Medical Information,92.49
+2020-02-07,Medical Technician,100.41
+2020-02-14,Medical Technician,100.05
+2020-02-21,Medical Technician,100.27
+2020-02-28,Medical Technician,100.82
+2020-03-06,Medical Technician,101.43
+2020-03-13,Medical Technician,101.05
+2020-03-20,Medical Technician,98.87
+2020-03-27,Medical Technician,91.74
+2020-04-03,Medical Technician,81.89
+2020-04-10,Medical Technician,73.09
+2020-04-17,Medical Technician,67.1
+2020-04-24,Medical Technician,63.99
+2020-05-01,Medical Technician,61.28
+2020-05-08,Medical Technician,60.37
+2020-05-15,Medical Technician,58.41
+2020-05-22,Medical Technician,59.81
+2020-05-29,Medical Technician,60.41
+2020-06-05,Medical Technician,62.17
+2020-06-12,Medical Technician,63.89
+2020-06-19,Medical Technician,65.58
+2020-06-26,Medical Technician,67.98
+2020-07-03,Medical Technician,70.92
+2020-07-10,Medical Technician,74.55
+2020-07-17,Medical Technician,78.43
+2020-07-24,Medical Technician,81.83
+2020-07-31,Medical Technician,84.72
+2020-08-07,Medical Technician,87.16
+2020-08-14,Medical Technician,88.43
+2020-08-21,Medical Technician,90.37
+2020-08-28,Medical Technician,92.73
+2020-09-04,Medical Technician,94.53
+2020-09-11,Medical Technician,95.76
+2020-09-18,Medical Technician,97.85
+2020-09-25,Medical Technician,99.16
+2020-10-02,Medical Technician,100.7
+2020-10-09,Medical Technician,102.73
+2020-10-16,Medical Technician,104.16
+2020-10-23,Medical Technician,106.13
+2020-10-30,Medical Technician,107.32
+2020-11-06,Medical Technician,108.26
+2020-11-13,Medical Technician,109.73
+2020-11-20,Medical Technician,110.28
+2020-11-27,Medical Technician,111.6
+2020-12-04,Medical Technician,111.38
+2020-12-11,Medical Technician,112.02
+2020-12-18,Medical Technician,113.0
+2020-12-25,Medical Technician,113.56
+2021-01-01,Medical Technician,113.92
+2021-01-08,Medical Technician,114.58
+2021-01-15,Medical Technician,116.74
+2021-01-22,Medical Technician,117.9
+2021-01-29,Medical Technician,118.48
+2021-02-05,Medical Technician,119.92
+2021-02-12,Medical Technician,120.58
+2021-02-19,Medical Technician,120.53
+2021-02-26,Medical Technician,119.41
+2021-03-05,Medical Technician,119.73
+2021-03-12,Medical Technician,120.75
+2021-03-19,Medical Technician,122.12
+2021-03-26,Medical Technician,123.69
+2021-04-02,Medical Technician,125.83
+2021-04-09,Medical Technician,127.25
+2021-04-16,Medical Technician,128.59
+2021-04-23,Medical Technician,130.32
+2021-04-30,Medical Technician,132.02
+2021-05-07,Medical Technician,133.87
+2021-05-14,Medical Technician,136.42
+2021-05-21,Medical Technician,137.68
+2021-05-28,Medical Technician,136.98
+2021-06-04,Medical Technician,138.6
+2021-06-11,Medical Technician,139.58
+2021-06-18,Medical Technician,140.47
+2021-06-25,Medical Technician,140.4
+2021-07-02,Medical Technician,141.9
+2021-07-09,Medical Technician,144.21
+2021-07-16,Medical Technician,144.53
+2021-07-23,Medical Technician,146.27
+2021-07-30,Medical Technician,146.49
+2021-08-06,Medical Technician,149.6
+2021-08-13,Medical Technician,151.27
+2021-08-20,Medical Technician,153.82
+2021-08-27,Medical Technician,156.41
+2021-09-03,Medical Technician,159.49
+2021-09-10,Medical Technician,161.89
+2021-09-17,Medical Technician,165.01
+2021-09-24,Medical Technician,167.03
+2021-10-01,Medical Technician,168.99
+2021-10-08,Medical Technician,171.45
+2021-10-15,Medical Technician,172.67
+2021-10-22,Medical Technician,175.38
+2021-10-29,Medical Technician,176.27
+2021-11-05,Medical Technician,175.31
+2021-11-12,Medical Technician,176.35
+2021-11-19,Medical Technician,177.62
+2021-11-26,Medical Technician,179.06
+2021-12-03,Medical Technician,180.12
+2021-12-10,Medical Technician,180.78
+2021-12-17,Medical Technician,183.03
+2021-12-24,Medical Technician,185.9
+2021-12-31,Medical Technician,190.38
+2022-01-07,Medical Technician,187.77
+2022-01-14,Medical Technician,186.91
+2022-01-21,Medical Technician,188.7
+2022-01-28,Medical Technician,188.17
+2022-02-04,Medical Technician,188.49
+2022-02-11,Medical Technician,188.45
+2022-02-18,Medical Technician,188.0
+2022-02-25,Medical Technician,186.63
+2022-03-04,Medical Technician,187.12
+2022-03-11,Medical Technician,185.6
+2022-03-18,Medical Technician,184.83
+2022-03-25,Medical Technician,184.5
+2022-04-01,Medical Technician,184.4
+2022-04-08,Medical Technician,184.15
+2022-04-15,Medical Technician,180.68
+2022-04-22,Medical Technician,181.88
+2022-04-29,Medical Technician,183.52
+2022-05-06,Medical Technician,184.06
+2022-05-13,Medical Technician,182.57
+2022-05-20,Medical Technician,182.88
+2022-05-27,Medical Technician,182.89
+2022-06-03,Medical Technician,183.92
+2022-06-10,Medical Technician,182.57
+2022-06-17,Medical Technician,182.47
+2022-06-24,Medical Technician,184.6
+2022-07-01,Medical Technician,182.43
+2022-07-08,Medical Technician,181.58
+2022-07-15,Medical Technician,181.09
+2022-07-22,Medical Technician,180.94
+2022-07-29,Medical Technician,181.36
+2022-08-05,Medical Technician,181.1
+2022-08-12,Medical Technician,180.28
+2022-08-19,Medical Technician,179.5
+2022-08-26,Medical Technician,179.28
+2022-09-02,Medical Technician,179.01
+2022-09-09,Medical Technician,179.03
+2022-09-16,Medical Technician,179.29
+2022-09-23,Medical Technician,179.86
+2022-09-30,Medical Technician,179.77
+2022-10-07,Medical Technician,179.88
+2022-10-14,Medical Technician,180.28
+2022-10-21,Medical Technician,180.13
+2022-10-28,Medical Technician,180.54
+2022-11-04,Medical Technician,180.47
+2022-11-11,Medical Technician,181.88
+2022-11-18,Medical Technician,182.04
+2022-11-25,Medical Technician,182.29
+2022-12-02,Medical Technician,182.09
+2022-12-09,Medical Technician,181.08
+2022-12-16,Medical Technician,182.51
+2022-12-23,Medical Technician,182.54
+2022-12-30,Medical Technician,182.6
+2023-01-06,Medical Technician,180.38
+2023-01-13,Medical Technician,181.91
+2023-01-20,Medical Technician,180.53
+2023-01-27,Medical Technician,179.73
+2023-02-03,Medical Technician,178.63
+2023-02-10,Medical Technician,176.61
+2023-02-17,Medical Technician,176.81
+2023-02-24,Medical Technician,175.28
+2023-03-03,Medical Technician,172.41
+2023-03-10,Medical Technician,171.72
+2023-03-17,Medical Technician,171.22
+2023-03-24,Medical Technician,171.53
+2023-03-31,Medical Technician,170.45
+2023-04-07,Medical Technician,168.82
+2023-04-14,Medical Technician,169.48
+2023-04-21,Medical Technician,168.88
+2023-04-28,Medical Technician,170.44
+2023-05-05,Medical Technician,168.43
+2023-05-12,Medical Technician,167.76
+2023-05-19,Medical Technician,166.38
+2023-05-26,Medical Technician,166.6
+2023-06-02,Medical Technician,165.42
+2023-06-09,Medical Technician,165.18
+2023-06-16,Medical Technician,165.07
+2023-06-23,Medical Technician,164.66
+2023-06-30,Medical Technician,164.17
+2023-07-07,Medical Technician,163.5
+2023-07-14,Medical Technician,163.21
+2023-07-21,Medical Technician,162.95
+2023-07-28,Medical Technician,162.54
+2023-08-04,Medical Technician,162.74
+2023-08-11,Medical Technician,162.02
+2023-08-18,Medical Technician,160.75
+2023-08-25,Medical Technician,160.57
+2023-09-01,Medical Technician,159.57
+2023-09-08,Medical Technician,159.12
+2023-09-15,Medical Technician,159.55
+2023-09-22,Medical Technician,156.9
+2023-09-29,Medical Technician,156.64
+2023-10-06,Medical Technician,156.13
+2023-10-13,Medical Technician,156.01
+2023-10-20,Medical Technician,156.14
+2023-10-27,Medical Technician,156.01
+2023-11-03,Medical Technician,155.78
+2023-11-10,Medical Technician,155.74
+2023-11-17,Medical Technician,154.75
+2023-11-24,Medical Technician,153.6
+2023-12-01,Medical Technician,153.22
+2023-12-08,Medical Technician,153.2
+2023-12-15,Medical Technician,153.22
+2023-12-22,Medical Technician,152.01
+2023-12-29,Medical Technician,152.05
+2024-01-05,Medical Technician,151.94
+2024-01-12,Medical Technician,151.6
+2024-01-19,Medical Technician,150.71
+2024-01-26,Medical Technician,150.03
+2024-02-02,Medical Technician,149.97
+2024-02-09,Medical Technician,149.6
+2024-02-16,Medical Technician,148.91
+2024-02-23,Medical Technician,147.68
+2024-03-01,Medical Technician,147.84
+2024-03-08,Medical Technician,147.33
+2024-03-15,Medical Technician,147.88
+2024-03-22,Medical Technician,146.96
+2024-03-29,Medical Technician,146.89
+2024-04-05,Medical Technician,147.32
+2024-04-12,Medical Technician,145.96
+2024-04-19,Medical Technician,144.76
+2024-04-26,Medical Technician,144.42
+2024-05-03,Medical Technician,144.68
+2024-05-10,Medical Technician,143.8
+2024-05-17,Medical Technician,142.77
+2024-05-24,Medical Technician,139.83
+2024-05-31,Medical Technician,142.41
+2024-06-07,Medical Technician,143.01
+2024-06-14,Medical Technician,143.25
+2024-06-21,Medical Technician,142.24
+2024-06-28,Medical Technician,142.76
+2024-07-05,Medical Technician,142.13
+2024-07-12,Medical Technician,141.57
+2024-07-19,Medical Technician,142.14
+2024-07-26,Medical Technician,141.41
+2024-08-02,Medical Technician,141.09
+2024-08-09,Medical Technician,140.36
+2024-08-16,Medical Technician,139.86
+2024-08-23,Medical Technician,140.18
+2024-08-30,Medical Technician,140.29
+2024-09-06,Medical Technician,139.91
+2024-09-13,Medical Technician,140.41
+2024-09-20,Medical Technician,141.08
+2024-09-27,Medical Technician,140.75
+2024-10-04,Medical Technician,140.17
+2024-10-11,Medical Technician,139.57
+2024-10-18,Medical Technician,137.95
+2024-10-25,Medical Technician,135.96
+2024-11-01,Medical Technician,136.01
+2024-11-08,Medical Technician,135.86
+2024-11-15,Medical Technician,135.84
+2024-11-22,Medical Technician,135.77
+2024-11-29,Medical Technician,136.69
+2024-12-06,Medical Technician,136.64
+2024-12-13,Medical Technician,136.37
+2024-12-20,Medical Technician,136.62
+2024-12-27,Medical Technician,136.83
+2025-01-03,Medical Technician,135.98
+2025-01-10,Medical Technician,135.53
+2025-01-17,Medical Technician,135.96
+2025-01-24,Medical Technician,135.93
+2025-01-31,Medical Technician,136.03
+2025-02-07,Medical Technician,135.82
+2025-02-14,Medical Technician,135.59
+2025-02-21,Medical Technician,135.14
+2025-02-28,Medical Technician,134.36
+2025-03-07,Medical Technician,134.26
+2025-03-14,Medical Technician,133.22
+2025-03-21,Medical Technician,133.36
+2025-03-28,Medical Technician,133.2
+2025-04-04,Medical Technician,134.22
+2025-04-11,Medical Technician,134.02
+2025-04-18,Medical Technician,133.07
+2025-04-25,Medical Technician,132.69
+2025-05-02,Medical Technician,130.69
+2025-05-09,Medical Technician,130.66
+2025-05-16,Medical Technician,130.8
+2025-05-23,Medical Technician,130.39
+2025-05-30,Medical Technician,130.11
+2025-06-06,Medical Technician,129.64
+2025-06-13,Medical Technician,130.41
+2025-06-20,Medical Technician,129.68
+2025-06-27,Medical Technician,129.5
+2025-07-04,Medical Technician,129.42
+2025-07-11,Medical Technician,130.11
+2025-07-18,Medical Technician,129.99
+2025-07-25,Medical Technician,131.22
+2025-08-01,Medical Technician,130.98
+2025-08-08,Medical Technician,131.37
+2025-08-15,Medical Technician,131.64
+2025-08-22,Medical Technician,132.49
+2025-08-29,Medical Technician,132.17
+2025-09-05,Medical Technician,131.21
+2025-09-12,Medical Technician,130.52
+2025-09-19,Medical Technician,129.3
+2025-09-26,Medical Technician,128.76
+2025-10-03,Medical Technician,128.47
+2025-10-10,Medical Technician,127.91
+2025-10-17,Medical Technician,127.92
+2025-10-24,Medical Technician,127.66
+2025-10-31,Medical Technician,127.75
+2025-11-07,Medical Technician,127.12
+2025-11-14,Medical Technician,126.32
+2025-11-21,Medical Technician,126.75
+2025-11-28,Medical Technician,127.48
+2025-12-05,Medical Technician,126.75
+2025-12-12,Medical Technician,125.83
+2025-12-19,Medical Technician,125.42
+2025-12-26,Medical Technician,126.15
+2026-01-02,Medical Technician,126.18
+2026-01-09,Medical Technician,125.78
+2026-01-16,Medical Technician,126.2
+2026-01-23,Medical Technician,126.12
+2026-01-30,Medical Technician,126.02
+2026-02-06,Medical Technician,125.82
+2026-02-13,Medical Technician,125.32
+2026-02-20,Medical Technician,125.52
+2026-02-27,Medical Technician,125.35
+2026-03-06,Medical Technician,125.14
+2026-03-13,Medical Technician,125.05
+2026-03-20,Medical Technician,124.49
+2026-03-27,Medical Technician,123.85
+2026-04-03,Medical Technician,124.18
+2026-04-10,Medical Technician,123.99
+2026-04-17,Medical Technician,123.24
+2026-04-24,Medical Technician,124.02
+2026-05-01,Medical Technician,123.22
+2026-05-08,Medical Technician,122.53
+2026-05-15,Medical Technician,120.76
+2026-05-22,Medical Technician,120.43
+2026-05-29,Medical Technician,119.16
+2026-06-05,Medical Technician,119.77
+2026-06-12,Medical Technician,119.83
+2026-06-19,Medical Technician,120.96
+2026-06-26,Medical Technician,120.83
+2026-07-03,Medical Technician,119.44
+2026-07-10,Medical Technician,119.9
+2026-07-17,Medical Technician,120.51
+2026-07-24,Medical Technician,121.38
+2026-07-31,Medical Technician,121.8
+2026-08-07,Medical Technician,121.63
+2026-08-14,Medical Technician,120.95
+2026-08-21,Medical Technician,120.54
+2026-08-28,Medical Technician,121.21
+2026-09-04,Medical Technician,121.47
+2026-09-11,Medical Technician,122.45
+2026-09-18,Medical Technician,123.9
+2026-09-25,Medical Technician,124.34
+2026-10-02,Medical Technician,125.33
+2026-10-09,Medical Technician,126.33
+2026-10-16,Medical Technician,125.87
+2026-10-23,Medical Technician,125.91
+2026-10-30,Medical Technician,126.71
+2026-11-06,Medical Technician,127.04
+2026-11-13,Medical Technician,127.54
+2026-11-20,Medical Technician,127.79
+2026-11-27,Medical Technician,128.47
+2026-12-04,Medical Technician,127.63
+2020-02-07,Nursing,99.55
+2020-02-14,Nursing,99.57
+2020-02-21,Nursing,99.8
+2020-02-28,Nursing,100.47
+2020-03-06,Nursing,101.35
+2020-03-13,Nursing,99.53
+2020-03-20,Nursing,98.61
+2020-03-27,Nursing,95.97
+2020-04-03,Nursing,90.7
+2020-04-10,Nursing,85.51
+2020-04-17,Nursing,81.68
+2020-04-24,Nursing,79.08
+2020-05-01,Nursing,76.24
+2020-05-08,Nursing,75.25
+2020-05-15,Nursing,75.74
+2020-05-22,Nursing,77.42
+2020-05-29,Nursing,74.67
+2020-06-05,Nursing,76.11
+2020-06-12,Nursing,77.3
+2020-06-19,Nursing,77.87
+2020-06-26,Nursing,78.61
+2020-07-03,Nursing,80.58
+2020-07-10,Nursing,83.17
+2020-07-17,Nursing,85.9
+2020-07-24,Nursing,88.86
+2020-07-31,Nursing,91.43
+2020-08-07,Nursing,93.08
+2020-08-14,Nursing,93.79
+2020-08-21,Nursing,94.62
+2020-08-28,Nursing,95.64
+2020-09-04,Nursing,97.08
+2020-09-11,Nursing,98.08
+2020-09-18,Nursing,99.73
+2020-09-25,Nursing,101.46
+2020-10-02,Nursing,102.98
+2020-10-09,Nursing,105.27
+2020-10-16,Nursing,106.57
+2020-10-23,Nursing,109.13
+2020-10-30,Nursing,110.33
+2020-11-06,Nursing,110.08
+2020-11-13,Nursing,110.95
+2020-11-20,Nursing,112.22
+2020-11-27,Nursing,113.09
+2020-12-04,Nursing,113.24
+2020-12-11,Nursing,114.52
+2020-12-18,Nursing,116.47
+2020-12-25,Nursing,116.8
+2021-01-01,Nursing,116.98
+2021-01-08,Nursing,117.49
+2021-01-15,Nursing,120.21
+2021-01-22,Nursing,121.26
+2021-01-29,Nursing,121.55
+2021-02-05,Nursing,122.48
+2021-02-12,Nursing,123.09
+2021-02-19,Nursing,122.54
+2021-02-26,Nursing,122.06
+2021-03-05,Nursing,122.02
+2021-03-12,Nursing,122.72
+2021-03-19,Nursing,123.38
+2021-03-26,Nursing,124.36
+2021-04-02,Nursing,126.05
+2021-04-09,Nursing,127.1
+2021-04-16,Nursing,127.72
+2021-04-23,Nursing,129.29
+2021-04-30,Nursing,130.95
+2021-05-07,Nursing,132.39
+2021-05-14,Nursing,133.63
+2021-05-21,Nursing,134.62
+2021-05-28,Nursing,135.1
+2021-06-04,Nursing,136.67
+2021-06-11,Nursing,136.9
+2021-06-18,Nursing,137.71
+2021-06-25,Nursing,137.66
+2021-07-02,Nursing,139.14
+2021-07-09,Nursing,140.62
+2021-07-16,Nursing,140.52
+2021-07-23,Nursing,142.01
+2021-07-30,Nursing,140.71
+2021-08-06,Nursing,142.29
+2021-08-13,Nursing,143.59
+2021-08-20,Nursing,145.63
+2021-08-27,Nursing,147.45
+2021-09-03,Nursing,149.47
+2021-09-10,Nursing,151.7
+2021-09-17,Nursing,154.41
+2021-09-24,Nursing,155.53
+2021-10-01,Nursing,156.83
+2021-10-08,Nursing,159.17
+2021-10-15,Nursing,160.62
+2021-10-22,Nursing,163.38
+2021-10-29,Nursing,163.57
+2021-11-05,Nursing,163.45
+2021-11-12,Nursing,164.89
+2021-11-19,Nursing,165.43
+2021-11-26,Nursing,166.69
+2021-12-03,Nursing,167.42
+2021-12-10,Nursing,169.06
+2021-12-17,Nursing,170.96
+2021-12-24,Nursing,174.43
+2021-12-31,Nursing,175.6
+2022-01-07,Nursing,175.29
+2022-01-14,Nursing,174.15
+2022-01-21,Nursing,177.48
+2022-01-28,Nursing,176.12
+2022-02-04,Nursing,174.29
+2022-02-11,Nursing,174.49
+2022-02-18,Nursing,174.74
+2022-02-25,Nursing,174.92
+2022-03-04,Nursing,175.54
+2022-03-11,Nursing,174.02
+2022-03-18,Nursing,173.27
+2022-03-25,Nursing,173.33
+2022-04-01,Nursing,173.37
+2022-04-08,Nursing,172.06
+2022-04-15,Nursing,169.12
+2022-04-22,Nursing,169.49
+2022-04-29,Nursing,169.35
+2022-05-06,Nursing,168.82
+2022-05-13,Nursing,167.42
+2022-05-20,Nursing,168.82
+2022-05-27,Nursing,169.44
+2022-06-03,Nursing,170.54
+2022-06-10,Nursing,170.16
+2022-06-17,Nursing,168.6
+2022-06-24,Nursing,169.68
+2022-07-01,Nursing,168.38
+2022-07-08,Nursing,168.02
+2022-07-15,Nursing,168.8
+2022-07-22,Nursing,168.72
+2022-07-29,Nursing,169.96
+2022-08-05,Nursing,170.42
+2022-08-12,Nursing,169.51
+2022-08-19,Nursing,168.35
+2022-08-26,Nursing,167.92
+2022-09-02,Nursing,167.61
+2022-09-09,Nursing,167.62
+2022-09-16,Nursing,167.74
+2022-09-23,Nursing,168.42
+2022-09-30,Nursing,168.03
+2022-10-07,Nursing,167.18
+2022-10-14,Nursing,167.96
+2022-10-21,Nursing,168.06
+2022-10-28,Nursing,167.27
+2022-11-04,Nursing,166.96
+2022-11-11,Nursing,168.01
+2022-11-18,Nursing,169.01
+2022-11-25,Nursing,169.78
+2022-12-02,Nursing,169.28
+2022-12-09,Nursing,168.57
+2022-12-16,Nursing,170.29
+2022-12-23,Nursing,170.79
+2022-12-30,Nursing,171.11
+2023-01-06,Nursing,169.05
+2023-01-13,Nursing,169.84
+2023-01-20,Nursing,168.68
+2023-01-27,Nursing,168.37
+2023-02-03,Nursing,167.38
+2023-02-10,Nursing,165.66
+2023-02-17,Nursing,165.36
+2023-02-24,Nursing,165.36
+2023-03-03,Nursing,163.05
+2023-03-10,Nursing,162.3
+2023-03-17,Nursing,163.59
+2023-03-24,Nursing,163.99
+2023-03-31,Nursing,162.62
+2023-04-07,Nursing,161.77
+2023-04-14,Nursing,162.08
+2023-04-21,Nursing,160.29
+2023-04-28,Nursing,161.3
+2023-05-05,Nursing,159.09
+2023-05-12,Nursing,158.25
+2023-05-19,Nursing,157.79
+2023-05-26,Nursing,157.73
+2023-06-02,Nursing,156.99
+2023-06-09,Nursing,157.27
+2023-06-16,Nursing,158.01
+2023-06-23,Nursing,157.9
+2023-06-30,Nursing,157.43
+2023-07-07,Nursing,156.7
+2023-07-14,Nursing,156.41
+2023-07-21,Nursing,155.96
+2023-07-28,Nursing,155.86
+2023-08-04,Nursing,155.62
+2023-08-11,Nursing,154.78
+2023-08-18,Nursing,153.46
+2023-08-25,Nursing,153.91
+2023-09-01,Nursing,153.64
+2023-09-08,Nursing,153.67
+2023-09-15,Nursing,154.49
+2023-09-22,Nursing,151.77
+2023-09-29,Nursing,151.8
+2023-10-06,Nursing,151.88
+2023-10-13,Nursing,151.27
+2023-10-20,Nursing,151.43
+2023-10-27,Nursing,151.63
+2023-11-03,Nursing,151.09
+2023-11-10,Nursing,149.28
+2023-11-17,Nursing,147.66
+2023-11-24,Nursing,146.44
+2023-12-01,Nursing,146.11
+2023-12-08,Nursing,145.95
+2023-12-15,Nursing,141.01
+2023-12-22,Nursing,139.7
+2023-12-29,Nursing,140.08
+2024-01-05,Nursing,139.49
+2024-01-12,Nursing,138.15
+2024-01-19,Nursing,136.48
+2024-01-26,Nursing,135.39
+2024-02-02,Nursing,134.69
+2024-02-09,Nursing,135.2
+2024-02-16,Nursing,135.22
+2024-02-23,Nursing,134.56
+2024-03-01,Nursing,135.13
+2024-03-08,Nursing,135.08
+2024-03-15,Nursing,135.0
+2024-03-22,Nursing,133.84
+2024-03-29,Nursing,133.32
+2024-04-05,Nursing,132.87
+2024-04-12,Nursing,132.28
+2024-04-19,Nursing,131.29
+2024-04-26,Nursing,129.92
+2024-05-03,Nursing,129.97
+2024-05-10,Nursing,130.38
+2024-05-17,Nursing,130.44
+2024-05-24,Nursing,128.8
+2024-05-31,Nursing,129.85
+2024-06-07,Nursing,129.69
+2024-06-14,Nursing,130.03
+2024-06-21,Nursing,129.0
+2024-06-28,Nursing,128.61
+2024-07-05,Nursing,128.38
+2024-07-12,Nursing,127.84
+2024-07-19,Nursing,127.47
+2024-07-26,Nursing,126.92
+2024-08-02,Nursing,126.16
+2024-08-09,Nursing,125.41
+2024-08-16,Nursing,124.84
+2024-08-23,Nursing,124.35
+2024-08-30,Nursing,123.35
+2024-09-06,Nursing,122.55
+2024-09-13,Nursing,123.41
+2024-09-20,Nursing,124.08
+2024-09-27,Nursing,124.03
+2024-10-04,Nursing,123.63
+2024-10-11,Nursing,122.83
+2024-10-18,Nursing,121.5
+2024-10-25,Nursing,119.98
+2024-11-01,Nursing,119.57
+2024-11-08,Nursing,119.04
+2024-11-15,Nursing,118.89
+2024-11-22,Nursing,119.06
+2024-11-29,Nursing,119.84
+2024-12-06,Nursing,119.95
+2024-12-13,Nursing,119.49
+2024-12-20,Nursing,120.08
+2024-12-27,Nursing,120.45
+2025-01-03,Nursing,119.94
+2025-01-10,Nursing,119.65
+2025-01-17,Nursing,119.63
+2025-01-24,Nursing,119.23
+2025-01-31,Nursing,119.56
+2025-02-07,Nursing,119.16
+2025-02-14,Nursing,118.48
+2025-02-21,Nursing,118.12
+2025-02-28,Nursing,117.61
+2025-03-07,Nursing,117.58
+2025-03-14,Nursing,117.29
+2025-03-21,Nursing,117.12
+2025-03-28,Nursing,116.75
+2025-04-04,Nursing,117.11
+2025-04-11,Nursing,116.52
+2025-04-18,Nursing,116.15
+2025-04-25,Nursing,116.8
+2025-05-02,Nursing,116.35
+2025-05-09,Nursing,116.64
+2025-05-16,Nursing,116.91
+2025-05-23,Nursing,116.86
+2025-05-30,Nursing,116.49
+2025-06-06,Nursing,115.92
+2025-06-13,Nursing,115.64
+2025-06-20,Nursing,115.01
+2025-06-27,Nursing,115.69
+2025-07-04,Nursing,115.39
+2025-07-11,Nursing,115.4
+2025-07-18,Nursing,114.68
+2025-07-25,Nursing,115.36
+2025-08-01,Nursing,115.41
+2025-08-08,Nursing,115.46
+2025-08-15,Nursing,115.51
+2025-08-22,Nursing,115.38
+2025-08-29,Nursing,115.34
+2025-09-05,Nursing,115.17
+2025-09-12,Nursing,114.85
+2025-09-19,Nursing,113.94
+2025-09-26,Nursing,113.03
+2025-10-03,Nursing,112.89
+2025-10-10,Nursing,112.5
+2025-10-17,Nursing,112.5
+2025-10-24,Nursing,112.59
+2025-10-31,Nursing,112.52
+2025-11-07,Nursing,111.77
+2025-11-14,Nursing,110.3
+2025-11-21,Nursing,110.26
+2025-11-28,Nursing,110.69
+2025-12-05,Nursing,110.55
+2025-12-12,Nursing,110.35
+2025-12-19,Nursing,109.64
+2025-12-26,Nursing,110.52
+2026-01-02,Nursing,109.62
+2026-01-09,Nursing,108.87
+2026-01-16,Nursing,109.16
+2026-01-23,Nursing,108.91
+2026-01-30,Nursing,109.24
+2026-02-06,Nursing,108.92
+2026-02-13,Nursing,109.21
+2026-02-20,Nursing,109.44
+2026-02-27,Nursing,108.55
+2026-03-06,Nursing,107.42
+2026-03-13,Nursing,106.41
+2026-03-20,Nursing,105.77
+2026-03-27,Nursing,104.93
+2026-04-03,Nursing,105.62
+2026-04-10,Nursing,105.86
+2026-04-17,Nursing,105.33
+2026-04-24,Nursing,105.54
+2026-05-01,Nursing,104.07
+2026-05-08,Nursing,103.41
+2026-05-15,Nursing,102.88
+2026-05-22,Nursing,103.11
+2026-05-29,Nursing,101.67
+2026-06-05,Nursing,101.81
+2026-06-12,Nursing,102.41
+2026-06-19,Nursing,103.67
+2026-06-26,Nursing,103.55
+2026-07-03,Nursing,102.63
+2026-07-10,Nursing,103.26
+2026-07-17,Nursing,103.75
+2026-07-24,Nursing,104.46
+2026-07-31,Nursing,105.11
+2026-08-07,Nursing,105.22
+2026-08-14,Nursing,105.32
+2026-08-21,Nursing,105.35
+2026-08-28,Nursing,105.73
+2026-09-04,Nursing,106.18
+2026-09-11,Nursing,107.87
+2026-09-18,Nursing,110.79
+2026-09-25,Nursing,111.3
+2026-10-02,Nursing,111.87
+2026-10-09,Nursing,113.54
+2026-10-16,Nursing,112.81
+2026-10-23,Nursing,112.03
+2026-10-30,Nursing,112.53
+2026-11-06,Nursing,112.35
+2026-11-13,Nursing,112.73
+2026-11-20,Nursing,112.62
+2026-11-27,Nursing,113.02
+2026-12-04,Nursing,112.44
+2020-02-07,Personal Care & Home Health,100.84
+2020-02-14,Personal Care & Home Health,102.34
+2020-02-21,Personal Care & Home Health,103.11
+2020-02-28,Personal Care & Home Health,103.4
+2020-03-06,Personal Care & Home Health,103.26
+2020-03-13,Personal Care & Home Health,102.59
+2020-03-20,Personal Care & Home Health,101.37
+2020-03-27,Personal Care & Home Health,97.47
+2020-04-03,Personal Care & Home Health,92.54
+2020-04-10,Personal Care & Home Health,88.47
+2020-04-17,Personal Care & Home Health,87.06
+2020-04-24,Personal Care & Home Health,86.3
+2020-05-01,Personal Care & Home Health,85.55
+2020-05-08,Personal Care & Home Health,86.14
+2020-05-15,Personal Care & Home Health,85.65
+2020-05-22,Personal Care & Home Health,86.67
+2020-05-29,Personal Care & Home Health,87.59
+2020-06-05,Personal Care & Home Health,89.69
+2020-06-12,Personal Care & Home Health,92.21
+2020-06-19,Personal Care & Home Health,93.56
+2020-06-26,Personal Care & Home Health,95.61
+2020-07-03,Personal Care & Home Health,98.75
+2020-07-10,Personal Care & Home Health,102.37
+2020-07-17,Personal Care & Home Health,104.87
+2020-07-24,Personal Care & Home Health,107.72
+2020-07-31,Personal Care & Home Health,109.08
+2020-08-07,Personal Care & Home Health,109.99
+2020-08-14,Personal Care & Home Health,110.7
+2020-08-21,Personal Care & Home Health,111.78
+2020-08-28,Personal Care & Home Health,111.98
+2020-09-04,Personal Care & Home Health,113.18
+2020-09-11,Personal Care & Home Health,114.78
+2020-09-18,Personal Care & Home Health,115.42
+2020-09-25,Personal Care & Home Health,116.04
+2020-10-02,Personal Care & Home Health,116.99
+2020-10-09,Personal Care & Home Health,118.28
+2020-10-16,Personal Care & Home Health,119.67
+2020-10-23,Personal Care & Home Health,120.5
+2020-10-30,Personal Care & Home Health,121.43
+2020-11-06,Personal Care & Home Health,121.16
+2020-11-13,Personal Care & Home Health,120.24
+2020-11-20,Personal Care & Home Health,119.88
+2020-11-27,Personal Care & Home Health,120.86
+2020-12-04,Personal Care & Home Health,119.64
+2020-12-11,Personal Care & Home Health,119.01
+2020-12-18,Personal Care & Home Health,120.0
+2020-12-25,Personal Care & Home Health,120.24
+2021-01-01,Personal Care & Home Health,119.91
+2021-01-08,Personal Care & Home Health,119.55
+2021-01-15,Personal Care & Home Health,121.42
+2021-01-22,Personal Care & Home Health,122.69
+2021-01-29,Personal Care & Home Health,123.23
+2021-02-05,Personal Care & Home Health,128.59
+2021-02-12,Personal Care & Home Health,131.34
+2021-02-19,Personal Care & Home Health,135.78
+2021-02-26,Personal Care & Home Health,137.3
+2021-03-05,Personal Care & Home Health,138.15
+2021-03-12,Personal Care & Home Health,140.3
+2021-03-19,Personal Care & Home Health,140.0
+2021-03-26,Personal Care & Home Health,143.33
+2021-04-02,Personal Care & Home Health,146.45
+2021-04-09,Personal Care & Home Health,148.35
+2021-04-16,Personal Care & Home Health,150.58
+2021-04-23,Personal Care & Home Health,153.15
+2021-04-30,Personal Care & Home Health,154.33
+2021-05-07,Personal Care & Home Health,155.08
+2021-05-14,Personal Care & Home Health,158.77
+2021-05-21,Personal Care & Home Health,158.65
+2021-05-28,Personal Care & Home Health,158.64
+2021-06-04,Personal Care & Home Health,159.36
+2021-06-11,Personal Care & Home Health,158.9
+2021-06-18,Personal Care & Home Health,162.29
+2021-06-25,Personal Care & Home Health,164.98
+2021-07-02,Personal Care & Home Health,166.65
+2021-07-09,Personal Care & Home Health,168.91
+2021-07-16,Personal Care & Home Health,167.46
+2021-07-23,Personal Care & Home Health,169.31
+2021-07-30,Personal Care & Home Health,164.24
+2021-08-06,Personal Care & Home Health,165.41
+2021-08-13,Personal Care & Home Health,166.8
+2021-08-20,Personal Care & Home Health,168.03
+2021-08-27,Personal Care & Home Health,168.13
+2021-09-03,Personal Care & Home Health,168.46
+2021-09-10,Personal Care & Home Health,170.45
+2021-09-17,Personal Care & Home Health,171.71
+2021-09-24,Personal Care & Home Health,172.97
+2021-10-01,Personal Care & Home Health,174.11
+2021-10-08,Personal Care & Home Health,173.66
+2021-10-15,Personal Care & Home Health,173.23
+2021-10-22,Personal Care & Home Health,174.61
+2021-10-29,Personal Care & Home Health,174.81
+2021-11-05,Personal Care & Home Health,175.81
+2021-11-12,Personal Care & Home Health,176.38
+2021-11-19,Personal Care & Home Health,177.06
+2021-11-26,Personal Care & Home Health,176.52
+2021-12-03,Personal Care & Home Health,176.31
+2021-12-10,Personal Care & Home Health,177.41
+2021-12-17,Personal Care & Home Health,177.79
+2021-12-24,Personal Care & Home Health,179.56
+2021-12-31,Personal Care & Home Health,178.37
+2022-01-07,Personal Care & Home Health,178.37
+2022-01-14,Personal Care & Home Health,179.18
+2022-01-21,Personal Care & Home Health,179.9
+2022-01-28,Personal Care & Home Health,180.08
+2022-02-04,Personal Care & Home Health,181.48
+2022-02-11,Personal Care & Home Health,182.59
+2022-02-18,Personal Care & Home Health,182.66
+2022-02-25,Personal Care & Home Health,183.84
+2022-03-04,Personal Care & Home Health,183.81
+2022-03-11,Personal Care & Home Health,184.43
+2022-03-18,Personal Care & Home Health,184.91
+2022-03-25,Personal Care & Home Health,185.85
+2022-04-01,Personal Care & Home Health,184.35
+2022-04-08,Personal Care & Home Health,181.74
+2022-04-15,Personal Care & Home Health,179.27
+2022-04-22,Personal Care & Home Health,178.25
+2022-04-29,Personal Care & Home Health,178.04
+2022-05-06,Personal Care & Home Health,178.24
+2022-05-13,Personal Care & Home Health,177.98
+2022-05-20,Personal Care & Home Health,178.19
+2022-05-27,Personal Care & Home Health,177.0
+2022-06-03,Personal Care & Home Health,177.12
+2022-06-10,Personal Care & Home Health,175.95
+2022-06-17,Personal Care & Home Health,174.15
+2022-06-24,Personal Care & Home Health,173.97
+2022-07-01,Personal Care & Home Health,173.75
+2022-07-08,Personal Care & Home Health,175.34
+2022-07-15,Personal Care & Home Health,174.81
+2022-07-22,Personal Care & Home Health,174.16
+2022-07-29,Personal Care & Home Health,174.71
+2022-08-05,Personal Care & Home Health,174.63
+2022-08-12,Personal Care & Home Health,173.87
+2022-08-19,Personal Care & Home Health,173.3
+2022-08-26,Personal Care & Home Health,173.15
+2022-09-02,Personal Care & Home Health,171.52
+2022-09-09,Personal Care & Home Health,173.05
+2022-09-16,Personal Care & Home Health,173.17
+2022-09-23,Personal Care & Home Health,172.62
+2022-09-30,Personal Care & Home Health,174.03
+2022-10-07,Personal Care & Home Health,174.1
+2022-10-14,Personal Care & Home Health,176.13
+2022-10-21,Personal Care & Home Health,178.51
+2022-10-28,Personal Care & Home Health,176.11
+2022-11-04,Personal Care & Home Health,179.94
+2022-11-11,Personal Care & Home Health,180.31
+2022-11-18,Personal Care & Home Health,181.3
+2022-11-25,Personal Care & Home Health,182.91
+2022-12-02,Personal Care & Home Health,182.01
+2022-12-09,Personal Care & Home Health,180.03
+2022-12-16,Personal Care & Home Health,182.43
+2022-12-23,Personal Care & Home Health,184.16
+2022-12-30,Personal Care & Home Health,183.17
+2023-01-06,Personal Care & Home Health,180.72
+2023-01-13,Personal Care & Home Health,177.17
+2023-01-20,Personal Care & Home Health,175.47
+2023-01-27,Personal Care & Home Health,175.09
+2023-02-03,Personal Care & Home Health,178.13
+2023-02-10,Personal Care & Home Health,182.4
+2023-02-17,Personal Care & Home Health,181.37
+2023-02-24,Personal Care & Home Health,180.71
+2023-03-03,Personal Care & Home Health,174.38
+2023-03-10,Personal Care & Home Health,177.76
+2023-03-17,Personal Care & Home Health,182.02
+2023-03-24,Personal Care & Home Health,182.67
+2023-03-31,Personal Care & Home Health,181.37
+2023-04-07,Personal Care & Home Health,179.61
+2023-04-14,Personal Care & Home Health,179.42
+2023-04-21,Personal Care & Home Health,178.28
+2023-04-28,Personal Care & Home Health,180.81
+2023-05-05,Personal Care & Home Health,178.96
+2023-05-12,Personal Care & Home Health,178.29
+2023-05-19,Personal Care & Home Health,177.79
+2023-05-26,Personal Care & Home Health,175.12
+2023-06-02,Personal Care & Home Health,170.45
+2023-06-09,Personal Care & Home Health,169.52
+2023-06-16,Personal Care & Home Health,169.32
+2023-06-23,Personal Care & Home Health,169.63
+2023-06-30,Personal Care & Home Health,168.59
+2023-07-07,Personal Care & Home Health,166.95
+2023-07-14,Personal Care & Home Health,167.29
+2023-07-21,Personal Care & Home Health,163.53
+2023-07-28,Personal Care & Home Health,168.97
+2023-08-04,Personal Care & Home Health,170.11
+2023-08-11,Personal Care & Home Health,170.42
+2023-08-18,Personal Care & Home Health,170.15
+2023-08-25,Personal Care & Home Health,170.12
+2023-09-01,Personal Care & Home Health,170.53
+2023-09-08,Personal Care & Home Health,169.33
+2023-09-15,Personal Care & Home Health,168.49
+2023-09-22,Personal Care & Home Health,166.29
+2023-09-29,Personal Care & Home Health,166.2
+2023-10-06,Personal Care & Home Health,166.12
+2023-10-13,Personal Care & Home Health,164.09
+2023-10-20,Personal Care & Home Health,165.75
+2023-10-27,Personal Care & Home Health,165.38
+2023-11-03,Personal Care & Home Health,165.36
+2023-11-10,Personal Care & Home Health,165.65
+2023-11-17,Personal Care & Home Health,164.19
+2023-11-24,Personal Care & Home Health,162.96
+2023-12-01,Personal Care & Home Health,161.64
+2023-12-08,Personal Care & Home Health,161.96
+2023-12-15,Personal Care & Home Health,162.21
+2023-12-22,Personal Care & Home Health,162.29
+2023-12-29,Personal Care & Home Health,163.14
+2024-01-05,Personal Care & Home Health,162.17
+2024-01-12,Personal Care & Home Health,162.2
+2024-01-19,Personal Care & Home Health,161.62
+2024-01-26,Personal Care & Home Health,160.53
+2024-02-02,Personal Care & Home Health,161.65
+2024-02-09,Personal Care & Home Health,161.93
+2024-02-16,Personal Care & Home Health,161.81
+2024-02-23,Personal Care & Home Health,162.46
+2024-03-01,Personal Care & Home Health,163.39
+2024-03-08,Personal Care & Home Health,164.6
+2024-03-15,Personal Care & Home Health,164.66
+2024-03-22,Personal Care & Home Health,164.13
+2024-03-29,Personal Care & Home Health,162.69
+2024-04-05,Personal Care & Home Health,161.72
+2024-04-12,Personal Care & Home Health,160.49
+2024-04-19,Personal Care & Home Health,159.37
+2024-04-26,Personal Care & Home Health,159.77
+2024-05-03,Personal Care & Home Health,159.44
+2024-05-10,Personal Care & Home Health,159.84
+2024-05-17,Personal Care & Home Health,159.44
+2024-05-24,Personal Care & Home Health,158.23
+2024-05-31,Personal Care & Home Health,157.03
+2024-06-07,Personal Care & Home Health,157.56
+2024-06-14,Personal Care & Home Health,159.1
+2024-06-21,Personal Care & Home Health,160.24
+2024-06-28,Personal Care & Home Health,160.2
+2024-07-05,Personal Care & Home Health,159.53
+2024-07-12,Personal Care & Home Health,158.6
+2024-07-19,Personal Care & Home Health,158.36
+2024-07-26,Personal Care & Home Health,159.41
+2024-08-02,Personal Care & Home Health,158.93
+2024-08-09,Personal Care & Home Health,158.61
+2024-08-16,Personal Care & Home Health,158.54
+2024-08-23,Personal Care & Home Health,157.1
+2024-08-30,Personal Care & Home Health,157.52
+2024-09-06,Personal Care & Home Health,156.88
+2024-09-13,Personal Care & Home Health,157.88
+2024-09-20,Personal Care & Home Health,158.62
+2024-09-27,Personal Care & Home Health,159.25
+2024-10-04,Personal Care & Home Health,158.71
+2024-10-11,Personal Care & Home Health,157.14
+2024-10-18,Personal Care & Home Health,153.82
+2024-10-25,Personal Care & Home Health,150.23
+2024-11-01,Personal Care & Home Health,151.41
+2024-11-08,Personal Care & Home Health,152.57
+2024-11-15,Personal Care & Home Health,153.93
+2024-11-22,Personal Care & Home Health,154.5
+2024-11-29,Personal Care & Home Health,154.39
+2024-12-06,Personal Care & Home Health,154.78
+2024-12-13,Personal Care & Home Health,154.47
+2024-12-20,Personal Care & Home Health,154.97
+2024-12-27,Personal Care & Home Health,154.55
+2025-01-03,Personal Care & Home Health,153.99
+2025-01-10,Personal Care & Home Health,154.05
+2025-01-17,Personal Care & Home Health,154.63
+2025-01-24,Personal Care & Home Health,154.36
+2025-01-31,Personal Care & Home Health,154.26
+2025-02-07,Personal Care & Home Health,154.04
+2025-02-14,Personal Care & Home Health,153.74
+2025-02-21,Personal Care & Home Health,154.22
+2025-02-28,Personal Care & Home Health,153.42
+2025-03-07,Personal Care & Home Health,151.65
+2025-03-14,Personal Care & Home Health,150.48
+2025-03-21,Personal Care & Home Health,150.75
+2025-03-28,Personal Care & Home Health,151.47
+2025-04-04,Personal Care & Home Health,150.66
+2025-04-11,Personal Care & Home Health,149.23
+2025-04-18,Personal Care & Home Health,148.94
+2025-04-25,Personal Care & Home Health,149.22
+2025-05-02,Personal Care & Home Health,149.27
+2025-05-09,Personal Care & Home Health,149.25
+2025-05-16,Personal Care & Home Health,150.2
+2025-05-23,Personal Care & Home Health,150.28
+2025-05-30,Personal Care & Home Health,149.0
+2025-06-06,Personal Care & Home Health,149.03
+2025-06-13,Personal Care & Home Health,147.51
+2025-06-20,Personal Care & Home Health,145.47
+2025-06-27,Personal Care & Home Health,145.65
+2025-07-04,Personal Care & Home Health,146.84
+2025-07-11,Personal Care & Home Health,145.19
+2025-07-18,Personal Care & Home Health,147.54
+2025-07-25,Personal Care & Home Health,149.63
+2025-08-01,Personal Care & Home Health,150.22
+2025-08-08,Personal Care & Home Health,150.39
+2025-08-15,Personal Care & Home Health,150.48
+2025-08-22,Personal Care & Home Health,151.14
+2025-08-29,Personal Care & Home Health,150.05
+2025-09-05,Personal Care & Home Health,149.64
+2025-09-12,Personal Care & Home Health,149.31
+2025-09-19,Personal Care & Home Health,149.06
+2025-09-26,Personal Care & Home Health,148.54
+2025-10-03,Personal Care & Home Health,148.18
+2025-10-10,Personal Care & Home Health,148.09
+2025-10-17,Personal Care & Home Health,149.71
+2025-10-24,Personal Care & Home Health,148.76
+2025-10-31,Personal Care & Home Health,149.93
+2025-11-07,Personal Care & Home Health,149.55
+2025-11-14,Personal Care & Home Health,148.61
+2025-11-21,Personal Care & Home Health,149.19
+2025-11-28,Personal Care & Home Health,150.66
+2025-12-05,Personal Care & Home Health,149.07
+2025-12-12,Personal Care & Home Health,148.5
+2025-12-19,Personal Care & Home Health,151.96
+2025-12-26,Personal Care & Home Health,152.91
+2026-01-02,Personal Care & Home Health,147.19
+2026-01-09,Personal Care & Home Health,145.56
+2026-01-16,Personal Care & Home Health,146.5
+2026-01-23,Personal Care & Home Health,146.5
+2026-01-30,Personal Care & Home Health,146.48
+2026-02-06,Personal Care & Home Health,147.26
+2026-02-13,Personal Care & Home Health,150.12
+2026-02-20,Personal Care & Home Health,150.9
+2026-02-27,Personal Care & Home Health,149.56
+2026-03-06,Personal Care & Home Health,148.32
+2026-03-13,Personal Care & Home Health,145.97
+2026-03-20,Personal Care & Home Health,142.9
+2026-03-27,Personal Care & Home Health,141.0
+2026-04-03,Personal Care & Home Health,139.13
+2026-04-10,Personal Care & Home Health,138.37
+2026-04-17,Personal Care & Home Health,139.47
+2026-04-24,Personal Care & Home Health,139.1
+2026-05-01,Personal Care & Home Health,137.46
+2026-05-08,Personal Care & Home Health,137.75
+2026-05-15,Personal Care & Home Health,138.61
+2026-05-22,Personal Care & Home Health,138.22
+2026-05-29,Personal Care & Home Health,136.43
+2026-06-05,Personal Care & Home Health,137.0
+2026-06-12,Personal Care & Home Health,139.09
+2026-06-19,Personal Care & Home Health,142.04
+2026-06-26,Personal Care & Home Health,142.31
+2026-07-03,Personal Care & Home Health,143.68
+2026-07-10,Personal Care & Home Health,147.5
+2026-07-17,Personal Care & Home Health,147.89
+2026-07-24,Personal Care & Home Health,149.59
+2026-07-31,Personal Care & Home Health,150.93
+2026-08-07,Personal Care & Home Health,150.69
+2026-08-14,Personal Care & Home Health,151.8
+2026-08-21,Personal Care & Home Health,155.27
+2026-08-28,Personal Care & Home Health,156.03
+2026-09-04,Personal Care & Home Health,157.13
+2026-09-11,Personal Care & Home Health,159.84
+2026-09-18,Personal Care & Home Health,160.34
+2026-09-25,Personal Care & Home Health,160.82
+2026-10-02,Personal Care & Home Health,158.51
+2026-10-09,Personal Care & Home Health,155.28
+2026-10-16,Personal Care & Home Health,154.76
+2026-10-23,Personal Care & Home Health,158.8
+2026-10-30,Personal Care & Home Health,164.93
+2026-11-06,Personal Care & Home Health,167.34
+2026-11-13,Personal Care & Home Health,171.11
+2026-11-20,Personal Care & Home Health,170.17
+2026-11-27,Personal Care & Home Health,168.46
+2026-12-04,Personal Care & Home Health,164.57
+2020-02-07,Pharmacy,95.89
+2020-02-14,Pharmacy,100.07
+2020-02-21,Pharmacy,101.92
+2020-02-28,Pharmacy,100.8
+2020-03-06,Pharmacy,101.26
+2020-03-13,Pharmacy,100.98
+2020-03-20,Pharmacy,102.09
+2020-03-27,Pharmacy,102.07
+2020-04-03,Pharmacy,95.39
+2020-04-10,Pharmacy,96.26
+2020-04-17,Pharmacy,93.25
+2020-04-24,Pharmacy,87.73
+2020-05-01,Pharmacy,82.84
+2020-05-08,Pharmacy,79.81
+2020-05-15,Pharmacy,79.26
+2020-05-22,Pharmacy,77.41
+2020-05-29,Pharmacy,75.43
+2020-06-05,Pharmacy,75.7
+2020-06-12,Pharmacy,76.08
+2020-06-19,Pharmacy,76.52
+2020-06-26,Pharmacy,77.59
+2020-07-03,Pharmacy,76.8
+2020-07-10,Pharmacy,75.9
+2020-07-17,Pharmacy,80.95
+2020-07-24,Pharmacy,85.11
+2020-07-31,Pharmacy,89.53
+2020-08-07,Pharmacy,91.4
+2020-08-14,Pharmacy,93.11
+2020-08-21,Pharmacy,91.89
+2020-08-28,Pharmacy,90.49
+2020-09-04,Pharmacy,92.2
+2020-09-11,Pharmacy,95.76
+2020-09-18,Pharmacy,95.82
+2020-09-25,Pharmacy,96.02
+2020-10-02,Pharmacy,97.48
+2020-10-09,Pharmacy,97.44
+2020-10-16,Pharmacy,93.62
+2020-10-23,Pharmacy,92.63
+2020-10-30,Pharmacy,90.87
+2020-11-06,Pharmacy,90.57
+2020-11-13,Pharmacy,90.43
+2020-11-20,Pharmacy,91.63
+2020-11-27,Pharmacy,94.59
+2020-12-04,Pharmacy,96.64
+2020-12-11,Pharmacy,102.29
+2020-12-18,Pharmacy,109.13
+2020-12-25,Pharmacy,119.26
+2021-01-01,Pharmacy,119.8
+2021-01-08,Pharmacy,118.65
+2021-01-15,Pharmacy,120.47
+2021-01-22,Pharmacy,121.98
+2021-01-29,Pharmacy,124.97
+2021-02-05,Pharmacy,134.76
+2021-02-12,Pharmacy,140.24
+2021-02-19,Pharmacy,130.22
+2021-02-26,Pharmacy,131.94
+2021-03-05,Pharmacy,143.5
+2021-03-12,Pharmacy,147.62
+2021-03-19,Pharmacy,148.49
+2021-03-26,Pharmacy,151.27
+2021-04-02,Pharmacy,155.11
+2021-04-09,Pharmacy,157.28
+2021-04-16,Pharmacy,156.82
+2021-04-23,Pharmacy,155.28
+2021-04-30,Pharmacy,153.69
+2021-05-07,Pharmacy,152.44
+2021-05-14,Pharmacy,152.61
+2021-05-21,Pharmacy,148.32
+2021-05-28,Pharmacy,144.08
+2021-06-04,Pharmacy,142.26
+2021-06-11,Pharmacy,142.09
+2021-06-18,Pharmacy,142.16
+2021-06-25,Pharmacy,141.63
+2021-07-02,Pharmacy,141.68
+2021-07-09,Pharmacy,142.05
+2021-07-16,Pharmacy,141.48
+2021-07-23,Pharmacy,141.71
+2021-07-30,Pharmacy,141.79
+2021-08-06,Pharmacy,143.18
+2021-08-13,Pharmacy,145.28
+2021-08-20,Pharmacy,147.91
+2021-08-27,Pharmacy,150.26
+2021-09-03,Pharmacy,153.71
+2021-09-10,Pharmacy,167.63
+2021-09-17,Pharmacy,175.86
+2021-09-24,Pharmacy,175.37
+2021-10-01,Pharmacy,178.89
+2021-10-08,Pharmacy,182.66
+2021-10-15,Pharmacy,183.28
+2021-10-22,Pharmacy,183.13
+2021-10-29,Pharmacy,182.85
+2021-11-05,Pharmacy,184.42
+2021-11-12,Pharmacy,181.85
+2021-11-19,Pharmacy,180.42
+2021-11-26,Pharmacy,187.64
+2021-12-03,Pharmacy,188.32
+2021-12-10,Pharmacy,187.57
+2021-12-17,Pharmacy,186.7
+2021-12-24,Pharmacy,186.95
+2021-12-31,Pharmacy,186.62
+2022-01-07,Pharmacy,182.71
+2022-01-14,Pharmacy,180.83
+2022-01-21,Pharmacy,167.23
+2022-01-28,Pharmacy,167.95
+2022-02-04,Pharmacy,168.14
+2022-02-11,Pharmacy,167.16
+2022-02-18,Pharmacy,172.83
+2022-02-25,Pharmacy,171.19
+2022-03-04,Pharmacy,166.27
+2022-03-11,Pharmacy,162.0
+2022-03-18,Pharmacy,168.11
+2022-03-25,Pharmacy,166.46
+2022-04-01,Pharmacy,166.11
+2022-04-08,Pharmacy,164.76
+2022-04-15,Pharmacy,164.72
+2022-04-22,Pharmacy,164.14
+2022-04-29,Pharmacy,163.72
+2022-05-06,Pharmacy,165.48
+2022-05-13,Pharmacy,166.03
+2022-05-20,Pharmacy,167.09
+2022-05-27,Pharmacy,166.78
+2022-06-03,Pharmacy,169.51
+2022-06-10,Pharmacy,168.4
+2022-06-17,Pharmacy,170.11
+2022-06-24,Pharmacy,173.04
+2022-07-01,Pharmacy,173.27
+2022-07-08,Pharmacy,172.55
+2022-07-15,Pharmacy,173.26
+2022-07-22,Pharmacy,172.85
+2022-07-29,Pharmacy,173.25
+2022-08-05,Pharmacy,177.86
+2022-08-12,Pharmacy,187.18
+2022-08-19,Pharmacy,184.67
+2022-08-26,Pharmacy,182.42
+2022-09-02,Pharmacy,178.23
+2022-09-09,Pharmacy,181.43
+2022-09-16,Pharmacy,180.86
+2022-09-23,Pharmacy,179.85
+2022-09-30,Pharmacy,180.2
+2022-10-07,Pharmacy,179.44
+2022-10-14,Pharmacy,177.84
+2022-10-21,Pharmacy,175.35
+2022-10-28,Pharmacy,174.86
+2022-11-04,Pharmacy,173.29
+2022-11-11,Pharmacy,175.07
+2022-11-18,Pharmacy,176.42
+2022-11-25,Pharmacy,175.2
+2022-12-02,Pharmacy,174.2
+2022-12-09,Pharmacy,174.13
+2022-12-16,Pharmacy,172.27
+2022-12-23,Pharmacy,173.15
+2022-12-30,Pharmacy,174.64
+2023-01-06,Pharmacy,173.74
+2023-01-13,Pharmacy,173.76
+2023-01-20,Pharmacy,171.4
+2023-01-27,Pharmacy,170.35
+2023-02-03,Pharmacy,167.36
+2023-02-10,Pharmacy,164.42
+2023-02-17,Pharmacy,163.05
+2023-02-24,Pharmacy,165.01
+2023-03-03,Pharmacy,163.17
+2023-03-10,Pharmacy,156.06
+2023-03-17,Pharmacy,149.13
+2023-03-24,Pharmacy,149.54
+2023-03-31,Pharmacy,150.58
+2023-04-07,Pharmacy,167.44
+2023-04-14,Pharmacy,166.71
+2023-04-21,Pharmacy,166.71
+2023-04-28,Pharmacy,166.54
+2023-05-05,Pharmacy,167.39
+2023-05-12,Pharmacy,168.65
+2023-05-19,Pharmacy,169.29
+2023-05-26,Pharmacy,168.47
+2023-06-02,Pharmacy,167.89
+2023-06-09,Pharmacy,168.27
+2023-06-16,Pharmacy,168.44
+2023-06-23,Pharmacy,165.31
+2023-06-30,Pharmacy,163.9
+2023-07-07,Pharmacy,159.32
+2023-07-14,Pharmacy,161.28
+2023-07-21,Pharmacy,158.92
+2023-07-28,Pharmacy,158.3
+2023-08-04,Pharmacy,160.4
+2023-08-11,Pharmacy,159.66
+2023-08-18,Pharmacy,157.21
+2023-08-25,Pharmacy,156.3
+2023-09-01,Pharmacy,154.13
+2023-09-08,Pharmacy,151.86
+2023-09-15,Pharmacy,149.58
+2023-09-22,Pharmacy,149.92
+2023-09-29,Pharmacy,156.07
+2023-10-06,Pharmacy,158.46
+2023-10-13,Pharmacy,161.99
+2023-10-20,Pharmacy,164.77
+2023-10-27,Pharmacy,167.09
+2023-11-03,Pharmacy,169.63
+2023-11-10,Pharmacy,170.53
+2023-11-17,Pharmacy,163.55
+2023-11-24,Pharmacy,172.03
+2023-12-01,Pharmacy,173.02
+2023-12-08,Pharmacy,172.55
+2023-12-15,Pharmacy,170.32
+2023-12-22,Pharmacy,169.91
+2023-12-29,Pharmacy,169.42
+2024-01-05,Pharmacy,168.48
+2024-01-12,Pharmacy,169.24
+2024-01-19,Pharmacy,166.44
+2024-01-26,Pharmacy,164.27
+2024-02-02,Pharmacy,157.79
+2024-02-09,Pharmacy,156.34
+2024-02-16,Pharmacy,158.34
+2024-02-23,Pharmacy,158.76
+2024-03-01,Pharmacy,153.43
+2024-03-08,Pharmacy,145.03
+2024-03-15,Pharmacy,146.39
+2024-03-22,Pharmacy,140.43
+2024-03-29,Pharmacy,142.22
+2024-04-05,Pharmacy,137.42
+2024-04-12,Pharmacy,139.53
+2024-04-19,Pharmacy,140.58
+2024-04-26,Pharmacy,138.85
+2024-05-03,Pharmacy,139.39
+2024-05-10,Pharmacy,139.06
+2024-05-17,Pharmacy,139.02
+2024-05-24,Pharmacy,139.36
+2024-05-31,Pharmacy,140.37
+2024-06-07,Pharmacy,140.11
+2024-06-14,Pharmacy,140.31
+2024-06-21,Pharmacy,137.07
+2024-06-28,Pharmacy,118.56
+2024-07-05,Pharmacy,122.21
+2024-07-12,Pharmacy,124.76
+2024-07-19,Pharmacy,128.28
+2024-07-26,Pharmacy,131.61
+2024-08-02,Pharmacy,139.21
+2024-08-09,Pharmacy,143.26
+2024-08-16,Pharmacy,142.52
+2024-08-23,Pharmacy,140.1
+2024-08-30,Pharmacy,129.23
+2024-09-06,Pharmacy,130.66
+2024-09-13,Pharmacy,135.3
+2024-09-20,Pharmacy,137.07
+2024-09-27,Pharmacy,137.7
+2024-10-04,Pharmacy,138.43
+2024-10-11,Pharmacy,135.41
+2024-10-18,Pharmacy,129.05
+2024-10-25,Pharmacy,124.95
+2024-11-01,Pharmacy,123.97
+2024-11-08,Pharmacy,121.61
+2024-11-15,Pharmacy,120.76
+2024-11-22,Pharmacy,120.36
+2024-11-29,Pharmacy,120.33
+2024-12-06,Pharmacy,119.2
+2024-12-13,Pharmacy,119.55
+2024-12-20,Pharmacy,122.16
+2024-12-27,Pharmacy,121.8
+2025-01-03,Pharmacy,121.22
+2025-01-10,Pharmacy,121.28
+2025-01-17,Pharmacy,122.55
+2025-01-24,Pharmacy,122.36
+2025-01-31,Pharmacy,122.66
+2025-02-07,Pharmacy,122.21
+2025-02-14,Pharmacy,123.4
+2025-02-21,Pharmacy,124.68
+2025-02-28,Pharmacy,124.34
+2025-03-07,Pharmacy,124.73
+2025-03-14,Pharmacy,125.92
+2025-03-21,Pharmacy,125.77
+2025-03-28,Pharmacy,125.26
+2025-04-04,Pharmacy,126.76
+2025-04-11,Pharmacy,129.46
+2025-04-18,Pharmacy,128.2
+2025-04-25,Pharmacy,127.05
+2025-05-02,Pharmacy,126.81
+2025-05-09,Pharmacy,126.92
+2025-05-16,Pharmacy,131.91
+2025-05-23,Pharmacy,129.6
+2025-05-30,Pharmacy,129.78
+2025-06-06,Pharmacy,130.82
+2025-06-13,Pharmacy,128.35
+2025-06-20,Pharmacy,128.3
+2025-06-27,Pharmacy,128.71
+2025-07-04,Pharmacy,128.48
+2025-07-11,Pharmacy,126.05
+2025-07-18,Pharmacy,126.78
+2025-07-25,Pharmacy,126.43
+2025-08-01,Pharmacy,126.53
+2025-08-08,Pharmacy,126.77
+2025-08-15,Pharmacy,124.25
+2025-08-22,Pharmacy,124.72
+2025-08-29,Pharmacy,121.97
+2025-09-05,Pharmacy,122.32
+2025-09-12,Pharmacy,124.1
+2025-09-19,Pharmacy,124.51
+2025-09-26,Pharmacy,123.33
+2025-10-03,Pharmacy,122.6
+2025-10-10,Pharmacy,121.14
+2025-10-17,Pharmacy,117.93
+2025-10-24,Pharmacy,114.86
+2025-10-31,Pharmacy,113.78
+2025-11-07,Pharmacy,112.93
+2025-11-14,Pharmacy,111.81
+2025-11-21,Pharmacy,109.19
+2025-11-28,Pharmacy,116.04
+2025-12-05,Pharmacy,121.88
+2025-12-12,Pharmacy,122.76
+2025-12-19,Pharmacy,123.39
+2025-12-26,Pharmacy,123.78
+2026-01-02,Pharmacy,124.12
+2026-01-09,Pharmacy,124.71
+2026-01-16,Pharmacy,126.86
+2026-01-23,Pharmacy,128.23
+2026-01-30,Pharmacy,129.08
+2026-02-06,Pharmacy,126.28
+2026-02-13,Pharmacy,122.29
+2026-02-20,Pharmacy,126.44
+2026-02-27,Pharmacy,125.99
+2026-03-06,Pharmacy,122.12
+2026-03-13,Pharmacy,124.68
+2026-03-20,Pharmacy,125.95
+2026-03-27,Pharmacy,128.06
+2026-04-03,Pharmacy,131.73
+2026-04-10,Pharmacy,133.15
+2026-04-17,Pharmacy,132.39
+2026-04-24,Pharmacy,134.32
+2026-05-01,Pharmacy,134.77
+2026-05-08,Pharmacy,133.95
+2026-05-15,Pharmacy,132.86
+2026-05-22,Pharmacy,133.75
+2026-05-29,Pharmacy,130.41
+2026-06-05,Pharmacy,129.56
+2026-06-12,Pharmacy,131.64
+2026-06-19,Pharmacy,136.31
+2026-06-26,Pharmacy,138.34
+2026-07-03,Pharmacy,137.7
+2026-07-10,Pharmacy,138.57
+2026-07-17,Pharmacy,138.21
+2026-07-24,Pharmacy,139.49
+2026-07-31,Pharmacy,138.92
+2026-08-07,Pharmacy,138.32
+2026-08-14,Pharmacy,134.43
+2026-08-21,Pharmacy,126.71
+2026-08-28,Pharmacy,123.46
+2026-09-04,Pharmacy,126.23
+2026-09-11,Pharmacy,128.72
+2026-09-18,Pharmacy,128.13
+2026-09-25,Pharmacy,128.22
+2026-10-02,Pharmacy,127.95
+2026-10-09,Pharmacy,127.59
+2026-10-16,Pharmacy,125.33
+2026-10-23,Pharmacy,125.45
+2026-10-30,Pharmacy,124.55
+2026-11-06,Pharmacy,125.21
+2026-11-13,Pharmacy,125.68
+2026-11-20,Pharmacy,124.96
+2026-11-27,Pharmacy,126.87
+2026-12-04,Pharmacy,126.13
+2020-02-07,Physicians & Surgeons,100.36
+2020-02-14,Physicians & Surgeons,100.01
+2020-02-21,Physicians & Surgeons,100.29
+2020-02-28,Physicians & Surgeons,100.61
+2020-03-06,Physicians & Surgeons,101.19
+2020-03-13,Physicians & Surgeons,102.42
+2020-03-20,Physicians & Surgeons,104.0
+2020-03-27,Physicians & Surgeons,100.72
+2020-04-03,Physicians & Surgeons,95.99
+2020-04-10,Physicians & Surgeons,88.15
+2020-04-17,Physicians & Surgeons,85.63
+2020-04-24,Physicians & Surgeons,82.39
+2020-05-01,Physicians & Surgeons,80.33
+2020-05-08,Physicians & Surgeons,78.55
+2020-05-15,Physicians & Surgeons,77.06
+2020-05-22,Physicians & Surgeons,77.72
+2020-05-29,Physicians & Surgeons,76.03
+2020-06-05,Physicians & Surgeons,77.41
+2020-06-12,Physicians & Surgeons,77.13
+2020-06-19,Physicians & Surgeons,76.58
+2020-06-26,Physicians & Surgeons,77.39
+2020-07-03,Physicians & Surgeons,78.65
+2020-07-10,Physicians & Surgeons,79.56
+2020-07-17,Physicians & Surgeons,79.79
+2020-07-24,Physicians & Surgeons,80.04
+2020-07-31,Physicians & Surgeons,80.95
+2020-08-07,Physicians & Surgeons,80.2
+2020-08-14,Physicians & Surgeons,79.0
+2020-08-21,Physicians & Surgeons,80.35
+2020-08-28,Physicians & Surgeons,81.43
+2020-09-04,Physicians & Surgeons,83.63
+2020-09-11,Physicians & Surgeons,85.89
+2020-09-18,Physicians & Surgeons,87.14
+2020-09-25,Physicians & Surgeons,87.64
+2020-10-02,Physicians & Surgeons,90.09
+2020-10-09,Physicians & Surgeons,91.4
+2020-10-16,Physicians & Surgeons,92.15
+2020-10-23,Physicians & Surgeons,94.66
+2020-10-30,Physicians & Surgeons,95.09
+2020-11-06,Physicians & Surgeons,95.04
+2020-11-13,Physicians & Surgeons,94.07
+2020-11-20,Physicians & Surgeons,94.52
+2020-11-27,Physicians & Surgeons,95.55
+2020-12-04,Physicians & Surgeons,95.8
+2020-12-11,Physicians & Surgeons,97.39
+2020-12-18,Physicians & Surgeons,98.57
+2020-12-25,Physicians & Surgeons,99.05
+2021-01-01,Physicians & Surgeons,100.07
+2021-01-08,Physicians & Surgeons,100.55
+2021-01-15,Physicians & Surgeons,101.88
+2021-01-22,Physicians & Surgeons,102.08
+2021-01-29,Physicians & Surgeons,103.05
+2021-02-05,Physicians & Surgeons,102.6
+2021-02-12,Physicians & Surgeons,104.9
+2021-02-19,Physicians & Surgeons,106.64
+2021-02-26,Physicians & Surgeons,105.12
+2021-03-05,Physicians & Surgeons,105.95
+2021-03-12,Physicians & Surgeons,106.12
+2021-03-19,Physicians & Surgeons,107.14
+2021-03-26,Physicians & Surgeons,108.27
+2021-04-02,Physicians & Surgeons,110.38
+2021-04-09,Physicians & Surgeons,110.9
+2021-04-16,Physicians & Surgeons,111.81
+2021-04-23,Physicians & Surgeons,112.28
+2021-04-30,Physicians & Surgeons,113.13
+2021-05-07,Physicians & Surgeons,113.76
+2021-05-14,Physicians & Surgeons,114.3
+2021-05-21,Physicians & Surgeons,113.74
+2021-05-28,Physicians & Surgeons,113.47
+2021-06-04,Physicians & Surgeons,114.19
+2021-06-11,Physicians & Surgeons,117.12
+2021-06-18,Physicians & Surgeons,119.2
+2021-06-25,Physicians & Surgeons,120.17
+2021-07-02,Physicians & Surgeons,121.95
+2021-07-09,Physicians & Surgeons,123.71
+2021-07-16,Physicians & Surgeons,124.84
+2021-07-23,Physicians & Surgeons,126.56
+2021-07-30,Physicians & Surgeons,126.17
+2021-08-06,Physicians & Surgeons,127.25
+2021-08-13,Physicians & Surgeons,127.82
+2021-08-20,Physicians & Surgeons,128.94
+2021-08-27,Physicians & Surgeons,131.24
+2021-09-03,Physicians & Surgeons,133.9
+2021-09-10,Physicians & Surgeons,139.49
+2021-09-17,Physicians & Surgeons,142.87
+2021-09-24,Physicians & Surgeons,144.99
+2021-10-01,Physicians & Surgeons,148.14
+2021-10-08,Physicians & Surgeons,148.42
+2021-10-15,Physicians & Surgeons,149.15
+2021-10-22,Physicians & Surgeons,153.14
+2021-10-29,Physicians & Surgeons,153.73
+2021-11-05,Physicians & Surgeons,153.72
+2021-11-12,Physicians & Surgeons,155.35
+2021-11-19,Physicians & Surgeons,156.75
+2021-11-26,Physicians & Surgeons,157.68
+2021-12-03,Physicians & Surgeons,158.59
+2021-12-10,Physicians & Surgeons,161.82
+2021-12-17,Physicians & Surgeons,164.11
+2021-12-24,Physicians & Surgeons,167.69
+2021-12-31,Physicians & Surgeons,170.02
+2022-01-07,Physicians & Surgeons,170.11
+2022-01-14,Physicians & Surgeons,167.76
+2022-01-21,Physicians & Surgeons,168.68
+2022-01-28,Physicians & Surgeons,170.27
+2022-02-04,Physicians & Surgeons,170.71
+2022-02-11,Physicians & Surgeons,171.69
+2022-02-18,Physicians & Surgeons,171.58
+2022-02-25,Physicians & Surgeons,175.13
+2022-03-04,Physicians & Surgeons,175.43
+2022-03-11,Physicians & Surgeons,174.73
+2022-03-18,Physicians & Surgeons,174.96
+2022-03-25,Physicians & Surgeons,175.33
+2022-04-01,Physicians & Surgeons,175.31
+2022-04-08,Physicians & Surgeons,172.76
+2022-04-15,Physicians & Surgeons,169.38
+2022-04-22,Physicians & Surgeons,171.69
+2022-04-29,Physicians & Surgeons,172.77
+2022-05-06,Physicians & Surgeons,174.32
+2022-05-13,Physicians & Surgeons,174.08
+2022-05-20,Physicians & Surgeons,175.89
+2022-05-27,Physicians & Surgeons,174.95
+2022-06-03,Physicians & Surgeons,176.64
+2022-06-10,Physicians & Surgeons,178.51
+2022-06-17,Physicians & Surgeons,180.86
+2022-06-24,Physicians & Surgeons,185.89
+2022-07-01,Physicians & Surgeons,184.76
+2022-07-08,Physicians & Surgeons,184.45
+2022-07-15,Physicians & Surgeons,185.15
+2022-07-22,Physicians & Surgeons,187.08
+2022-07-29,Physicians & Surgeons,186.78
+2022-08-05,Physicians & Surgeons,186.57
+2022-08-12,Physicians & Surgeons,184.52
+2022-08-19,Physicians & Surgeons,183.07
+2022-08-26,Physicians & Surgeons,182.68
+2022-09-02,Physicians & Surgeons,182.89
+2022-09-09,Physicians & Surgeons,182.3
+2022-09-16,Physicians & Surgeons,182.7
+2022-09-23,Physicians & Surgeons,181.82
+2022-09-30,Physicians & Surgeons,180.91
+2022-10-07,Physicians & Surgeons,180.88
+2022-10-14,Physicians & Surgeons,181.82
+2022-10-21,Physicians & Surgeons,183.63
+2022-10-28,Physicians & Surgeons,183.49
+2022-11-04,Physicians & Surgeons,184.41
+2022-11-11,Physicians & Surgeons,185.17
+2022-11-18,Physicians & Surgeons,185.5
+2022-11-25,Physicians & Surgeons,186.41
+2022-12-02,Physicians & Surgeons,186.01
+2022-12-09,Physicians & Surgeons,185.27
+2022-12-16,Physicians & Surgeons,186.98
+2022-12-23,Physicians & Surgeons,187.76
+2022-12-30,Physicians & Surgeons,188.2
+2023-01-06,Physicians & Surgeons,187.77
+2023-01-13,Physicians & Surgeons,188.73
+2023-01-20,Physicians & Surgeons,188.24
+2023-01-27,Physicians & Surgeons,188.33
+2023-02-03,Physicians & Surgeons,189.58
+2023-02-10,Physicians & Surgeons,187.26
+2023-02-17,Physicians & Surgeons,188.01
+2023-02-24,Physicians & Surgeons,187.6
+2023-03-03,Physicians & Surgeons,186.24
+2023-03-10,Physicians & Surgeons,186.31
+2023-03-17,Physicians & Surgeons,187.69
+2023-03-24,Physicians & Surgeons,187.87
+2023-03-31,Physicians & Surgeons,187.65
+2023-04-07,Physicians & Surgeons,186.88
+2023-04-14,Physicians & Surgeons,186.0
+2023-04-21,Physicians & Surgeons,185.23
+2023-04-28,Physicians & Surgeons,185.91
+2023-05-05,Physicians & Surgeons,183.86
+2023-05-12,Physicians & Surgeons,183.86
+2023-05-19,Physicians & Surgeons,184.78
+2023-05-26,Physicians & Surgeons,185.1
+2023-06-02,Physicians & Surgeons,184.71
+2023-06-09,Physicians & Surgeons,183.76
+2023-06-16,Physicians & Surgeons,184.87
+2023-06-23,Physicians & Surgeons,185.4
+2023-06-30,Physicians & Surgeons,186.4
+2023-07-07,Physicians & Surgeons,185.67
+2023-07-14,Physicians & Surgeons,186.64
+2023-07-21,Physicians & Surgeons,186.44
+2023-07-28,Physicians & Surgeons,185.72
+2023-08-04,Physicians & Surgeons,189.17
+2023-08-11,Physicians & Surgeons,189.63
+2023-08-18,Physicians & Surgeons,187.33
+2023-08-25,Physicians & Surgeons,188.97
+2023-09-01,Physicians & Surgeons,191.16
+2023-09-08,Physicians & Surgeons,195.15
+2023-09-15,Physicians & Surgeons,197.57
+2023-09-22,Physicians & Surgeons,192.67
+2023-09-29,Physicians & Surgeons,194.31
+2023-10-06,Physicians & Surgeons,194.34
+2023-10-13,Physicians & Surgeons,196.62
+2023-10-20,Physicians & Surgeons,193.64
+2023-10-27,Physicians & Surgeons,193.52
+2023-11-03,Physicians & Surgeons,193.26
+2023-11-10,Physicians & Surgeons,191.47
+2023-11-17,Physicians & Surgeons,189.25
+2023-11-24,Physicians & Surgeons,187.58
+2023-12-01,Physicians & Surgeons,187.5
+2023-12-08,Physicians & Surgeons,186.45
+2023-12-15,Physicians & Surgeons,185.19
+2023-12-22,Physicians & Surgeons,182.9
+2023-12-29,Physicians & Surgeons,183.45
+2024-01-05,Physicians & Surgeons,181.41
+2024-01-12,Physicians & Surgeons,183.28
+2024-01-19,Physicians & Surgeons,183.04
+2024-01-26,Physicians & Surgeons,183.15
+2024-02-02,Physicians & Surgeons,183.33
+2024-02-09,Physicians & Surgeons,182.94
+2024-02-16,Physicians & Surgeons,181.45
+2024-02-23,Physicians & Surgeons,180.36
+2024-03-01,Physicians & Surgeons,180.47
+2024-03-08,Physicians & Surgeons,179.92
+2024-03-15,Physicians & Surgeons,180.79
+2024-03-22,Physicians & Surgeons,181.33
+2024-03-29,Physicians & Surgeons,182.79
+2024-04-05,Physicians & Surgeons,183.44
+2024-04-12,Physicians & Surgeons,184.5
+2024-04-19,Physicians & Surgeons,184.34
+2024-04-26,Physicians & Surgeons,185.24
+2024-05-03,Physicians & Surgeons,185.08
+2024-05-10,Physicians & Surgeons,184.77
+2024-05-17,Physicians & Surgeons,185.0
+2024-05-24,Physicians & Surgeons,182.19
+2024-05-31,Physicians & Surgeons,184.63
+2024-06-07,Physicians & Surgeons,185.02
+2024-06-14,Physicians & Surgeons,183.79
+2024-06-21,Physicians & Surgeons,183.15
+2024-06-28,Physicians & Surgeons,182.08
+2024-07-05,Physicians & Surgeons,181.3
+2024-07-12,Physicians & Surgeons,179.82
+2024-07-19,Physicians & Surgeons,180.65
+2024-07-26,Physicians & Surgeons,181.21
+2024-08-02,Physicians & Surgeons,180.43
+2024-08-09,Physicians & Surgeons,180.16
+2024-08-16,Physicians & Surgeons,181.98
+2024-08-23,Physicians & Surgeons,182.65
+2024-08-30,Physicians & Surgeons,181.75
+2024-09-06,Physicians & Surgeons,182.3
+2024-09-13,Physicians & Surgeons,185.06
+2024-09-20,Physicians & Surgeons,185.99
+2024-09-27,Physicians & Surgeons,187.09
+2024-10-04,Physicians & Surgeons,187.38
+2024-10-11,Physicians & Surgeons,187.2
+2024-10-18,Physicians & Surgeons,185.72
+2024-10-25,Physicians & Surgeons,185.18
+2024-11-01,Physicians & Surgeons,186.59
+2024-11-08,Physicians & Surgeons,185.85
+2024-11-15,Physicians & Surgeons,185.06
+2024-11-22,Physicians & Surgeons,184.91
+2024-11-29,Physicians & Surgeons,185.82
+2024-12-06,Physicians & Surgeons,185.74
+2024-12-13,Physicians & Surgeons,186.19
+2024-12-20,Physicians & Surgeons,185.49
+2024-12-27,Physicians & Surgeons,185.75
+2025-01-03,Physicians & Surgeons,185.65
+2025-01-10,Physicians & Surgeons,185.14
+2025-01-17,Physicians & Surgeons,185.77
+2025-01-24,Physicians & Surgeons,185.28
+2025-01-31,Physicians & Surgeons,185.0
+2025-02-07,Physicians & Surgeons,185.58
+2025-02-14,Physicians & Surgeons,186.91
+2025-02-21,Physicians & Surgeons,187.45
+2025-02-28,Physicians & Surgeons,187.36
+2025-03-07,Physicians & Surgeons,187.94
+2025-03-14,Physicians & Surgeons,187.28
+2025-03-21,Physicians & Surgeons,186.15
+2025-03-28,Physicians & Surgeons,185.64
+2025-04-04,Physicians & Surgeons,187.87
+2025-04-11,Physicians & Surgeons,187.58
+2025-04-18,Physicians & Surgeons,187.8
+2025-04-25,Physicians & Surgeons,186.08
+2025-05-02,Physicians & Surgeons,186.96
+2025-05-09,Physicians & Surgeons,187.48
+2025-05-16,Physicians & Surgeons,190.45
+2025-05-23,Physicians & Surgeons,189.08
+2025-05-30,Physicians & Surgeons,188.83
+2025-06-06,Physicians & Surgeons,188.2
+2025-06-13,Physicians & Surgeons,188.24
+2025-06-20,Physicians & Surgeons,188.22
+2025-06-27,Physicians & Surgeons,189.38
+2025-07-04,Physicians & Surgeons,188.65
+2025-07-11,Physicians & Surgeons,187.75
+2025-07-18,Physicians & Surgeons,187.08
+2025-07-25,Physicians & Surgeons,188.63
+2025-08-01,Physicians & Surgeons,188.74
+2025-08-08,Physicians & Surgeons,187.9
+2025-08-15,Physicians & Surgeons,189.0
+2025-08-22,Physicians & Surgeons,190.95
+2025-08-29,Physicians & Surgeons,190.57
+2025-09-05,Physicians & Surgeons,188.21
+2025-09-12,Physicians & Surgeons,184.52
+2025-09-19,Physicians & Surgeons,183.55
+2025-09-26,Physicians & Surgeons,184.56
+2025-10-03,Physicians & Surgeons,185.84
+2025-10-10,Physicians & Surgeons,184.89
+2025-10-17,Physicians & Surgeons,184.94
+2025-10-24,Physicians & Surgeons,184.09
+2025-10-31,Physicians & Surgeons,184.36
+2025-11-07,Physicians & Surgeons,185.47
+2025-11-14,Physicians & Surgeons,184.29
+2025-11-21,Physicians & Surgeons,184.19
+2025-11-28,Physicians & Surgeons,185.61
+2025-12-05,Physicians & Surgeons,185.25
+2025-12-12,Physicians & Surgeons,185.23
+2025-12-19,Physicians & Surgeons,185.09
+2025-12-26,Physicians & Surgeons,185.74
+2026-01-02,Physicians & Surgeons,185.73
+2026-01-09,Physicians & Surgeons,184.53
+2026-01-16,Physicians & Surgeons,184.52
+2026-01-23,Physicians & Surgeons,185.49
+2026-01-30,Physicians & Surgeons,183.75
+2026-02-06,Physicians & Surgeons,183.28
+2026-02-13,Physicians & Surgeons,182.42
+2026-02-20,Physicians & Surgeons,182.34
+2026-02-27,Physicians & Surgeons,183.45
+2026-03-06,Physicians & Surgeons,184.77
+2026-03-13,Physicians & Surgeons,184.25
+2026-03-20,Physicians & Surgeons,182.97
+2026-03-27,Physicians & Surgeons,182.46
+2026-04-03,Physicians & Surgeons,184.85
+2026-04-10,Physicians & Surgeons,184.99
+2026-04-17,Physicians & Surgeons,187.18
+2026-04-24,Physicians & Surgeons,185.96
+2026-05-01,Physicians & Surgeons,183.5
+2026-05-08,Physicians & Surgeons,181.64
+2026-05-15,Physicians & Surgeons,181.37
+2026-05-22,Physicians & Surgeons,182.18
+2026-05-29,Physicians & Surgeons,180.55
+2026-06-05,Physicians & Surgeons,180.02
+2026-06-12,Physicians & Surgeons,178.08
+2026-06-19,Physicians & Surgeons,179.15
+2026-06-26,Physicians & Surgeons,180.13
+2026-07-03,Physicians & Surgeons,180.86
+2026-07-10,Physicians & Surgeons,182.56
+2026-07-17,Physicians & Surgeons,183.13
+2026-07-24,Physicians & Surgeons,184.85
+2026-07-31,Physicians & Surgeons,184.46
+2026-08-07,Physicians & Surgeons,184.2
+2026-08-14,Physicians & Surgeons,184.46
+2026-08-21,Physicians & Surgeons,185.55
+2026-08-28,Physicians & Surgeons,184.74
+2026-09-04,Physicians & Surgeons,185.91
+2026-09-11,Physicians & Surgeons,191.78
+2026-09-18,Physicians & Surgeons,201.71
+2026-09-25,Physicians & Surgeons,200.72
+2026-10-02,Physicians & Surgeons,200.93
+2026-10-09,Physicians & Surgeons,203.17
+2026-10-16,Physicians & Surgeons,202.57
+2026-10-23,Physicians & Surgeons,197.68
+2026-10-30,Physicians & Surgeons,197.93
+2026-11-06,Physicians & Surgeons,197.65
+2026-11-13,Physicians & Surgeons,199.07
+2026-11-20,Physicians & Surgeons,199.26
+2026-11-27,Physicians & Surgeons,200.45
+2026-12-04,Physicians & Surgeons,199.52
+2020-02-07,Therapy,99.62
+2020-02-14,Therapy,99.01
+2020-02-21,Therapy,97.78
+2020-02-28,Therapy,97.47
+2020-03-06,Therapy,96.22
+2020-03-13,Therapy,95.87
+2020-03-20,Therapy,89.55
+2020-03-27,Therapy,78.25
+2020-04-03,Therapy,69.7
+2020-04-10,Therapy,63.23
+2020-04-17,Therapy,57.13
+2020-04-24,Therapy,52.01
+2020-05-01,Therapy,50.06
+2020-05-08,Therapy,50.83
+2020-05-15,Therapy,50.23
+2020-05-22,Therapy,52.83
+2020-05-29,Therapy,53.36
+2020-06-05,Therapy,56.46
+2020-06-12,Therapy,56.59
+2020-06-19,Therapy,57.79
+2020-06-26,Therapy,58.72
+2020-07-03,Therapy,59.8
+2020-07-10,Therapy,62.61
+2020-07-17,Therapy,64.15
+2020-07-24,Therapy,64.7
+2020-07-31,Therapy,65.98
+2020-08-07,Therapy,67.0
+2020-08-14,Therapy,67.95
+2020-08-21,Therapy,68.48
+2020-08-28,Therapy,71.06
+2020-09-04,Therapy,72.37
+2020-09-11,Therapy,74.49
+2020-09-18,Therapy,76.09
+2020-09-25,Therapy,78.5
+2020-10-02,Therapy,80.37
+2020-10-09,Therapy,82.34
+2020-10-16,Therapy,85.28
+2020-10-23,Therapy,88.57
+2020-10-30,Therapy,89.92
+2020-11-06,Therapy,91.07
+2020-11-13,Therapy,91.79
+2020-11-20,Therapy,91.92
+2020-11-27,Therapy,92.12
+2020-12-04,Therapy,91.42
+2020-12-11,Therapy,93.48
+2020-12-18,Therapy,95.8
+2020-12-25,Therapy,96.12
+2021-01-01,Therapy,96.63
+2021-01-08,Therapy,97.31
+2021-01-15,Therapy,99.4
+2021-01-22,Therapy,99.64
+2021-01-29,Therapy,100.93
+2021-02-05,Therapy,98.21
+2021-02-12,Therapy,99.17
+2021-02-19,Therapy,100.28
+2021-02-26,Therapy,100.16
+2021-03-05,Therapy,102.19
+2021-03-12,Therapy,104.74
+2021-03-19,Therapy,107.5
+2021-03-26,Therapy,109.6
+2021-04-02,Therapy,112.37
+2021-04-09,Therapy,114.49
+2021-04-16,Therapy,116.24
+2021-04-23,Therapy,118.46
+2021-04-30,Therapy,120.52
+2021-05-07,Therapy,122.19
+2021-05-14,Therapy,125.19
+2021-05-21,Therapy,127.41
+2021-05-28,Therapy,128.36
+2021-06-04,Therapy,130.93
+2021-06-11,Therapy,131.91
+2021-06-18,Therapy,133.63
+2021-06-25,Therapy,136.06
+2021-07-02,Therapy,138.13
+2021-07-09,Therapy,140.44
+2021-07-16,Therapy,139.8
+2021-07-23,Therapy,140.58
+2021-07-30,Therapy,136.63
+2021-08-06,Therapy,138.01
+2021-08-13,Therapy,139.78
+2021-08-20,Therapy,140.83
+2021-08-27,Therapy,143.0
+2021-09-03,Therapy,144.07
+2021-09-10,Therapy,145.6
+2021-09-17,Therapy,147.46
+2021-09-24,Therapy,148.48
+2021-10-01,Therapy,150.42
+2021-10-08,Therapy,151.76
+2021-10-15,Therapy,154.41
+2021-10-22,Therapy,157.95
+2021-10-29,Therapy,158.43
+2021-11-05,Therapy,157.84
+2021-11-12,Therapy,158.71
+2021-11-19,Therapy,159.96
+2021-11-26,Therapy,160.47
+2021-12-03,Therapy,162.0
+2021-12-10,Therapy,166.6
+2021-12-17,Therapy,168.16
+2021-12-24,Therapy,168.56
+2021-12-31,Therapy,169.35
+2022-01-07,Therapy,167.07
+2022-01-14,Therapy,167.22
+2022-01-21,Therapy,172.27
+2022-01-28,Therapy,168.97
+2022-02-04,Therapy,164.91
+2022-02-11,Therapy,163.47
+2022-02-18,Therapy,163.46
+2022-02-25,Therapy,164.52
+2022-03-04,Therapy,165.64
+2022-03-11,Therapy,166.32
+2022-03-18,Therapy,166.63
+2022-03-25,Therapy,167.06
+2022-04-01,Therapy,167.23
+2022-04-08,Therapy,168.26
+2022-04-15,Therapy,167.2
+2022-04-22,Therapy,168.8
+2022-04-29,Therapy,168.84
+2022-05-06,Therapy,168.61
+2022-05-13,Therapy,168.75
+2022-05-20,Therapy,169.95
+2022-05-27,Therapy,169.09
+2022-06-03,Therapy,169.59
+2022-06-10,Therapy,169.83
+2022-06-17,Therapy,169.43
+2022-06-24,Therapy,170.8
+2022-07-01,Therapy,171.2
+2022-07-08,Therapy,171.46
+2022-07-15,Therapy,172.59
+2022-07-22,Therapy,173.25
+2022-07-29,Therapy,174.41
+2022-08-05,Therapy,174.96
+2022-08-12,Therapy,175.19
+2022-08-19,Therapy,175.37
+2022-08-26,Therapy,175.37
+2022-09-02,Therapy,174.75
+2022-09-09,Therapy,175.43
+2022-09-16,Therapy,174.82
+2022-09-23,Therapy,175.33
+2022-09-30,Therapy,175.59
+2022-10-07,Therapy,177.63
+2022-10-14,Therapy,180.52
+2022-10-21,Therapy,184.3
+2022-10-28,Therapy,183.51
+2022-11-04,Therapy,183.83
+2022-11-11,Therapy,184.05
+2022-11-18,Therapy,184.49
+2022-11-25,Therapy,183.51
+2022-12-02,Therapy,183.36
+2022-12-09,Therapy,184.23
+2022-12-16,Therapy,186.13
+2022-12-23,Therapy,188.44
+2022-12-30,Therapy,184.76
+2023-01-06,Therapy,182.79
+2023-01-13,Therapy,182.97
+2023-01-20,Therapy,182.94
+2023-01-27,Therapy,183.77
+2023-02-03,Therapy,182.85
+2023-02-10,Therapy,183.58
+2023-02-17,Therapy,183.84
+2023-02-24,Therapy,184.52
+2023-03-03,Therapy,185.43
+2023-03-10,Therapy,186.21
+2023-03-17,Therapy,191.34
+2023-03-24,Therapy,191.5
+2023-03-31,Therapy,189.39
+2023-04-07,Therapy,187.86
+2023-04-14,Therapy,187.78
+2023-04-21,Therapy,186.7
+2023-04-28,Therapy,187.69
+2023-05-05,Therapy,187.42
+2023-05-12,Therapy,186.85
+2023-05-19,Therapy,186.61
+2023-05-26,Therapy,187.56
+2023-06-02,Therapy,187.41
+2023-06-09,Therapy,186.72
+2023-06-16,Therapy,186.6
+2023-06-23,Therapy,186.19
+2023-06-30,Therapy,184.02
+2023-07-07,Therapy,184.56
+2023-07-14,Therapy,184.41
+2023-07-21,Therapy,183.49
+2023-07-28,Therapy,183.11
+2023-08-04,Therapy,184.29
+2023-08-11,Therapy,183.95
+2023-08-18,Therapy,184.21
+2023-08-25,Therapy,185.45
+2023-09-01,Therapy,186.42
+2023-09-08,Therapy,187.19
+2023-09-15,Therapy,187.38
+2023-09-22,Therapy,186.13
+2023-09-29,Therapy,186.59
+2023-10-06,Therapy,186.01
+2023-10-13,Therapy,185.63
+2023-10-20,Therapy,186.31
+2023-10-27,Therapy,186.62
+2023-11-03,Therapy,186.83
+2023-11-10,Therapy,186.11
+2023-11-17,Therapy,185.6
+2023-11-24,Therapy,184.61
+2023-12-01,Therapy,184.12
+2023-12-08,Therapy,184.27
+2023-12-15,Therapy,182.49
+2023-12-22,Therapy,181.82
+2023-12-29,Therapy,180.46
+2024-01-05,Therapy,179.7
+2024-01-12,Therapy,179.64
+2024-01-19,Therapy,179.49
+2024-01-26,Therapy,178.66
+2024-02-02,Therapy,179.25
+2024-02-09,Therapy,179.83
+2024-02-16,Therapy,181.22
+2024-02-23,Therapy,180.72
+2024-03-01,Therapy,182.23
+2024-03-08,Therapy,184.25
+2024-03-15,Therapy,185.33
+2024-03-22,Therapy,186.07
+2024-03-29,Therapy,185.98
+2024-04-05,Therapy,185.65
+2024-04-12,Therapy,184.71
+2024-04-19,Therapy,185.48
+2024-04-26,Therapy,184.06
+2024-05-03,Therapy,183.92
+2024-05-10,Therapy,183.77
+2024-05-17,Therapy,183.61
+2024-05-24,Therapy,182.66
+2024-05-31,Therapy,182.73
+2024-06-07,Therapy,183.42
+2024-06-14,Therapy,184.39
+2024-06-21,Therapy,184.57
+2024-06-28,Therapy,185.17
+2024-07-05,Therapy,184.9
+2024-07-12,Therapy,184.46
+2024-07-19,Therapy,184.81
+2024-07-26,Therapy,184.61
+2024-08-02,Therapy,185.03
+2024-08-09,Therapy,185.27
+2024-08-16,Therapy,184.89
+2024-08-23,Therapy,184.32
+2024-08-30,Therapy,183.7
+2024-09-06,Therapy,183.48
+2024-09-13,Therapy,184.04
+2024-09-20,Therapy,185.52
+2024-09-27,Therapy,186.38
+2024-10-04,Therapy,186.1
+2024-10-11,Therapy,184.81
+2024-10-18,Therapy,182.38
+2024-10-25,Therapy,179.71
+2024-11-01,Therapy,179.65
+2024-11-08,Therapy,180.35
+2024-11-15,Therapy,180.95
+2024-11-22,Therapy,181.54
+2024-11-29,Therapy,182.9
+2024-12-06,Therapy,183.03
+2024-12-13,Therapy,184.97
+2024-12-20,Therapy,187.07
+2024-12-27,Therapy,186.95
+2025-01-03,Therapy,186.36
+2025-01-10,Therapy,186.61
+2025-01-17,Therapy,187.16
+2025-01-24,Therapy,186.35
+2025-01-31,Therapy,185.93
+2025-02-07,Therapy,184.96
+2025-02-14,Therapy,184.67
+2025-02-21,Therapy,183.36
+2025-02-28,Therapy,181.72
+2025-03-07,Therapy,181.57
+2025-03-14,Therapy,180.72
+2025-03-21,Therapy,179.85
+2025-03-28,Therapy,177.92
+2025-04-04,Therapy,178.4
+2025-04-11,Therapy,179.11
+2025-04-18,Therapy,179.39
+2025-04-25,Therapy,179.34
+2025-05-02,Therapy,180.57
+2025-05-09,Therapy,181.98
+2025-05-16,Therapy,182.46
+2025-05-23,Therapy,183.42
+2025-05-30,Therapy,181.82
+2025-06-06,Therapy,181.0
+2025-06-13,Therapy,180.8
+2025-06-20,Therapy,179.86
+2025-06-27,Therapy,180.38
+2025-07-04,Therapy,180.79
+2025-07-11,Therapy,181.52
+2025-07-18,Therapy,181.22
+2025-07-25,Therapy,182.62
+2025-08-01,Therapy,182.53
+2025-08-08,Therapy,182.18
+2025-08-15,Therapy,182.64
+2025-08-22,Therapy,182.01
+2025-08-29,Therapy,182.86
+2025-09-05,Therapy,181.97
+2025-09-12,Therapy,181.66
+2025-09-19,Therapy,181.81
+2025-09-26,Therapy,182.15
+2025-10-03,Therapy,181.3
+2025-10-10,Therapy,182.28
+2025-10-17,Therapy,183.12
+2025-10-24,Therapy,185.07
+2025-10-31,Therapy,185.58
+2025-11-07,Therapy,185.33
+2025-11-14,Therapy,183.75
+2025-11-21,Therapy,184.15
+2025-11-28,Therapy,185.23
+2025-12-05,Therapy,185.08
+2025-12-12,Therapy,186.04
+2025-12-19,Therapy,187.97
+2025-12-26,Therapy,186.73
+2026-01-02,Therapy,184.97
+2026-01-09,Therapy,184.99
+2026-01-16,Therapy,186.34
+2026-01-23,Therapy,186.71
+2026-01-30,Therapy,186.68
+2026-02-06,Therapy,186.17
+2026-02-13,Therapy,188.54
+2026-02-20,Therapy,191.35
+2026-02-27,Therapy,190.35
+2026-03-06,Therapy,189.52
+2026-03-13,Therapy,186.79
+2026-03-20,Therapy,183.76
+2026-03-27,Therapy,180.02
+2026-04-03,Therapy,172.39
+2026-04-10,Therapy,174.57
+2026-04-17,Therapy,174.87
+2026-04-24,Therapy,174.85
+2026-05-01,Therapy,172.42
+2026-05-08,Therapy,172.48
+2026-05-15,Therapy,170.7
+2026-05-22,Therapy,169.56
+2026-05-29,Therapy,167.41
+2026-06-05,Therapy,168.43
+2026-06-12,Therapy,169.42
+2026-06-19,Therapy,171.73
+2026-06-26,Therapy,173.2
+2026-07-03,Therapy,171.9
+2026-07-10,Therapy,172.99
+2026-07-17,Therapy,175.09
+2026-07-24,Therapy,175.59
+2026-07-31,Therapy,176.21
+2026-08-07,Therapy,176.85
+2026-08-14,Therapy,179.03
+2026-08-21,Therapy,181.06
+2026-08-28,Therapy,182.13
+2026-09-04,Therapy,182.88
+2026-09-11,Therapy,185.77
+2026-09-18,Therapy,189.76
+2026-09-25,Therapy,191.07
+2026-10-02,Therapy,192.04
+2026-10-09,Therapy,193.04
+2026-10-16,Therapy,194.42
+2026-10-23,Therapy,195.74
+2026-10-30,Therapy,195.92
+2026-11-06,Therapy,198.05
+2026-11-13,Therapy,198.37
+2026-11-20,Therapy,198.07
+2026-11-27,Therapy,198.47
+2026-12-04,Therapy,197.6

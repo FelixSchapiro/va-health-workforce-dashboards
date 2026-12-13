@@ -1,0 +1,141 @@
+soc,occupation,fips,state,year,annual_median_wage,per_1000_jobs
+29-1141,Registered nurses,51,Virginia,2025,93600.0,18.856
+29-2061,Licensed practical nurses,51,Virginia,2025,64920.0,3.783
+31-1131,Nursing assistants,51,Virginia,2025,43200.0,9.874
+31-1120,Home health and personal care aides,51,Virginia,2025,30300.0,17.052
+29-1171,Nurse practitioners,51,Virginia,2025,127810.0,1.73
+29-1071,Physician assistants,51,Virginia,2025,135940.0,1.055
+29-1215,Family medicine physicians,51,Virginia,2025,222630.0,0.713
+29-1223,Psychiatrists,51,Virginia,2025,295010.0,0.09
+19-3033,Clinical and counseling psychologists,51,Virginia,2025,86520.0,0.522
+21-1018,Substance abuse and mental health counselors,51,Virginia,2025,59880.0,4.365
+21-1022,Healthcare social workers,51,Virginia,2025,66550.0,0.748
+29-1021,General dentists,51,Virginia,2025,197110.0,1.008
+29-1292,Dental hygienists,51,Virginia,2025,102950.0,0.917
+31-9091,Dental assistants,51,Virginia,2025,46670.0,2.619
+29-1051,Pharmacists,51,Virginia,2025,144060.0,1.941
+29-2052,Pharmacy technicians,51,Virginia,2025,44610.0,2.609
+29-1123,Physical therapists,51,Virginia,2025,101450.0,1.858
+29-1126,Respiratory therapists,51,Virginia,2025,82910.0,0.812
+29-2042,Emergency medical technicians,51,Virginia,2025,45420.0,1.092
+31-9092,Medical assistants,51,Virginia,2025,44740.0,4.052
+29-1141,Registered nurses,24,Maryland,2025,99790.0,19.149
+29-2061,Licensed practical nurses,24,Maryland,2025,74660.0,3.461
+31-1131,Nursing assistants,24,Maryland,2025,43240.0,10.031
+31-1120,Home health and personal care aides,24,Maryland,2025,38040.0,16.851
+29-1171,Nurse practitioners,24,Maryland,2025,131110.0,2.43
+29-1071,Physician assistants,24,Maryland,2025,137560.0,1.066
+29-1215,Family medicine physicians,24,Maryland,2025,285730.0,0.379
+29-1223,Psychiatrists,24,Maryland,2025,305320.0,0.168
+19-3033,Clinical and counseling psychologists,24,Maryland,2025,,0.774
+21-1018,Substance abuse and mental health counselors,24,Maryland,2025,59530.0,3.522
+21-1022,Healthcare social workers,24,Maryland,2025,76440.0,1.718
+29-1021,General dentists,24,Maryland,2025,168500.0,0.759
+29-1292,Dental hygienists,24,Maryland,2025,107830.0,1.267
+31-9091,Dental assistants,24,Maryland,2025,48620.0,2.373
+29-1051,Pharmacists,24,Maryland,2025,138990.0,1.953
+29-2052,Pharmacy technicians,24,Maryland,2025,45120.0,2.893
+29-1123,Physical therapists,24,Maryland,2025,106890.0,1.426
+29-1126,Respiratory therapists,24,Maryland,2025,88960.0,0.65
+29-2042,Emergency medical technicians,24,Maryland,2025,48100.0,1.231
+31-9092,Medical assistants,24,Maryland,2025,46410.0,5.931
+29-1141,Registered nurses,11,District of Columbia,2025,102540.0,16.305
+29-2061,Licensed practical nurses,11,District of Columbia,2025,75740.0,1.484
+31-1131,Nursing assistants,11,District of Columbia,2025,47700.0,4.976
+31-1120,Home health and personal care aides,11,District of Columbia,2025,42700.0,18.252
+29-1171,Nurse practitioners,11,District of Columbia,2025,135880.0,0.974
+29-1071,Physician assistants,11,District of Columbia,2025,135140.0,0.67
+29-1215,Family medicine physicians,11,District of Columbia,2025,233390.0,0.221
+29-1223,Psychiatrists,11,District of Columbia,2025,183080.0,0.44
+19-3033,Clinical and counseling psychologists,11,District of Columbia,2025,107000.0,0.315
+21-1018,Substance abuse and mental health counselors,11,District of Columbia,2025,60450.0,1.795
+21-1022,Healthcare social workers,11,District of Columbia,2025,94100.0,0.603
+29-1021,General dentists,11,District of Columbia,2025,,0.484
+29-1292,Dental hygienists,11,District of Columbia,2025,137220.0,0.45
+31-9091,Dental assistants,11,District of Columbia,2025,60580.0,0.897
+29-1051,Pharmacists,11,District of Columbia,2025,153400.0,1.209
+29-2052,Pharmacy technicians,11,District of Columbia,2025,47410.0,1.609
+29-1123,Physical therapists,11,District of Columbia,2025,101640.0,0.862
+29-1126,Respiratory therapists,11,District of Columbia,2025,111950.0,0.617
+29-2042,Emergency medical technicians,11,District of Columbia,2025,46650.0,0.53
+31-9092,Medical assistants,11,District of Columbia,2025,51050.0,3.219
+29-1141,Registered nurses,37,North Carolina,2025,84350.0,22.486
+29-2061,Licensed practical nurses,37,North Carolina,2025,63270.0,3.644
+31-1131,Nursing assistants,37,North Carolina,2025,38460.0,12.954
+31-1120,Home health and personal care aides,37,North Carolina,2025,31240.0,11.914
+29-1171,Nurse practitioners,37,North Carolina,2025,128990.0,1.984
+29-1071,Physician assistants,37,North Carolina,2025,129360.0,1.516
+29-1215,Family medicine physicians,37,North Carolina,2025,215230.0,0.308
+29-1223,Psychiatrists,37,North Carolina,2025,168880.0,0.126
+19-3033,Clinical and counseling psychologists,37,North Carolina,2025,92130.0,0.561
+21-1018,Substance abuse and mental health counselors,37,North Carolina,2025,55490.0,2.084
+21-1022,Healthcare social workers,37,North Carolina,2025,63280.0,1.037
+29-1021,General dentists,37,North Carolina,2025,207000.0,0.837
+29-1292,Dental hygienists,37,North Carolina,2025,97850.0,1.354
+31-9091,Dental assistants,37,North Carolina,2025,50380.0,2.317
+29-1051,Pharmacists,37,North Carolina,2025,138860.0,2.314
+29-2052,Pharmacy technicians,37,North Carolina,2025,44530.0,3.493
+29-1123,Physical therapists,37,North Carolina,2025,99910.0,1.486
+29-1126,Respiratory therapists,37,North Carolina,2025,80090.0,0.936
+29-2042,Emergency medical technicians,37,North Carolina,2025,44250.0,1.353
+31-9092,Medical assistants,37,North Carolina,2025,45140.0,4.785
+29-1141,Registered nurses,47,Tennessee,2025,81500.0,22.021
+29-2061,Licensed practical nurses,47,Tennessee,2025,58870.0,6.352
+31-1131,Nursing assistants,47,Tennessee,2025,37990.0,8.247
+31-1120,Home health and personal care aides,47,Tennessee,2025,32130.0,10.965
+29-1171,Nurse practitioners,47,Tennessee,2025,117590.0,3.706
+29-1071,Physician assistants,47,Tennessee,2025,118240.0,0.682
+29-1215,Family medicine physicians,47,Tennessee,2025,226830.0,0.69
+29-1223,Psychiatrists,47,Tennessee,2025,214880.0,0.124
+19-3033,Clinical and counseling psychologists,47,Tennessee,2025,76820.0,0.359
+21-1018,Substance abuse and mental health counselors,47,Tennessee,2025,49580.0,2.757
+21-1022,Healthcare social workers,47,Tennessee,2025,61240.0,1.82
+29-1021,General dentists,47,Tennessee,2025,215290.0,0.672
+29-1292,Dental hygienists,47,Tennessee,2025,84640.0,1.395
+31-9091,Dental assistants,47,Tennessee,2025,46720.0,2.263
+29-1051,Pharmacists,47,Tennessee,2025,133390.0,2.518
+29-2052,Pharmacy technicians,47,Tennessee,2025,41920.0,3.62
+29-1123,Physical therapists,47,Tennessee,2025,100140.0,1.463
+29-1126,Respiratory therapists,47,Tennessee,2025,72140.0,1.048
+29-2042,Emergency medical technicians,47,Tennessee,2025,40330.0,1.178
+31-9092,Medical assistants,47,Tennessee,2025,39570.0,5.849
+29-1141,Registered nurses,21,Kentucky,2025,81040.0,25.144
+29-2061,Licensed practical nurses,21,Kentucky,2025,60460.0,4.283
+31-1131,Nursing assistants,21,Kentucky,2025,38370.0,11.701
+31-1120,Home health and personal care aides,21,Kentucky,2025,36440.0,15.63
+29-1171,Nurse practitioners,21,Kentucky,2025,122870.0,2.385
+29-1071,Physician assistants,21,Kentucky,2025,120760.0,0.679
+29-1215,Family medicine physicians,21,Kentucky,2025,248730.0,0.583
+29-1223,Psychiatrists,21,Kentucky,2025,237770.0,0.082
+19-3033,Clinical and counseling psychologists,21,Kentucky,2025,99140.0,0.357
+21-1018,Substance abuse and mental health counselors,21,Kentucky,2025,54190.0,3.846
+21-1022,Healthcare social workers,21,Kentucky,2025,64080.0,0.99
+29-1021,General dentists,21,Kentucky,2025,134160.0,0.392
+29-1292,Dental hygienists,21,Kentucky,2025,78830.0,1.036
+31-9091,Dental assistants,21,Kentucky,2025,47730.0,2.264
+29-1051,Pharmacists,21,Kentucky,2025,136530.0,2.514
+29-2052,Pharmacy technicians,21,Kentucky,2025,39200.0,4.433
+29-1123,Physical therapists,21,Kentucky,2025,100710.0,1.692
+29-1126,Respiratory therapists,21,Kentucky,2025,72750.0,1.263
+29-2042,Emergency medical technicians,21,Kentucky,2025,36800.0,1.385
+31-9092,Medical assistants,21,Kentucky,2025,39270.0,6.717
+29-1141,Registered nurses,54,West Virginia,2025,80130.0,33.391
+29-2061,Licensed practical nurses,54,West Virginia,2025,55360.0,8.619
+31-1131,Nursing assistants,54,West Virginia,2025,36720.0,13.381
+31-1120,Home health and personal care aides,54,West Virginia,2025,28010.0,26.923
+29-1171,Nurse practitioners,54,West Virginia,2025,127320.0,3.633
+29-1071,Physician assistants,54,West Virginia,2025,128610.0,1.535
+29-1215,Family medicine physicians,54,West Virginia,2025,272680.0,0.449
+29-1223,Psychiatrists,54,West Virginia,2025,63320.0,0.124
+19-3033,Clinical and counseling psychologists,54,West Virginia,2025,77040.0,1.31
+21-1018,Substance abuse and mental health counselors,54,West Virginia,2025,49430.0,2.997
+21-1022,Healthcare social workers,54,West Virginia,2025,60140.0,1.57
+29-1021,General dentists,54,West Virginia,2025,170370.0,0.6
+29-1292,Dental hygienists,54,West Virginia,2025,73840.0,1.784
+31-9091,Dental assistants,54,West Virginia,2025,37960.0,1.836
+29-1051,Pharmacists,54,West Virginia,2025,133430.0,3.228
+29-2052,Pharmacy technicians,54,West Virginia,2025,38210.0,5.079
+29-1123,Physical therapists,54,West Virginia,2025,96600.0,1.862
+29-1126,Respiratory therapists,54,West Virginia,2025,68670.0,1.619
+29-2042,Emergency medical technicians,54,West Virginia,2025,34360.0,1.287
+31-9092,Medical assistants,54,West Virginia,2025,37180.0,6.474
