@@ -391,11 +391,232 @@ def nursing_homes():
     return len(out)
 
 
+# ---------------------------------------------------------------- BLS CES: monthly jobs
+CES_INDUSTRIES = {
+    "00000000": "All industries",
+    "65620000": "Health care and social assistance",
+    "65621000": "Ambulatory health care",
+    "65622000": "Hospitals",
+    "65623000": "Nursing and residential care",
+    "65624000": "Social assistance",
+}
+
+
+def ces():
+    ids, meta = [], {}
+    for code, label in CES_INDUSTRIES.items():
+        for adj, prefix in (("Seasonally adjusted", "SMS"), ("Not seasonally adjusted", "SMU")):
+            sid = f"{prefix}{STATE_FIPS}00000{code}01"
+            ids.append(sid)
+            meta[sid] = ("Virginia", code, label, adj)
+    for code, label in (("00000000", "All industries"), ("65620000", "Health care and social assistance")):
+        sid = f"CES{code[:2]}{code[2:]}01"
+        ids.append(sid)
+        meta[sid] = ("United States", code, label, "Seasonally adjusted")
+    this_year = datetime.now(timezone.utc).year
+    rows = []
+    for sid, data in bls_fetch(ids, this_year - 6, this_year).items():
+        area, code, label, adj = meta[sid]
+        for d in data:
+            if d["period"].startswith("M") and d["period"] != "M13":
+                rows.append({"area": area, "industry_code": code, "industry": label, "adjustment": adj,
+                             "year": int(d["year"]), "month": int(d["period"][1:]),
+                             "employment_thousands": num(d["value"]),
+                             "preliminary": any((f or {}).get("code") == "P" for f in d.get("footnotes") or [])})
+    if not rows:
+        raise RuntimeError("BLS returned no CES values")
+    pd.DataFrame(rows).sort_values(["area", "industry_code", "adjustment", "year", "month"]).to_csv(path("ces.csv"), index=False)
+    return len(rows)
+
+
+# ---------------------------------------------------------------- Census ACS: who the workforce is
+# Occupation groups are matched on the Census occupation labels, so new code lists still work.
+ACS_GROUPS = [
+    ("Registered nurses", r"registered nurses"),
+    ("Nurse practitioners and midwives", r"nurse practitioners|nurse midwives"),
+    ("Licensed practical nurses", r"licensed practical"),
+    ("Nursing assistants and orderlies", r"nursing assistants|orderlies"),
+    ("Home health and personal care aides", r"home health aides|personal care aides"),
+    ("Physicians and surgeons", r"^(?:physicians|surgeons)|other physicians"),
+    ("Physician assistants", r"physician assistants"),
+    ("Pharmacists and pharmacy technicians", r"pharmacists|pharmacy technicians"),
+    ("Dentists, hygienists and dental assistants", r"dentists|dental hygienists|dental assistants"),
+    ("Therapists", r"therapists"),
+    ("Behavioral health workers", r"psychologists|substance abuse|mental health|healthcare social workers"),
+    ("Medical assistants", r"^medical assistants"),
+    ("EMTs and paramedics", r"emergency medical|paramedics"),
+]
+AGE_BANDS = [(16, 24, "Under 25"), (25, 34, "25-34"), (35, 44, "35-44"), (45, 54, "45-54"),
+             (55, 64, "55-64"), (65, 200, "65+")]
+
+
+def census_get(url, params):
+    key = os.environ.get("CENSUS_API_KEY")
+    if not key:
+        raise RuntimeError("needs the CENSUS_API_KEY repository secret")
+    r = requests.get(url, params=list(params) + [("key", key)], headers=UA, timeout=300)
+    if r.status_code == 204 or r.status_code == 404 or not r.text.strip():
+        return None
+    if r.status_code != 200 or not r.text.lstrip().startswith(("[", "{")):
+        raise RuntimeError(f"Census API {r.status_code}: {r.text[:200]}")
+    return r.json()
+
+
+def acs_people():
+    import re
+    this_year = datetime.now(timezone.utc).year
+    for year in range(this_year - 1, this_year - 5, -1):
+        base = f"https://api.census.gov/data/{year}/acs/acs1/pums"
+        j = census_get(base, [("get", "PWGTP,AGEP,SEX,RAC1P,HISP,NATIVITY,OCCP,ESR"), ("for", f"state:{STATE_FIPS}")])
+        if j:
+            break
+    else:
+        raise RuntimeError("no ACS 1-year microdata found for the last four years")
+    labels = requests.get(f"{base}/variables/OCCP.json", headers=UA, timeout=120).json()["values"]["item"]
+    df = pd.DataFrame(j[1:], columns=j[0])
+    for c in ["PWGTP", "AGEP", "SEX", "RAC1P", "ESR"]:
+        df[c] = pd.to_numeric(df[c], errors="coerce")
+    df = df[df["ESR"].isin([1, 2, 4, 5]) & (df["AGEP"] >= 16)].copy()  # employed civilians and armed forces
+    df["label"] = df["OCCP"].map(lambda c: labels.get(str(c), labels.get(str(c).zfill(4), "")))
+    df["clean"] = df["label"].str.replace(r"^[A-Z]{3}-", "", regex=True).str.strip().str.lower()
+    df["health"] = df["label"].str.match(r"^(MED|HLS)-") | df["clean"].str.contains(
+        r"psychologists|substance abuse|mental health|healthcare social workers")
+    hisp = pd.to_numeric(df["HISP"], errors="coerce") != 1
+    race = df["RAC1P"].map({1: "White", 2: "Black", 6: "Asian"}).fillna("Other or multiracial")
+    df["race"] = race.where(~hisp, "Hispanic")
+    df["band"] = pd.cut(df["AGEP"], [b[0] - 1 for b in AGE_BANDS] + [200], labels=[b[2] for b in AGE_BANDS])
+
+    groups = [("All Virginia workers", df.index == df.index), ("All health care workers", df["health"])]
+    for name, pat in ACS_GROUPS:
+        groups.append((name, df["clean"].str.contains(pat, regex=True) & df["health"]))
+    prof, ages = [], []
+    for name, mask in groups:
+        g = df[mask]
+        if len(g) < 60:
+            continue  # too few survey responses to report
+        w = g["PWGTP"]
+        tot = w.sum()
+        srt = g.sort_values("AGEP")
+        median_age = float(srt["AGEP"][srt["PWGTP"].cumsum() >= tot / 2].iloc[0])
+        row = {"group": name, "year": year, "records": len(g), "workers": round(tot),
+               "median_age": median_age,
+               "share_55_plus": w[g["AGEP"] >= 55].sum() / tot,
+               "share_65_plus": w[g["AGEP"] >= 65].sum() / tot,
+               "share_female": w[g["SEX"] == 2].sum() / tot,
+               "share_foreign_born": w[g["NATIVITY"] == "2"].sum() / tot}
+        for r_ in ["White", "Black", "Hispanic", "Asian", "Other or multiracial"]:
+            row["share_" + r_.lower().replace(" ", "_")] = w[g["race"] == r_].sum() / tot
+        prof.append(row)
+        for b in [b[2] for b in AGE_BANDS]:
+            ages.append({"group": name, "year": year, "age": b, "share": w[g["band"] == b].sum() / tot})
+    pd.DataFrame(prof).to_csv(path("acs_profile.csv"), index=False)
+    pd.DataFrame(ages).to_csv(path("acs_ages.csv"), index=False)
+    return len(prof)
+
+
+def acs_localities():
+    import re
+    this_year = datetime.now(timezone.utc).year
+    for year in range(this_year - 1, this_year - 5, -1):
+        base = f"https://api.census.gov/data/{year}/acs/acs5"
+        j = census_get(base, [("get", "group(C24010)"), ("for", "county:*"), ("in", f"state:{STATE_FIPS}")])
+        if j:
+            pop = census_get(base, [("get", "NAME,B01003_001E"), ("for", "county:*"), ("in", f"state:{STATE_FIPS}")])
+            break
+    else:
+        raise RuntimeError("no ACS 5-year county tables found for the last four years")
+    meta = requests.get(f"{base}/groups/C24010.json", headers=UA, timeout=120).json()["variables"]
+    want = {"practitioners": [], "support": []}
+    for var, m in meta.items():
+        if not var.endswith("E"):
+            continue
+        last = m["label"].rstrip(":").split("!!")[-1].strip().rstrip(":").lower()
+        if last == "healthcare practitioners and technical occupations":
+            want["practitioners"].append(var)
+        elif last == "healthcare support occupations":
+            want["support"].append(var)
+    if not want["practitioners"] or not want["support"]:
+        raise RuntimeError("could not find the health occupation lines in table C24010")
+    df = pd.DataFrame(j[1:], columns=j[0])
+    df = df.loc[:, ~df.columns.duplicated()].drop(columns=["NAME"], errors="ignore")
+    p_ = pd.DataFrame(pop[1:], columns=pop[0])[["NAME", "B01003_001E", "county"]]
+    df = df.merge(p_, on="county")
+    cols = want["practitioners"] + want["support"] + ["C24010_001E", "B01003_001E"]
+    df[cols] = df[cols].apply(pd.to_numeric, errors="coerce")
+    out = pd.DataFrame({
+        "fips": df["state"] + df["county"],
+        "locality": df["NAME"].str.replace(", Virginia", "", regex=False),
+        "year": year,
+        "population": df["B01003_001E"],
+        "employed_residents": df["C24010_001E"],
+        "health_practitioners": df[want["practitioners"]].sum(axis=1),
+        "health_support": df[want["support"]].sum(axis=1),
+    })
+    out["health_workers"] = out["health_practitioners"] + out["health_support"]
+    out["per_1000_residents"] = out["health_workers"] / out["population"] * 1000
+    out["share_of_employed"] = out["health_workers"] / out["employed_residents"]
+    out.sort_values("fips").to_csv(path("acs_localities.csv"), index=False)
+    return len(out)
+
+
+# ---------------------------------------------------------------- HRSA workforce projections
+HRSA_PAGES = ["https://data.hrsa.gov/topics/health-workforce/workforce-projections",
+              "https://data.hrsa.gov/data/download"]
+
+
+def hrsa_projections():
+    import re
+    from urllib.parse import urljoin
+    link, seen = None, []
+    for page in HRSA_PAGES:
+        try:
+            html = get(page).text
+        except Exception as e:
+            seen.append(f"{page}: {e}")
+            continue
+        hrefs = re.findall(r'href="([^"]+?\.xlsx[^"]*)"', html, flags=re.I)
+        seen.append(f"{page}: {len(hrefs)} xlsx links {hrefs[:6]}")
+        hits = [h for h in hrefs if re.search(r"proj", h, re.I)]
+        if hits:
+            link = urljoin(page, hits[0].replace("&amp;", "&"))
+            break
+    if not link:
+        raise RuntimeError("projections file link not found. " + " | ".join(seen)[:250])
+    book = pd.read_excel(io.BytesIO(get(link).content), sheet_name=None, header=None)
+    frames = []
+    for sheet, raw in book.items():
+        # find the header row: the first row that names a state/geography column
+        hdr = None
+        for i in range(min(30, len(raw))):
+            vals = [str(v).strip().lower() for v in raw.iloc[i].tolist()]
+            if any(v in ("state", "geography", "state name", "geography name") for v in vals):
+                hdr = i
+                break
+        if hdr is None:
+            continue
+        df = raw.iloc[hdr + 1:].copy()
+        df.columns = [str(c).strip() for c in raw.iloc[hdr].tolist()]
+        geo = next(c for c in df.columns if c.strip().lower() in ("state", "geography", "state name", "geography name"))
+        df = df[df[geo].astype(str).str.strip().isin(["Virginia", "United States", "National", "US"])]
+        if len(df):
+            df.insert(0, "sheet", sheet)
+            frames.append(df)
+    if not frames:
+        raise RuntimeError(f"no Virginia rows found in {link} sheets {list(book)[:8]}")
+    out = pd.concat(frames, ignore_index=True)
+    out = out.loc[:, [c for c in out.columns if c and c.lower() != "nan"]]
+    out.to_csv(path("hrsa_projections.csv"), index=False)
+    return len(out)
+
+
 SOURCES = {"hpsa": hpsa, "oews": oews, "oews_metro": oews_metro, "qcew": qcew, "jolts": jolts,
-           "separations": separations, "qwi": qwi, "nursing_homes": nursing_homes}
+           "separations": separations, "qwi": qwi, "nursing_homes": nursing_homes,
+           "ces": ces, "acs_people": acs_people, "acs_localities": acs_localities,
+           "hrsa_projections": hrsa_projections}
 # Yearly sources are fetched at most once a week (keeps within BLS's daily limits).
 # Bump a schema number when a source's output columns change, to force a fresh fetch.
-WEEKLY = {"oews": 2, "oews_metro": 1, "separations": 1}
+WEEKLY = {"oews": 2, "oews_metro": 1, "separations": 1, "acs_people": 1, "acs_localities": 1,
+          "hrsa_projections": 1}
 
 
 def fresh(name, entry):
