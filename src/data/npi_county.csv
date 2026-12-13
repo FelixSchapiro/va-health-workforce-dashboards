@@ -88,21 +88,21 @@ fips,group,providers
 51013,Psychologists,240
 51013,Social workers,291
 51013,Speech-language pathologists,125
-51015,Counselors and therapists (behavioral),38
-51015,Dentists,31
+51015,Counselors and therapists (behavioral),37
+51015,Dentists,29
 51015,Nurse anesthetists and midwives,13
-51015,Nurse practitioners,113
+51015,Nurse practitioners,110
 51015,OB-GYNs,15
-51015,Occupational therapists,36
+51015,Occupational therapists,35
 51015,Other physicians,223
-51015,Pharmacists,30
+51015,Pharmacists,28
 51015,Physical therapists,64
 51015,Physician assistants,93
 51015,Primary care physicians,72
 51015,Psychiatrists,9
 51015,Psychologists,11
-51015,Social workers,21
-51015,Speech-language pathologists,41
+51015,Social workers,20
+51015,Speech-language pathologists,40
 51017,Counselors and therapists (behavioral),1
 51017,Dentists,1
 51017,Nurse anesthetists and midwives,1
@@ -281,21 +281,16 @@ fips,group,providers
 51047,Psychologists,12
 51047,Social workers,35
 51047,Speech-language pathologists,14
-51049,Counselors and therapists (behavioral),54
-51049,Dentists,11
-51049,Nurse anesthetists and midwives,13
-51049,Nurse practitioners,39
-51049,OB-GYNs,6
-51049,Occupational therapists,9
-51049,Other physicians,32
-51049,Pharmacists,16
-51049,Physical therapists,21
-51049,Physician assistants,5
-51049,Primary care physicians,23
-51049,Psychiatrists,5
-51049,Psychologists,7
-51049,Social workers,10
-51049,Speech-language pathologists,19
+51049,Counselors and therapists (behavioral),2
+51049,Dentists,1
+51049,Nurse practitioners,1
+51049,Occupational therapists,1
+51049,Other physicians,1
+51049,Pharmacists,2
+51049,Primary care physicians,1
+51049,Psychologists,1
+51049,Social workers,2
+51049,Speech-language pathologists,1
 51051,Counselors and therapists (behavioral),10
 51051,Dentists,1
 51051,Nurse practitioners,22
@@ -481,10 +476,10 @@ fips,group,providers
 51079,Psychologists,6
 51079,Social workers,12
 51079,Speech-language pathologists,17
-51081,Counselors and therapists (behavioral),1
+51081,Counselors and therapists (behavioral),2
 51081,Dentists,1
 51081,Physician assistants,1
-51081,Social workers,2
+51081,Social workers,10
 51083,Counselors and therapists (behavioral),30
 51083,Dentists,16
 51083,Nurse anesthetists and midwives,5
@@ -602,16 +597,20 @@ fips,group,providers
 51101,Psychologists,1
 51101,Social workers,5
 51101,Speech-language pathologists,2
-51103,Counselors and therapists (behavioral),3
-51103,Dentists,1
+51103,Counselors and therapists (behavioral),5
+51103,Dentists,12
 51103,Nurse anesthetists and midwives,1
-51103,Nurse practitioners,4
-51103,Occupational therapists,1
-51103,Physical therapists,1
-51103,Physician assistants,2
-51103,Primary care physicians,5
-51103,Social workers,2
-51103,Speech-language pathologists,3
+51103,Nurse practitioners,13
+51103,OB-GYNs,4
+51103,Occupational therapists,3
+51103,Other physicians,11
+51103,Pharmacists,12
+51103,Physical therapists,16
+51103,Physician assistants,3
+51103,Primary care physicians,23
+51103,Psychologists,2
+51103,Social workers,5
+51103,Speech-language pathologists,7
 51105,Counselors and therapists (behavioral),26
 51105,Dentists,6
 51105,Nurse anesthetists and midwives,2
@@ -764,19 +763,18 @@ fips,group,providers
 51131,Psychologists,3
 51131,Social workers,4
 51131,Speech-language pathologists,4
-51133,Counselors and therapists (behavioral),3
-51133,Dentists,16
-51133,Nurse practitioners,18
-51133,OB-GYNs,5
-51133,Occupational therapists,3
-51133,Other physicians,13
-51133,Pharmacists,22
-51133,Physical therapists,22
-51133,Physician assistants,1
-51133,Primary care physicians,24
-51133,Psychologists,3
-51133,Social workers,5
-51133,Speech-language pathologists,6
+51133,Counselors and therapists (behavioral),1
+51133,Dentists,5
+51133,Nurse practitioners,9
+51133,OB-GYNs,1
+51133,Occupational therapists,1
+51133,Other physicians,2
+51133,Pharmacists,10
+51133,Physical therapists,7
+51133,Primary care physicians,6
+51133,Psychologists,1
+51133,Social workers,2
+51133,Speech-language pathologists,2
 51135,Counselors and therapists (behavioral),13
 51135,Dentists,7
 51135,Nurse practitioners,17
@@ -853,12 +851,21 @@ fips,group,providers
 51145,Psychologists,2
 51145,Social workers,11
 51145,Speech-language pathologists,4
-51147,Counselors and therapists (behavioral),4
-51147,Nurse practitioners,5
-51147,Occupational therapists,1
-51147,Pharmacists,1
-51147,Social workers,1
-51147,Speech-language pathologists,4
+51147,Counselors and therapists (behavioral),56
+51147,Dentists,10
+51147,Nurse anesthetists and midwives,13
+51147,Nurse practitioners,43
+51147,OB-GYNs,6
+51147,Occupational therapists,9
+51147,Other physicians,31
+51147,Pharmacists,15
+51147,Physical therapists,21
+51147,Physician assistants,5
+51147,Primary care physicians,22
+51147,Psychiatrists,5
+51147,Psychologists,6
+51147,Social workers,9
+51147,Speech-language pathologists,22
 51149,Counselors and therapists (behavioral),55
 51149,Dentists,35
 51149,Nurse practitioners,46
@@ -947,20 +954,20 @@ fips,group,providers
 51163,Primary care physicians,5
 51163,Psychologists,2
 51163,Speech-language pathologists,1
-51165,Counselors and therapists (behavioral),29
-51165,Dentists,32
+51165,Counselors and therapists (behavioral),30
+51165,Dentists,34
 51165,Nurse anesthetists and midwives,3
-51165,Nurse practitioners,57
-51165,Occupational therapists,25
+51165,Nurse practitioners,60
+51165,Occupational therapists,26
 51165,Other physicians,87
-51165,Pharmacists,43
+51165,Pharmacists,45
 51165,Physical therapists,35
 51165,Physician assistants,50
 51165,Primary care physicians,40
 51165,Psychiatrists,1
 51165,Psychologists,6
-51165,Social workers,16
-51165,Speech-language pathologists,43
+51165,Social workers,17
+51165,Speech-language pathologists,44
 51167,Counselors and therapists (behavioral),16
 51167,Dentists,3
 51167,Nurse anesthetists and midwives,3
@@ -1053,13 +1060,13 @@ fips,group,providers
 51181,Physician assistants,1
 51181,Primary care physicians,1
 51181,Psychiatrists,1
-51183,Counselors and therapists (behavioral),10
+51183,Counselors and therapists (behavioral),9
 51183,Dentists,2
 51183,Nurse practitioners,9
 51183,Pharmacists,8
 51183,Primary care physicians,4
 51183,Psychologists,1
-51183,Social workers,11
+51183,Social workers,3
 51185,Counselors and therapists (behavioral),133
 51185,Dentists,19
 51185,Nurse anesthetists and midwives,6
