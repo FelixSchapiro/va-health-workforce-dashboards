@@ -70,6 +70,7 @@ const nbTop = nbRanks.filter(([, top]) => top).length;
 const nurse = postings.filter((d) => d.series === "Nursing").sort((a, b) => a.date - b.date);
 const allJobs = postings.filter((d) => d.series === "All jobs").sort((a, b) => a.date - b.date);
 const nurseNow = nurse.at(-1);
+const empBars = oews.filter((d) => d.area === "Virginia" && d.employment).sort((a, b) => b.employment - a.employment);
 const acsBars = acs.filter((d) => !["All health care workers", "All Virginia workers"].includes(d.group)).sort((a, b) => b.share_55_plus - a.share_55_plus);
 ```
 
@@ -92,10 +93,17 @@ function tile({href, eyebrow, title, question, stat, statNote, chart, caption}) 
 <div class="hero">
   <div class="hero-eyebrow">Virginia · public data · updated nightly</div>
   <h1>Virginia health workforce</h1>
-  <p class="lede">Where the state is short of clinicians today and in the years ahead, where clinicians practice and how many new ones schools are training, who does the work, how pay compares with nearby states, how often workers leave, and whether employers are still hiring. Pick a dashboard to start.</p>
+  <p class="lede">Where the state is short of clinicians today and in the years ahead, where clinicians practice and how many new ones schools are training, who does the work, how pay compares with nearby states, how often workers leave, and whether employers are still hiring. Pick a dashboard to start, or open the profile of a single profession to see all of it in one place.</p>
 </div>
 
 <div class="tiles">
+${tile({
+  href: "./professions", eyebrow: "All sources · nightly", title: "Profession profiles",
+  question: "Pick one profession and see its pay, employment, future need, training, hiring and where it practices on one page.",
+  stat: empBars.length ? empBars.length : "—", statNote: "health occupations, from registered nurses to pharmacy technicians",
+  chart: empBars.length ? spark([Plot.barY(empBars, {x: "occupation", y: "employment", fill: "var(--theme-foreground-focus)", fillOpacity: 0.7})], {x: {type: "band", domain: empBars.map((d) => d.occupation), padding: 0.15}, y: {type: "sqrt"}}) : null,
+  caption: "Virginia jobs in each occupation, largest first."
+})}
 ${tile({
   href: "./shortages", eyebrow: "HRSA · daily", title: "Shortage areas",
   question: "Where is Virginia short of primary care, mental health and dental clinicians?",

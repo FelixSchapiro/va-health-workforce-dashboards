@@ -3,6 +3,7 @@ export default {
   root: "src",
   theme: ["air", "near-midnight", "wide"],
   pages: [
+    {name: "Profession profiles", path: "/professions"},
     {name: "Shortage areas", path: "/shortages"},
     {name: "Future shortages", path: "/future-shortages"},
     {name: "Providers by county", path: "/providers"},
