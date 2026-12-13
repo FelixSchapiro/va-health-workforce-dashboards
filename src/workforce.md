@@ -40,7 +40,7 @@ display(hc && all ? html`<p class="lede">About <b>${f0(hc.workers)}</b> Virginia
     if (!data.length) return empty();
     return resize((width) => { const narrow = width < 640; return Plot.plot({
       width, height: (narrow ? 46 : 30) * order.length + 70,
-      marginLeft: narrow ? 8 : 280, marginRight: 16, marginTop: narrow ? 18 : 10,
+      marginLeft: narrow ? 8 : 280, marginRight: 16, marginTop: 36,
       x: {label: null, tickFormat: ".0%", axis: "top", ticks: narrow ? 4 : 10},
       y: {label: null, domain: order, axis: narrow ? null : "left", tickFormat: (g) => g === HC || g === ALL ? g.toUpperCase() : g},
       color: {legend: true, domain: AGE_ORDER, scheme: "blues"},
@@ -53,8 +53,7 @@ display(hc && all ? html`<p class="lede">About <b>${f0(hc.workers)}</b> Virginia
   })()}
 </div>
 
-<div class="grid grid-cols-2">
-  <div class="card">
+<div class="card">
     <h2>Race and ethnicity</h2>
     <h3>Share of workers, ${year ?? ""}. Hispanic workers of any race are counted once, as Hispanic.</h3>
     ${(() => {
@@ -64,7 +63,7 @@ display(hc && all ? html`<p class="lede">About <b>${f0(hc.workers)}</b> Virginia
       if (!data.length) return empty();
       return resize((width) => { const narrow = width < 640; return Plot.plot({
         width, height: (narrow ? 46 : 30) * groupsShown.length + 70,
-        marginLeft: narrow ? 8 : 280, marginRight: 16, marginTop: narrow ? 18 : 10,
+        marginLeft: narrow ? 8 : 280, marginRight: 16, marginTop: 36,
         x: {label: null, tickFormat: ".0%", axis: "top", ticks: 4},
         y: {label: null, domain: groupsShown, axis: narrow ? null : "left", tickFormat: (g) => g === HC || g === ALL ? g.toUpperCase() : g},
         color: {legend: true, domain: RACES.map((d) => d[1]), scheme: "tableau10"},
@@ -74,9 +73,10 @@ display(hc && all ? html`<p class="lede">About <b>${f0(hc.workers)}</b> Virginia
         ]
       }); });
     })()}
-  </div>
-  <div class="card">
-    <h2>Women and immigrants</h2>
+</div>
+
+<div class="card">
+    <h2>Women, immigrants and age</h2>
     <h3>Share of workers in each group, ${year ?? ""}</h3>
     ${(() => {
       const list = order.map((g) => prof.get(g)).filter(Boolean);
@@ -86,10 +86,9 @@ display(hc && all ? html`<p class="lede">About <b>${f0(hc.workers)}</b> Virginia
         header: {group: "Group", share_female: "Women", share_foreign_born: "Born abroad", median_age: "Median age", workers: "Workers"},
         format: {share_female: fPct, share_foreign_born: fPct, median_age: (d) => d, workers: f0},
         align: {share_female: "right", share_foreign_born: "right", median_age: "right", workers: "right"},
-        width: {group: 220}, rows: list.length + 1, select: false
+        width: {group: 260}, rows: list.length + 1, select: false
       });
     })()}
-  </div>
 </div>
 
 ```js

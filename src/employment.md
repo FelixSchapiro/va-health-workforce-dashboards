@@ -64,18 +64,17 @@ display(mLast ? html`<p class="lede">Health care and social assistance employers
   <div class="card">
     <h2>Jobs added over the past year, by sector</h2>
     <h3>Virginia, ${added.length ? fmtMonth(added[0].date) : ""} versus a year earlier</h3>
-    ${added.length ? resize((width) => { const narrow = width < 640; return Plot.plot({
-      width, height: (narrow ? 50 : 40) * added.length + 40,
-      marginLeft: narrow ? 8 : 200, marginRight: 70, marginTop: narrow ? 18 : 10,
-      x: {label: "Jobs added", grid: true, tickFormat: "+,.0f", ticks: narrow ? 4 : undefined},
-      y: {label: null, domain: added.map((d) => d.industry), axis: narrow ? null : "left"},
+    ${added.length ? resize((width) => Plot.plot({
+      width, height: 58 * added.length + 50,
+      marginLeft: 12, marginRight: 24, marginTop: 24,
+      x: {label: "Jobs added", grid: true, tickFormat: "+,.0f", ticks: 4, nice: true},
+      y: {label: null, domain: added.map((d) => d.industry), axis: null},
       marks: [
-        narrow ? Plot.text(added, {y: "industry", text: "industry", frameAnchor: "left", textAnchor: "start", dy: -15, fontSize: 12, fill: "currentColor"}) : null,
-        Plot.barX(added, {y: "industry", x: "change", fill: (d) => d.change < 0 ? "var(--theme-red)" : "var(--theme-foreground-focus)", insetTop: narrow ? 14 : 6, insetBottom: narrow ? 14 : 6}),
-        Plot.text(added, {y: "industry", x: "change", text: (d) => `${d3.format("+,.0f")(d.change)} (${d3.format("+.1%")(d.pct)})`, textAnchor: (d) => d.change < 0 ? "end" : "start", dx: (d) => d.change < 0 ? -4 : 4, fontSize: 11, fill: "currentColor"}),
+        Plot.text(added, {y: "industry", text: (d) => `${d.industry}: ${d3.format("+,.0f")(d.change)} (${d3.format("+.1%")(d.pct)})`, frameAnchor: "left", textAnchor: "start", dy: -16, fontSize: 12, fill: "currentColor"}),
+        Plot.barX(added, {y: "industry", x: "change", fill: (d) => d.change < 0 ? "var(--theme-red)" : "var(--theme-foreground-focus)", insetTop: 22, insetBottom: 8}),
         Plot.ruleX([0])
       ]
-    }); }) : empty()}
+    })) : empty()}
   </div>
 </div>
 
