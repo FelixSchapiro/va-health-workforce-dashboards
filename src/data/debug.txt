@@ -1,0 +1,20 @@
+place status 200 2736928
+STATE|STATEFP|COUNTYFP|COUNTYNAME|PLACEFP|PLACENS|PLACENAME|TYPE|CLASSFP|FUNCSTAT
+AL|01|001|Autauga County|03220|02405187|Autaugaville town|INCORPORATED PLACE|C1|A
+AL|01|001|Autauga County|06460|02405265|Billingsley town|INCORPORATED PLACE|C1|A
+AL|01|001|Autauga County|46600|02582686|Marbury CDP|CENSUS DESIGNATED PLACE|U1|S
+AL|01|001|Autauga County|48712|02404261|Millbrook city|INCORPORATED PLACE|
+['STATE', 'STATEFP', 'COUNTYFP', 'COUNTYNAME', 'PLACEFP', 'PLACENS', 'PLACENAME', 'TYPE', 'CLASSFP', 'FUNCSTAT']
+      STATE STATEFP COUNTYFP       COUNTYNAME PLACEFP   PLACENS     PLACENAME                     TYPE CLASSFP FUNCSTAT
+30169    VA      51      001  Accomack County   00180  02390696  Accomac town       INCORPORATED PLACE      C1        A
+30170    VA      51      001  Accomack County   03528  02584800  Atlantic CDP  CENSUS DESIGNATED PLACE      U1        S
+30171    VA      51      001  Accomack County   05200  02584803   Bayside CDP  CENSUS DESIGNATED PLACE      U1        S
+      STATE STATEFP COUNTYFP            COUNTYNAME PLACEFP   PLACENS       PLACENAME                TYPE CLASSFP FUNCSTAT
+20748    NC      37      147           Pitt County   22820  02406493  Farmville town  INCORPORATED PLACE      C1        A
+30343    VA      51      049     Cumberland County   27440  02390178  Farmville town  INCORPORATED PLACE      C1        A
+30646    VA      51      147  Prince Edward County   27440  02390178  Farmville town  INCORPORATED PLACE      C1        A
+     GEOID_ZCTA5_20 GEOID_COUNTY_20    NAMELSAD_COUNTY_20 AREALAND_PART
+9736          23901           51029     Buckingham County      94721262
+9737          23901           51049     Cumberland County     205457999
+9738          23901           51147  Prince Edward County     200163312
+9739          23909           51147  Prince Edward County        245978
