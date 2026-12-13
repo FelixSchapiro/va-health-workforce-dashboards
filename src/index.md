@@ -5,6 +5,7 @@ toc: false
 ---
 
 ```js
+import {areasFrom} from "./components/areas.js";
 import {DISC_LABEL} from "./components/util.js";
 const summary = FileAttachment("data/hpsa_summary.csv").csv({typed: true});
 const oews = FileAttachment("data/oews.csv").csv({typed: true});
@@ -52,10 +53,12 @@ const physLine = projVa.filter((d) => d.Profession === "All Physicians").sort((a
 // Who the workforce is
 const acsHc = acs.find((d) => d.group === "All health care workers"), acsAll = acs.find((d) => d.group === "All Virginia workers");
 // Providers by county
-const pcBy = new Map(npi.filter((d) => d.group === "Primary care physicians").map((d) => [+d.fips, d.providers]));
-const pcRates = locs.filter((l) => l.population).map((l) => ({locality: l.locality, rate: (pcBy.get(+l.fips) ?? 0) / l.population * 10000})).sort((a, b) => a.rate - b.rate);
+const pcBy = new Map(npi.filter((d) => d.group === "Primary care physicians").map((d) => [String(d.fips).padStart(5, "0"), d.providers]));
+const pcAreas = areasFrom(locs).filter((a) => a.population);
+const pcRates = pcAreas.map((a) => ({locality: a.name, population: a.population, rate: d3.sum(a.members, (f) => pcBy.get(f) ?? 0) / a.population * 10000})).sort((a, b) => a.rate - b.rate);
 const pcNone = pcRates.filter((d) => d.rate === 0).length;
-const pcState = d3.sum(locs, (l) => pcBy.get(+l.fips) ?? 0) / d3.sum(locs, (l) => l.population) * 10000;
+const pcState = d3.sum(pcRates, (d) => d.rate * d.population) / d3.sum(pcRates, (d) => d.population);
+const pcLowest = pcRates.find((d) => d.rate > 0 && d.population >= 10000);
 // Training pipeline
 const gYears = d3.rollups(grads, (v) => d3.sum(v, (d) => d.graduates), (d) => d.school_year).sort(([a], [b]) => d3.ascending(a, b));
 const rnYears = d3.rollups(grads.filter((d) => d.program_group === "Registered nursing"), (v) => d3.sum(v, (d) => d.graduates), (d) => d.school_year).sort(([a], [b]) => d3.ascending(a, b)).map(([y, n]) => ({y, n}));
@@ -109,9 +112,9 @@ ${tile({
 ${tile({
   href: "./providers", eyebrow: "CMS · monthly", title: "Providers by county",
   question: "Where do Virginia's physicians, nurse practitioners, dentists and other clinicians practice?",
-  stat: pcRates.length ? String(pcNone) : "—", statNote: pcRates.length ? `counties and cities with no primary care physician listed (statewide ${pcState.toFixed(1)} per 10,000 residents)` : "",
+  stat: pcRates.length ? pcState.toFixed(1) : "—", statNote: pcRates.length ? `primary care physicians per 10,000 residents statewide${pcLowest ? `, ${pcLowest.rate.toFixed(1)} in ${pcLowest.locality}` : ""}` : "",
   chart: pcRates.length ? spark([Plot.barY(pcRates, {x: "locality", y: "rate", fill: (d) => d.rate < pcState / 2 ? "var(--theme-red)" : "var(--theme-foreground-focus)", fillOpacity: 0.7}), Plot.ruleY([pcState], {stroke: "var(--theme-foreground-muted)", strokeDasharray: "3,2"})], {x: {type: "band", domain: pcRates.map((d) => d.locality), padding: 0.1}, y: {type: "sqrt"}}) : null,
-  caption: "Primary care physicians per resident, one bar per county or city. Red is under half the state rate."
+  caption: "Primary care physicians per resident, one bar per county or city area. Red is under half the state rate."
 })}
 ${tile({
   href: "./pipeline", eyebrow: "NCES · yearly", title: "Training pipeline",

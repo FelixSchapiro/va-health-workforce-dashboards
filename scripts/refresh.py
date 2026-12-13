@@ -887,19 +887,19 @@ def nppes():
     xw = xw.dropna(subset=["GEOID_ZCTA5_20", "GEOID_COUNTY_20"]).sort_values("land", ascending=False)
     zip_county = xw.drop_duplicates("GEOID_ZCTA5_20").set_index("GEOID_ZCTA5_20")["GEOID_COUNTY_20"]
     df["fips"] = df["zip"].map(zip_county)
-    # A ZIP code can cross county lines. When the address names a city or town that lies in one of the
+    # A ZIP code can cross county lines. When the address names a town that lies in one of the
     # ZIP code's counties, use that county (largest land area alone puts most city and town practices
     # in the surrounding county).
     va = xw[xw["GEOID_COUNTY_20"].str.startswith("51")]
     land = {(z, c): l for z, c, l in zip(va["GEOID_ZCTA5_20"], va["GEOID_COUNTY_20"], va["land"])}
     zip_counties = va.groupby("GEOID_ZCTA5_20")["GEOID_COUNTY_20"].apply(set).to_dict()
     place_counties, place_main = {}, {}
-    for _, r in va[va["NAMELSAD_COUNTY_20"].str.endswith(" city")].iterrows():  # independent cities
-        place_counties.setdefault(r["NAMELSAD_COUNTY_20"][:-5].upper(), set()).add(r["GEOID_COUNTY_20"])
     try:  # towns and other places, with the counties they lie in
         pl = pd.read_csv(io.StringIO(get(PLACE_COUNTY).text), sep="|", dtype=str)
         pl.columns = [c.upper() for c in pl.columns]
-        pl = pl[pl["STATEFP"] == "51"]
+        # Towns only: independent cities share postal names with the counties around them
+        # (a Richmond address can be in Henrico), so those stay with the ZIP code's main county.
+        pl = pl[(pl["STATEFP"] == "51") & ~pl["COUNTYNAME"].str.endswith(" city")]
         for pname, st, co in zip(pl["PLACENAME"], pl["STATEFP"], pl["COUNTYFP"]):
             base = re.sub(r" (town|city|CDP)$", "", str(pname)).upper()
             place_counties.setdefault(base, set()).add(st + co)
@@ -943,7 +943,7 @@ SOURCES = {"hpsa": hpsa, "oews": oews, "oews_metro": oews_metro, "qcew": qcew, "
 # Yearly sources are fetched at most once a week (keeps within BLS's daily limits).
 # Bump a schema number when a source's output columns change, to force a fresh fetch.
 WEEKLY = {"oews": 2, "oews_metro": 1, "separations": 1, "acs_people": 1, "acs_localities": 1,
-          "hrsa_projections": 1, "oews_states": 1, "j2j": 1, "ipeds": 2, "nppes": 5}
+          "hrsa_projections": 1, "oews_states": 1, "j2j": 1, "ipeds": 2, "nppes": 6}
 
 
 def fresh(name, entry):
