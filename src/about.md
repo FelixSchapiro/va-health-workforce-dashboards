@@ -11,7 +11,7 @@ Every number here comes from a free public source that publishes on a schedule. 
 | Shortage areas | HRSA Health Professional Shortage Areas (map service) | Daily | No |
 | Future shortages | HRSA National Center for Health Workforce Analysis, Health Workforce Projections (Excel download): supply and demand by occupation | Yearly | No |
 | Providers by county | CMS National Plan and Provider Enumeration System, monthly National Provider Identifier file: clinicians by practice address and specialty | Monthly | No |
-| Providers by county | Census ZIP code to county relationship file (2020) | Every ten years | No |
+| Providers by county | Census ZIP code to county relationship file, place by county list and 2020 Census town populations (API) | Every ten years | Yes (free) |
 | Training pipeline | NCES Integrated Postsecondary Education Data System (IPEDS) completions and institution files: graduates by program, credential and school | Yearly | No |
 | Who the workforce is | Census American Community Survey 1-year Public Use Microdata Sample (API): age, sex, race and ethnicity, birthplace by occupation | Yearly | Yes, free Census key |
 | Who the workforce is | Census American Community Survey 5-year estimates (API): health workers by county and city of residence, population | Yearly | Yes, free Census key |

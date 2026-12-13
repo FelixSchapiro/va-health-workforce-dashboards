@@ -893,20 +893,34 @@ def nppes():
     va = xw[xw["GEOID_COUNTY_20"].str.startswith("51")]
     land = {(z, c): l for z, c, l in zip(va["GEOID_ZCTA5_20"], va["GEOID_COUNTY_20"], va["land"])}
     zip_counties = va.groupby("GEOID_ZCTA5_20")["GEOID_COUNTY_20"].apply(set).to_dict()
-    place_counties = {}
+    place_counties, place_main = {}, {}
     for _, r in va[va["NAMELSAD_COUNTY_20"].str.endswith(" city")].iterrows():  # independent cities
         place_counties.setdefault(r["NAMELSAD_COUNTY_20"][:-5].upper(), set()).add(r["GEOID_COUNTY_20"])
     try:  # towns and other places, with the counties they lie in
         pl = pd.read_csv(io.StringIO(get(PLACE_COUNTY).text), sep="|", dtype=str)
         pl.columns = [c.upper() for c in pl.columns]
         pl = pl[pl["STATEFP"] == "51"]
-        for name, st, co in zip(pl["PLACENAME"], pl["STATEFP"], pl["COUNTYFP"]):
-            base = re.sub(r" (town|city|CDP)$", "", str(name)).upper()
+        for pname, st, co in zip(pl["PLACENAME"], pl["STATEFP"], pl["COUNTYFP"]):
+            base = re.sub(r" (town|city|CDP)$", "", str(pname)).upper()
             place_counties.setdefault(base, set()).add(st + co)
+        # For a town that crosses a county line, find the county where most of its people live.
+        key = os.environ.get("CENSUS_API_KEY") or ""
+        multi = pl.groupby(["PLACEFP", "PLACENAME"])["COUNTYFP"].nunique()
+        for (fp, pname), n in multi[multi > 1].items():
+            try:
+                rows = requests.get("https://api.census.gov/data/2020/dec/pl", timeout=60, params={
+                    "get": "P1_001N", "for": "county (or part):*", "in": ["state:51", f"place:{fp}"],
+                    **({"key": key} if key else {})}).json()[1:]
+                top = max(rows, key=lambda r: int(r[0]))
+                place_main[re.sub(r" (town|city|CDP)$", "", pname).upper()] = "51" + top[-1]
+            except Exception:
+                pass
     except Exception as e:
         print("  place file not used:", e)
     def pick(z, city):
         cands = zip_counties.get(z, set()) & place_counties.get(city, set())
+        if place_main.get(city) in cands:
+            return place_main[city]
         return max(cands, key=lambda c: land.get((z, c), 0)) if cands else None
     pairs = {pc: pick(*pc) for pc in set(zip(df["zip"], df["city"]))}
     by_place = pd.Series([pairs[pc] for pc in zip(df["zip"], df["city"])], index=df.index)
@@ -929,7 +943,7 @@ SOURCES = {"hpsa": hpsa, "oews": oews, "oews_metro": oews_metro, "qcew": qcew, "
 # Yearly sources are fetched at most once a week (keeps within BLS's daily limits).
 # Bump a schema number when a source's output columns change, to force a fresh fetch.
 WEEKLY = {"oews": 2, "oews_metro": 1, "separations": 1, "acs_people": 1, "acs_localities": 1,
-          "hrsa_projections": 1, "oews_states": 1, "j2j": 1, "ipeds": 2, "nppes": 4}
+          "hrsa_projections": 1, "oews_states": 1, "j2j": 1, "ipeds": 2, "nppes": 5}
 
 
 def fresh(name, entry):
