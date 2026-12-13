@@ -5,7 +5,7 @@ style: style.css
 
 ```js
 import {asOf, empty} from "./components/util.js";
-const raw = FileAttachment("data/ipeds_completions.csv").csv({typed: true});
+const raw = FileAttachment("data/ipeds_completions.csv").csv().then((rows) => rows.map((d) => ({...d, year: +d.year, unitid: +d.unitid, graduates: +d.graduates})));
 const log = FileAttachment("data/refresh_log.json").json();
 ```
 

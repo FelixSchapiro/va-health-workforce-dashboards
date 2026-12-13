@@ -14,7 +14,7 @@ const proj = FileAttachment("data/hrsa_projections.csv").csv({typed: true});
 const acs = FileAttachment("data/acs_profile.csv").csv({typed: true});
 const npi = FileAttachment("data/npi_county.csv").csv({typed: true});
 const locs = FileAttachment("data/acs_localities.csv").csv({typed: true});
-const grads = FileAttachment("data/ipeds_completions.csv").csv({typed: true});
+const grads = FileAttachment("data/ipeds_completions.csv").csv().then((rows) => rows.map((d) => ({...d, year: +d.year, unitid: +d.unitid, graduates: +d.graduates})));
 const statePay = FileAttachment("data/oews_states.csv").csv({typed: true});
 const postings = FileAttachment("data/indeed_sectors.csv").csv({typed: true});
 const log = FileAttachment("data/refresh_log.json").json();

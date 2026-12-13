@@ -29,6 +29,13 @@ const sectorNow = latestOf(sectors, (d) => d.series).sort((a, b) => b.index - a.
 const all = sectorNow.find((d) => d.key === ALL), nursing = sectorNow.find((d) => d.key === "Nursing"), phys = sectorNow.find((d) => d.key === "Physicians & Surgeons");
 const states = regions.filter((d) => d.kind === "State"), metros = regions.filter((d) => d.kind === "Metro area");
 const stateNow = latestOf(states, (d) => d.area).sort((a, b) => b.index - a.index);
+// End-of-line labels, nudged apart so close values don't overlap (about 13px apart on a 340px chart)
+const stateLabels = (() => {
+  const gap = (d3.max(states, (d) => d.index) - d3.min(states, (d) => d.index)) * 13 / 270;
+  const out = stateNow.map((d) => ({...d, labelY: d.index})).sort((a, b) => a.index - b.index);
+  for (let i = 1; i < out.length; i++) out[i].labelY = Math.max(out[i].labelY, out[i - 1].labelY + gap);
+  return out;
+})();
 const va = stateNow.find((d) => d.key === "Virginia");
 const vaRank = stateNow.findIndex((d) => d.key === "Virginia") + 1;
 ```
@@ -79,7 +86,7 @@ const sectorPick = view(Inputs.select(sectorNow.map((d) => d.key).filter((k) => 
 
 <div class="card">
   <h2>Virginia and its neighbors, all job postings</h2>
-  <h3>Weekly since 2020. 100 is the level on February 1, 2020. Indeed does not publish health job types by state.</h3>
+  <h3>Weekly since 2020, Virginia in blue. 100 is the level on February 1, 2020. Indeed does not publish health job types by state.</h3>
   ${states.length ? resize((width) => Plot.plot({
     width, height: 340, marginLeft: 40, marginRight: width < 640 ? 10 : 140,
     x: {label: null}, y: {label: "Index (Feb 2020 = 100)", grid: true},
@@ -87,7 +94,7 @@ const sectorPick = view(Inputs.select(sectorNow.map((d) => d.key).filter((k) => 
       Plot.ruleY([100], {stroke: "var(--theme-foreground-muted)", strokeDasharray: "4,3"}),
       Plot.lineY(states.filter((d) => d.area !== "Virginia"), {x: "date", y: "index", z: "area", stroke: "var(--theme-foreground-faint)", strokeWidth: 1.2}),
       Plot.lineY(states.filter((d) => d.area === "Virginia"), {x: "date", y: "index", stroke: "var(--theme-foreground-focus)", strokeWidth: 2.5}),
-      width < 640 ? null : Plot.text(stateNow, {x: "date", y: "index", text: (d) => `${d.key} ${d.index.toFixed(0)}`, textAnchor: "start", dx: 6, fontSize: 11, fill: (d) => d.key === "Virginia" ? "var(--theme-foreground-focus)" : "var(--theme-foreground-muted)"}),
+      width < 640 ? null : Plot.text(stateLabels, {x: "date", y: "labelY", text: (d) => `${d.key} ${d.index.toFixed(0)}`, textAnchor: "start", dx: 6, fontSize: 11, fill: (d) => d.key === "Virginia" ? "var(--theme-foreground-focus)" : "var(--theme-foreground-muted)"}),
       Plot.tip(states, Plot.pointer({x: "date", y: "index", title: (d) => `${d.area}\n${fDate(d.date)}: ${d.index.toFixed(0)}`}))
     ]
   })) : empty()}
