@@ -9,6 +9,7 @@ Slow-moving sources (yearly wage and projection data) are fetched at most once a
 import io
 import json
 import os
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 
@@ -805,6 +806,7 @@ def indeed():
 
 # ---------------------------------------------------------------- NPPES: where clinicians practice
 NPPES = "https://download.cms.gov/nppes/"
+PLACE_COUNTY = "https://www2.census.gov/geo/docs/reference/codes2020/national_place_by_county2020.txt"
 ZCTA_COUNTY = "https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_county20_natl.txt"
 # Primary taxonomy code prefixes (longest match wins). Nurses (RN, LPN) are left out: many have no NPI.
 TAXONOMY_GROUPS = [
@@ -885,14 +887,30 @@ def nppes():
     xw = xw.dropna(subset=["GEOID_ZCTA5_20", "GEOID_COUNTY_20"]).sort_values("land", ascending=False)
     zip_county = xw.drop_duplicates("GEOID_ZCTA5_20").set_index("GEOID_ZCTA5_20")["GEOID_COUNTY_20"]
     df["fips"] = df["zip"].map(zip_county)
-    # A ZIP code shared by an independent city and a county goes to the city when the address names that city
-    # (largest land area alone would put nearly every city practice in the surrounding county).
-    cities = xw[xw["GEOID_COUNTY_20"].str.startswith("51") & xw["NAMELSAD_COUNTY_20"].str.endswith(" city")].copy()
-    cities["city"] = cities["NAMELSAD_COUNTY_20"].str[:-5].str.upper()
-    city_fips = cities.set_index(["GEOID_ZCTA5_20", "city"])["GEOID_COUNTY_20"]
-    city_fips = city_fips[~city_fips.index.duplicated()]
-    by_city = pd.Series(list(zip(df["zip"], df["city"])), index=df.index).map(city_fips)
-    df["fips"] = by_city.fillna(df["fips"])
+    # A ZIP code can cross county lines. When the address names a city or town that lies in one of the
+    # ZIP code's counties, use that county (largest land area alone puts most city and town practices
+    # in the surrounding county).
+    va = xw[xw["GEOID_COUNTY_20"].str.startswith("51")]
+    land = {(z, c): l for z, c, l in zip(va["GEOID_ZCTA5_20"], va["GEOID_COUNTY_20"], va["land"])}
+    zip_counties = va.groupby("GEOID_ZCTA5_20")["GEOID_COUNTY_20"].apply(set).to_dict()
+    place_counties = {}
+    for _, r in va[va["NAMELSAD_COUNTY_20"].str.endswith(" city")].iterrows():  # independent cities
+        place_counties.setdefault(r["NAMELSAD_COUNTY_20"][:-5].upper(), set()).add(r["GEOID_COUNTY_20"])
+    try:  # towns and other places, with the counties they lie in
+        pl = pd.read_csv(io.StringIO(get(PLACE_COUNTY).text), sep="|", dtype=str)
+        pl.columns = [c.upper() for c in pl.columns]
+        pl = pl[pl["STATEFP"] == "51"]
+        for name, st, co in zip(pl["PLACENAME"], pl["STATEFP"], pl["COUNTYFP"]):
+            base = re.sub(r" (town|city|CDP)$", "", str(name)).upper()
+            place_counties.setdefault(base, set()).add(st + co)
+    except Exception as e:
+        print("  place file not used:", e)
+    def pick(z, city):
+        cands = zip_counties.get(z, set()) & place_counties.get(city, set())
+        return max(cands, key=lambda c: land.get((z, c), 0)) if cands else None
+    pairs = {pc: pick(*pc) for pc in set(zip(df["zip"], df["city"]))}
+    by_place = pd.Series([pairs[pc] for pc in zip(df["zip"], df["city"])], index=df.index)
+    df["fips"] = by_place.fillna(df["fips"])
     matched = df[df["fips"].fillna("").str.startswith("51")]
     county = matched.groupby(["fips", "group"], as_index=False).size().rename(columns={"size": "providers"})
     state = df.groupby("group", as_index=False).size().rename(columns={"size": "providers"})
@@ -911,7 +929,7 @@ SOURCES = {"hpsa": hpsa, "oews": oews, "oews_metro": oews_metro, "qcew": qcew, "
 # Yearly sources are fetched at most once a week (keeps within BLS's daily limits).
 # Bump a schema number when a source's output columns change, to force a fresh fetch.
 WEEKLY = {"oews": 2, "oews_metro": 1, "separations": 1, "acs_people": 1, "acs_localities": 1,
-          "hrsa_projections": 1, "oews_states": 1, "j2j": 1, "ipeds": 2, "nppes": 3}
+          "hrsa_projections": 1, "oews_states": 1, "j2j": 1, "ipeds": 2, "nppes": 4}
 
 
 def fresh(name, entry):
