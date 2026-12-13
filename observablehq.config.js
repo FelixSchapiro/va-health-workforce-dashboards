@@ -4,6 +4,8 @@ export default {
   theme: ["air", "near-midnight", "wide"],
   pages: [
     {name: "Shortage areas", path: "/shortages"},
+    {name: "Future shortages", path: "/future-shortages"},
+    {name: "Who the workforce is", path: "/workforce"},
     {name: "Jobs and pay", path: "/jobs-pay"},
     {name: "Careers and turnover", path: "/careers"},
     {name: "Health care employment", path: "/employment"},

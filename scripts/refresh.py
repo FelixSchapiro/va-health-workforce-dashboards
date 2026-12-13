@@ -604,7 +604,12 @@ def hrsa_projections():
     if not frames:
         raise RuntimeError(f"no Virginia rows found in {link} sheets {list(book)[:8]}")
     out = pd.concat(frames, ignore_index=True)
-    out = out.loc[:, [c for c in out.columns if c and c.lower() != "nan"]]
+    out = out.loc[:, [c for c in out.columns if c and c.lower() != "nan"]].dropna(axis=1, how="all")
+    # Keep the long definition text in its own small file so the main table stays light for phones.
+    defs = [c for c in out.columns if c.lower().endswith("definition")]
+    if "Profession" in out.columns and defs:
+        out[["Profession", *defs]].drop_duplicates("Profession").to_csv(path("hrsa_projection_definitions.csv"), index=False)
+        out = out.drop(columns=defs)
     out.to_csv(path("hrsa_projections.csv"), index=False)
     return len(out)
 

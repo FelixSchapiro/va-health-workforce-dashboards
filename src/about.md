@@ -9,10 +9,14 @@ Every number here comes from a free public source that publishes on a schedule. 
 | Dashboard | Source | Updates | Key needed |
 |---|---|---|---|
 | Shortage areas | HRSA Health Professional Shortage Areas (map service) | Daily | No |
+| Future shortages | HRSA National Center for Health Workforce Analysis, Health Workforce Projections (Excel download): supply and demand by occupation | Yearly | No |
+| Who the workforce is | Census American Community Survey 1-year Public Use Microdata Sample (API): age, sex, race and ethnicity, birthplace by occupation | Yearly | Yes, free Census key |
+| Who the workforce is | Census American Community Survey 5-year estimates (API): health workers by county and city of residence, population | Yearly | Yes, free Census key |
 | Jobs and pay | BLS Occupational Employment and Wage Statistics (API): pay ranges, jobs and pay by region | Yearly, each spring | No (optional key raises limits) |
 | Jobs and pay | BLS Employment Projections: share of workers leaving each occupation (national) | Yearly | No |
 | Careers and turnover | Census Quarterly Workforce Indicators (API): pay and turnover by age and sector | Quarterly | Yes, free Census key |
 | Careers and turnover | BLS Job Openings and Labor Turnover Survey (API): quits, separations, openings | Monthly | No |
+| Health care employment | BLS Current Employment Statistics (API): monthly jobs, Virginia and US | Monthly | No |
 | Health care employment | BLS Quarterly Census of Employment and Wages (CSV files) | Quarterly | No |
 
 ## Planned next
