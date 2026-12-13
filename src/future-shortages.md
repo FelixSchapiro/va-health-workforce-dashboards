@@ -59,7 +59,7 @@ const groupPick = view(Inputs.select(groups, {label: "Workforce area", value: gr
         narrow ? Plot.text(list, {y: "profession", text: "profession", frameAnchor: "left", textAnchor: "start", dy: -14, fontSize: 12, fill: "currentColor"}) : null,
         Plot.arrow(list.filter((d) => d.startAdequacy != null), {y: "profession", x1: "startAdequacy", x2: "endAdequacy", stroke: (d) => d.endAdequacy < 0.95 ? "var(--theme-red)" : "var(--theme-foreground-focus)", strokeWidth: 2, headLength: 6, dy: narrow ? 3 : 0}),
         Plot.dot(list, {y: "profession", x: "startAdequacy", r: 3.5, stroke: "currentColor", fill: "var(--theme-background)", dy: narrow ? 3 : 0}),
-        Plot.text(list, {y: "profession", x: "endAdequacy", text: (d) => fPct(d.endAdequacy), textAnchor: (d) => d.endAdequacy >= (d.startAdequacy ?? 0) ? "start" : "end", dx: (d) => d.endAdequacy >= (d.startAdequacy ?? 0) ? 10 : -10, dy: narrow ? 3 : 0, fontSize: 11, fill: "currentColor"}),
+        Plot.text(list, {y: "profession", x: (d) => Math.max(d.startAdequacy ?? 0, d.endAdequacy), text: (d) => fPct(d.endAdequacy), textAnchor: "start", dx: 9, dy: narrow ? 3 : 0, fontSize: 11, fill: "currentColor"}),
         Plot.tip(list, Plot.pointerY({y: "profession", x: "endAdequacy", title: (d) => `${d.profession}\n${startYear}: ${d.startAdequacy != null ? fPct(d.startAdequacy) : "n/a"} of demand\n${endYear}: ${fPct(d.endAdequacy)} of demand\n${endYear} supply ${f0(d.endSupply)}, demand ${f0(d.endDemand)}`}))
       ]
     }); });
