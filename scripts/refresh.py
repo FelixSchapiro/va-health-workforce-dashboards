@@ -737,6 +737,9 @@ def ipeds():
             hd = ipeds_csv(f"HD{year}")
             if hd is not None:
                 hd = hd[hd["STABBR"] == "VA"]
+        for col in ("MAJORNUM", "AWLEVEL"):  # older files pad codes ("03"), newer ones don't
+            c[col] = pd.to_numeric(c[col], errors="coerce").astype("Int64").astype(str)
+        c["CIPCODE"] = c["CIPCODE"].str.strip()
         c = c[(c["MAJORNUM"] == "1") & c["CIPCODE"].str.startswith("51.")].copy()
         c["year"] = year
         frames.append(c)
@@ -810,7 +813,7 @@ TAXONOMY_GROUPS = [
     ("208D", "Primary care physicians"), ("2084P08", "Psychiatrists"), ("207V", "OB-GYNs"),
     ("207", "Other physicians"), ("208", "Other physicians"),
     ("363L", "Nurse practitioners"), ("363A", "Physician assistants"),
-    ("367", "Nurse anesthetists and midwives"), ("1223", "Dentists"), ("124Q", "Dental hygienists"),
+    ("367", "Nurse anesthetists and midwives"), ("1223", "Dentists"),
     ("1835", "Pharmacists"), ("103T", "Psychologists"), ("101Y", "Counselors and therapists (behavioral)"),
     ("106H", "Counselors and therapists (behavioral)"), ("1041", "Social workers"),
     ("2251", "Physical therapists"), ("225X", "Occupational therapists"), ("235Z", "Speech-language pathologists"),
@@ -897,7 +900,7 @@ SOURCES = {"hpsa": hpsa, "oews": oews, "oews_metro": oews_metro, "qcew": qcew, "
 # Yearly sources are fetched at most once a week (keeps within BLS's daily limits).
 # Bump a schema number when a source's output columns change, to force a fresh fetch.
 WEEKLY = {"oews": 2, "oews_metro": 1, "separations": 1, "acs_people": 1, "acs_localities": 1,
-          "hrsa_projections": 1, "oews_states": 1, "j2j": 1, "ipeds": 1, "nppes": 1}
+          "hrsa_projections": 1, "oews_states": 1, "j2j": 1, "ipeds": 2, "nppes": 2}
 
 
 def fresh(name, entry):
