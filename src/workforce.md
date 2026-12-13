@@ -86,7 +86,7 @@ display(hc && all ? html`<p class="lede">About <b>${f0(hc.workers)}</b> Virginia
         header: {group: "Group", share_female: "Women", share_foreign_born: "Born abroad", median_age: "Median age", workers: "Workers"},
         format: {share_female: fPct, share_foreign_born: fPct, median_age: (d) => d, workers: f0},
         align: {share_female: "right", share_foreign_born: "right", median_age: "right", workers: "right"},
-        width: {group: 260}, rows: list.length + 1, select: false
+        layout: "auto", rows: list.length + 1, select: false
       });
     })()}
 </div>
@@ -99,12 +99,11 @@ const ranked = [...localities].sort((a, b) => b.per_1000_residents - a.per_1000_
 const stateRate = d3.sum(localities, (d) => d.health_workers) / d3.sum(localities, (d) => d.population) * 1000;
 ```
 
-<div class="grid grid-cols-2">
-  <div class="card">
+<div class="card">
     <h2>Health workers per 1,000 residents</h2>
     <h3>By the county or city where workers live, ${locYear ? `${locYear - 4} to ${locYear}` : ""}. Statewide: ${stateRate ? stateRate.toFixed(0) : "—"} per 1,000.</h3>
     ${localities.length ? resize((width) => Plot.plot({
-      width, height: Math.round(width * 0.5),
+      width, height: Math.min(560, Math.round(width * 0.48)),
       projection: {type: "mercator", domain: vaGeo},
       color: {type: "quantile", n: 5, scheme: "blues", label: "Health workers per 1,000 residents", legend: true, tickFormat: ".0f"},
       marks: [
@@ -112,8 +111,9 @@ const stateRate = d3.sum(localities, (d) => d.health_workers) / d3.sum(localitie
           title: (f) => { const d = byFips.get(String(f.id)); return d ? `${d.locality}\n${d.per_1000_residents.toFixed(0)} per 1,000 residents\n${f0(d.health_workers)} health workers` : f.properties.name; }, tip: true})
       ]
     })) : empty()}
-  </div>
-  <div class="card">
+</div>
+
+<div class="card">
     <h2>Highest and lowest</h2>
     <h3>Health workers per 1,000 residents, counties and cities with 10,000 or more residents</h3>
     ${(() => {
@@ -133,7 +133,6 @@ const stateRate = d3.sum(localities, (d) => d.health_workers) / d3.sum(localitie
         ]
       }); });
     })()}
-  </div>
 </div>
 
 Sources: Census Bureau American Community Survey. Age, race, ethnicity, sex and birthplace come from the ${year ?? ""} one-year Public Use Microdata Sample for employed Virginians, grouped by occupation; small groups such as EMTs rest on fewer survey responses and can shift from year to year. County and city counts come from the five-year estimates (occupation by place of residence), so a hospital worker who lives in Chesterfield and works in Richmond counts in Chesterfield. Health workers here means healthcare practitioners and technical occupations plus healthcare support occupations.
