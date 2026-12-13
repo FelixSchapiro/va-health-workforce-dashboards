@@ -1,9 +1,10 @@
-import io, requests, pandas as pd
+import requests
 UA = {"User-Agent": "va-health-workforce-dashboards"}
-pl = requests.get("https://www2.census.gov/geo/docs/reference/codes2020/national_place_by_county2020.txt", headers=UA, timeout=120)
-print("place status", pl.status_code, len(pl.text)); print(pl.text[:400])
-d = pd.read_csv(io.StringIO(pl.text), sep="|", dtype=str); print(d.columns.tolist())
-print(d[d.iloc[:, 0].astype(str).str.contains("51|VA")].head(3).to_string())
-print(d[d.apply(lambda r: "Farmville" in " ".join(map(str, r.values)), axis=1)].to_string())
-xw = pd.read_csv(io.StringIO(requests.get("https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_county20_natl.txt", headers=UA, timeout=120).text), sep="|", dtype=str)
-print(xw[xw["GEOID_ZCTA5_20"].isin(["23901", "23909"])][["GEOID_ZCTA5_20", "GEOID_COUNTY_20", "NAMELSAD_COUNTY_20", "AREALAND_PART"]].to_string())
+for u in ["https://www2.census.gov/geo/docs/maps-data/data/rel2020/place/",
+          "https://www2.census.gov/geo/docs/maps-data/data/rel2020/place/tab20_place20_county20_natl.txt",
+          "https://www2.census.gov/geo/docs/maps-data/data/rel2020/"]:
+    r = requests.get(u, headers=UA, timeout=120); print(u, r.status_code, len(r.content))
+    import re
+    print("\n".join(sorted(set(re.findall(r'href="([^"?/][^"]*)"', r.text)))[:60]) if r.text.lstrip().startswith("<") else r.text[:600])
+    if "natl.txt" in u and r.ok:
+        print("\n".join(l for l in r.text.splitlines() if "Farmville" in l))
