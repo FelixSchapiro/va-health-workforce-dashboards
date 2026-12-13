@@ -87,7 +87,7 @@ const hpN = d3.sum(hp, (d) => d.n), hpPop = d3.sum(hp, (d) => d.underserved), hp
 
 ```js
 const parts = [];
-if (va?.employment) parts.push(html`About <b>${f0(va.employment)}</b> ${prof.name.toLowerCase()} work in Virginia${va.annual_median_wage ? html`, with a median pay of <b>${fUsd(va.annual_median_wage)}</b> a year${payGap != null ? html`, ${fPct(Math.abs(payGap))} ${payGap >= 0 ? "above" : "below"} the national median` : ""}` : ""}.`);
+if (va?.employment) parts.push(html`Virginia employers report about <b>${f0(va.employment)}</b> jobs for ${prof.name.toLowerCase()}${va.annual_median_wage ? html`, with a median pay of <b>${fUsd(va.annual_median_wage)}</b> a year${payGap != null ? html`, ${fPct(Math.abs(payGap))} ${payGap >= 0 ? "above" : "below"} the national median` : ""}` : ""}.`);
 if (p0 && p1 && hasSupply && p1.adequacy != null) parts.push(html` HRSA projects Virginia's supply will meet <b>${fPct(p0.adequacy)}</b> of demand in ${p0.year} and <b>${fPct(p1.adequacy)}</b> by ${p1.year}.`);
 else if (p0 && p1) parts.push(html` HRSA projects demand will ${p1.demand >= p0.demand ? "grow" : "change"} <b>${fPct(p1.demand / p0.demand - 1)}</b> between ${p0.year} and ${p1.year}.`);
 if (gradLast) parts.push(html` Virginia schools awarded <b>${f0(gradLast[1])}</b> credentials in ${prof.ipeds.label} in ${schoolYear(gradLast[0])}.`);
@@ -97,7 +97,7 @@ display(parts.length ? html`<p class="lede">${parts}</p>` : empty());
 ```js
 const stat = (label, big, sub) => html`<div class="card"><h2>${label}</h2><div class="big">${big}</div><div class="sub">${sub}</div></div>`;
 display(html`<div class="grid grid-cols-4">
-  ${stat("Working in Virginia", va?.employment ? f0(va.employment) : "n/a", va?.location_quotient ? html`${d3.format(".2f")(va.location_quotient)}× the national share of jobs${densRank ? html`; ${ordinal(densRank)} of ${dens.length} in the region per 1,000 jobs` : ""}` : "BLS estimate")}
+  ${stat("Jobs in Virginia", va?.employment ? f0(va.employment) : "n/a", va?.location_quotient ? html`Wage and salary jobs, not counting the self-employed. ${d3.format(".2f")(va.location_quotient)}× the national share of jobs${densRank ? html`; ${ordinal(densRank)} of ${dens.length} in the region per 1,000 jobs` : ""}` : "BLS estimate")}
   ${stat("Median pay", va?.annual_median_wage ? fUsd(va.annual_median_wage) : "n/a", usRow?.annual_median_wage ? html`US median ${fUsd(usRow.annual_median_wage)}${payRank ? html`; ${ordinal(payRank)} of ${nbr.length} in the region` : ""}` : "")}
   ${hasSupply && p1?.adequacy != null
     ? stat(`Enough workers by ${p1.year}?`, fPct(p1.adequacy), html`of projected demand met, vs ${fPct(p0.adequacy)} in ${p0.year} (HRSA)`)
@@ -115,16 +115,17 @@ const payRange = va?.p10 != null ? card("Pay from entry level to experienced", `
   const narrow = width < 640;
   const pts = [["10th", va.p10], ["25th", va.p25], ["Median", va.annual_median_wage], ["75th", va.p75], ["90th", va.p90]].filter((d) => d[1] != null).map(([k, v]) => ({k, v}));
   const lo = d3.min(pts, (d) => d.v), hi = d3.max([...pts.map((d) => d.v), usRow?.annual_median_wage ?? 0]);
-  return Plot.plot({width, height: 120, marginLeft: 20, marginRight: 20, marginTop: 34,
+  return Plot.plot({width, height: 150, marginLeft: 20, marginRight: 20, marginTop: 34, marginBottom: 30,
     x: {domain: [lo * 0.92, hi * 1.05], tickFormat: fK, label: null, ticks: narrow ? 4 : 8},
     y: {axis: null, domain: [0, 1]},
     marks: [
       Plot.ruleY([0.5], {x1: va.p10 ?? va.p25, x2: va.p90 ?? va.p75, stroke: "var(--theme-foreground-faint)", strokeWidth: 4}),
       va.p25 != null && va.p75 != null ? Plot.ruleY([0.5], {x1: va.p25, x2: va.p75, stroke: "var(--theme-foreground-focus)", strokeWidth: 12, strokeOpacity: 0.5}) : null,
       Plot.dot(pts, {x: "v", y: 0.5, r: (d) => d.k === "Median" ? 7 : 4, fill: "var(--theme-foreground-focus)"}),
-      Plot.text(pts, {x: "v", y: 0.5, text: (d) => `${d.k}\n${fK(d.v)}`, dy: -24, fontSize: 11, fill: "currentColor"}),
+      Plot.text(pts.filter((d, i) => i % 2 === 0), {x: "v", y: 0.5, text: (d) => `${d.k}\n${fK(d.v)}`, dy: -24, fontSize: 11, fill: "currentColor"}),
+      Plot.text(pts.filter((d, i) => i % 2 === 1), {x: "v", y: 0.5, text: (d) => `${d.k}\n${fK(d.v)}`, dy: 24, fontSize: 11, fill: "currentColor"}),
       usRow?.annual_median_wage ? Plot.ruleX([usRow.annual_median_wage], {stroke: "var(--theme-foreground-muted)", strokeDasharray: "4,3"}) : null,
-      usRow?.annual_median_wage ? Plot.text([usRow.annual_median_wage], {x: (d) => d, y: 0.05, text: () => "US median", dx: 4, textAnchor: "start", fontSize: 10, fill: "var(--theme-foreground-muted)"}) : null
+      usRow?.annual_median_wage ? Plot.text([usRow.annual_median_wage], {x: (d) => d, y: 0.97, text: () => "US median", dx: 4, textAnchor: "start", fontSize: 10, fill: "var(--theme-foreground-muted)"}) : null
     ]});
 })) : null;
 const metroCard = metros.length ? card("Median pay by Virginia area", `Metro and nonmetro areas, ${metros[0].year}. Dashed line is the statewide median.`, resize((width) => {
@@ -147,7 +148,7 @@ const nbrCard = nbr.length ? card("Virginia and its neighbors", `Median annual p
     marks: [
       narrow ? Plot.text(nbr, {y: "state", text: "state", frameAnchor: "left", textAnchor: "start", dy: -13, fontSize: 12, fill: "currentColor"}) : null,
       Plot.barX(nbr, {y: "state", x: "annual_median_wage", fill: (d) => d.state === "Virginia" ? "var(--theme-foreground-focus)" : "var(--theme-foreground-faint)", insetTop: narrow ? 12 : 4, insetBottom: narrow ? 10 : 4}),
-      Plot.text(nbr, {y: "state", x: "annual_median_wage", text: (d) => `${fK(d.annual_median_wage)}${d.per_1000_jobs != null ? ` · ${f1(d.per_1000_jobs)} per 1,000` : ""}`, textAnchor: "start", dx: 4, dy: narrow ? 1 : 0, fontSize: 11, fill: "currentColor"})
+      Plot.text(nbr, {y: "state", x: "annual_median_wage", text: (d) => `${fK(d.annual_median_wage)}${d.per_1000_jobs != null ? ` · ${d3.format(d.per_1000_jobs < 1 ? ".2f" : ".1f")(d.per_1000_jobs)} per 1,000` : ""}`, textAnchor: "start", dx: 4, dy: narrow ? 1 : 0, fontSize: 11, fill: "currentColor"})
     ]});
 })) : null;
 display(payRange || metroCard || nbrCard ? html`${payRange ?? ""}<div class="grid grid-cols-2">${metroCard ?? ""}${nbrCard ?? ""}</div>` : empty("BLS pay data for this occupation arrives with the next refresh."));
