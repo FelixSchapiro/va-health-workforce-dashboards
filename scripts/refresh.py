@@ -846,7 +846,8 @@ def nppes():
     import tempfile, zipfile
     name, label = nppes_url()
     meta_path = path("npi_meta.json")
-    if os.path.exists(meta_path) and json.load(open(meta_path)).get("file") == name and os.path.exists(path("npi_county.csv")):
+    if os.path.exists(meta_path) and json.load(open(meta_path)).get("file") == name and \
+            json.load(open(meta_path)).get("schema") == WEEKLY["nppes"] and os.path.exists(path("npi_county.csv")):
         return len(pd.read_csv(path("npi_county.csv")))  # this month's file is already in
     tmp = os.path.join(tempfile.gettempdir(), name)
     with requests.get(NPPES + name, headers=UA, timeout=600, stream=True) as r:
@@ -858,7 +859,8 @@ def nppes():
     main_csv = [n for n in z.namelist() if n.lower().startswith("npidata_pfile") and "fileheader" not in n.lower()][0]
     state_col = "Provider Business Practice Location Address State Name"
     zip_col = "Provider Business Practice Location Address Postal Code"
-    base = {"NPI", "Entity Type Code", state_col, zip_col, "NPI Deactivation Date", "NPI Reactivation Date"}
+    city_col = "Provider Business Practice Location Address City Name"
+    base = {"NPI", "Entity Type Code", state_col, zip_col, city_col, "NPI Deactivation Date", "NPI Reactivation Date"}
     want = lambda c: c in base or c.startswith(("Healthcare Provider Taxonomy Code_", "Healthcare Provider Primary Taxonomy Switch_"))
     rows = []
     for chunk in pd.read_csv(z.open(main_csv), dtype=str, usecols=want, chunksize=250_000):
@@ -872,7 +874,8 @@ def nppes():
             sw, code = f"Healthcare Provider Primary Taxonomy Switch_{i}", f"Healthcare Provider Taxonomy Code_{i}"
             if sw in chunk:
                 primary = primary.where(chunk[sw] != "Y", chunk[code])
-        rows.append(pd.DataFrame({"zip": chunk[zip_col].str[:5], "taxonomy": primary}))
+        rows.append(pd.DataFrame({"zip": chunk[zip_col].str[:5], "city": chunk[city_col].fillna("").str.upper().str.strip(),
+                                 "taxonomy": primary}))
     os.remove(tmp)
     df = pd.concat(rows, ignore_index=True)
     df["group"] = df["taxonomy"].map(taxonomy_group)
@@ -882,12 +885,20 @@ def nppes():
     xw = xw.dropna(subset=["GEOID_ZCTA5_20", "GEOID_COUNTY_20"]).sort_values("land", ascending=False)
     zip_county = xw.drop_duplicates("GEOID_ZCTA5_20").set_index("GEOID_ZCTA5_20")["GEOID_COUNTY_20"]
     df["fips"] = df["zip"].map(zip_county)
+    # A ZIP code shared by an independent city and a county goes to the city when the address names that city
+    # (largest land area alone would put nearly every city practice in the surrounding county).
+    cities = xw[xw["GEOID_COUNTY_20"].str.startswith("51") & xw["NAMELSAD_COUNTY_20"].str.endswith(" city")].copy()
+    cities["city"] = cities["NAMELSAD_COUNTY_20"].str[:-5].str.upper()
+    city_fips = cities.set_index(["GEOID_ZCTA5_20", "city"])["GEOID_COUNTY_20"]
+    city_fips = city_fips[~city_fips.index.duplicated()]
+    by_city = pd.Series(list(zip(df["zip"], df["city"])), index=df.index).map(city_fips)
+    df["fips"] = by_city.fillna(df["fips"])
     matched = df[df["fips"].fillna("").str.startswith("51")]
     county = matched.groupby(["fips", "group"], as_index=False).size().rename(columns={"size": "providers"})
     state = df.groupby("group", as_index=False).size().rename(columns={"size": "providers"})
     county.to_csv(path("npi_county.csv"), index=False)
     state.to_csv(path("npi_state.csv"), index=False)
-    json.dump({"file": name, "month": label, "providers": int(len(df)), "matched_to_locality": int(len(matched))},
+    json.dump({"file": name, "schema": WEEKLY["nppes"], "month": label, "providers": int(len(df)), "matched_to_locality": int(len(matched))},
               open(meta_path, "w"))
     return len(county)
 
@@ -900,7 +911,7 @@ SOURCES = {"hpsa": hpsa, "oews": oews, "oews_metro": oews_metro, "qcew": qcew, "
 # Yearly sources are fetched at most once a week (keeps within BLS's daily limits).
 # Bump a schema number when a source's output columns change, to force a fresh fetch.
 WEEKLY = {"oews": 2, "oews_metro": 1, "separations": 1, "acs_people": 1, "acs_localities": 1,
-          "hrsa_projections": 1, "oews_states": 1, "j2j": 1, "ipeds": 2, "nppes": 2}
+          "hrsa_projections": 1, "oews_states": 1, "j2j": 1, "ipeds": 2, "nppes": 3}
 
 
 def fresh(name, entry):

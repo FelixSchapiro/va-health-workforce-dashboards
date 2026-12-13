@@ -30,7 +30,7 @@ const rateFor = (group) => localities.map((l) => {
 const pc = rateFor("Primary care physicians");
 const pcState = d3.sum(pc, (d) => d.providers) / totalPop * 10000;
 const pcNone = pc.filter((d) => d.providers === 0);
-const pcLow = pc.filter((d) => d.population >= 10000).sort((a, b) => a.rate - b.rate);
+const pcLow = pc.filter((d) => d.population >= 10000 && d.providers > 0).sort((a, b) => a.rate - b.rate);
 ```
 
 ```js
@@ -100,4 +100,4 @@ const lowest = rates.filter((d) => d.population >= 10000 && d.providers > 0).sor
   }); }) : empty()}
 </div>
 
-Sources: the Centers for Medicare & Medicaid Services National Plan and Provider Enumeration System monthly file of National Provider Identifiers (NPIs), with Census five-year population estimates and the Census ZIP code to county relationship file. Each clinician is counted once, at the practice address and main specialty they report, with each ZIP code placed in the county or city that holds most of its land. Clinicians update their own records, so some listed addresses are out of date, some clinicians work at more than one site, and some no longer see patients. Registered and practical nurses and dental hygienists are left out because many do not have an NPI. Independent cities that host hospitals often show high rates because their clinicians also serve the surrounding counties.
+Sources: the Centers for Medicare & Medicaid Services National Plan and Provider Enumeration System monthly file of National Provider Identifiers (NPIs), with Census five-year population estimates and the Census ZIP code to county relationship file. Each clinician is counted once, at the practice address and main specialty they report, with each ZIP code placed in the county or city that holds most of its land, unless the address names an independent city that the ZIP code also covers. Addresses in a county that use a nearby city's name, such as Williamsburg for parts of James City County, are counted in that city. Clinicians update their own records, so some listed addresses are out of date, some clinicians work at more than one site, and some no longer see patients. Registered and practical nurses and dental hygienists are left out because many do not have an NPI. Independent cities that host hospitals often show high rates because their clinicians also serve the surrounding counties.
