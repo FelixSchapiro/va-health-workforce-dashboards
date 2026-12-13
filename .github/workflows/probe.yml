@@ -1,0 +1,17 @@
+name: Probe candidate data sources (one-off)
+on:
+  push:
+    branches: [probe-sources]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: python3 scripts/probe.py
+      - run: |
+          git config user.name "data-refresh-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add probe_result.txt && git commit -m "Probe result" && git push
