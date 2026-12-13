@@ -1,0 +1,1540 @@
+year,unitid,program_group,award_level,graduates,institution,city,county_fips,control,school_year
+2019,232706,Behavioral health,Doctorate,6,Marymount University,Arlington,51013,Private nonprofit,2018-19
+2019,234030,Dentistry,Doctorate,101,Virginia Commonwealth University,Richmond,51760,Public,2018-19
+2019,231970,Medicine (MD and DO),Doctorate,148,Eastern Virginia Medical School,Norfolk,51710,Public,2018-19
+2019,442806,Medicine (MD and DO),Doctorate,483,Edward Via College of Osteopathic Medicine,Blacksburg,51121,Private nonprofit,2018-19
+2019,232557,Medicine (MD and DO),Doctorate,150,Liberty University,Lynchburg,51680,Private nonprofit,2018-19
+2019,234076,Medicine (MD and DO),Doctorate,144,University of Virginia-Main Campus,Charlottesville,51003,Public,2018-19
+2019,234030,Medicine (MD and DO),Doctorate,210,Virginia Commonwealth University,Richmond,51760,Public,2018-19
+2019,233921,Medicine (MD and DO),Doctorate,37,Virginia Polytechnic Institute and State University,Blacksburg,51121,Public,2018-19
+2019,232982,Other health programs,Doctorate,4,Old Dominion University,Norfolk,51710,Public,2018-19
+2019,234030,Other health programs,Doctorate,6,Virginia Commonwealth University,Richmond,51760,Public,2018-19
+2019,449922,Pharmacy,Doctorate,63,Appalachian College of Pharmacy,Oakwood,51027,Private nonprofit,2018-19
+2019,232265,Pharmacy,Doctorate,59,Hampton University,Hampton,51650,Private nonprofit,2018-19
+2019,233541,Pharmacy,Doctorate,113,Shenandoah University,Winchester,51840,Private nonprofit,2018-19
+2019,234030,Pharmacy,Doctorate,135,Virginia Commonwealth University,Richmond,51760,Public,2018-19
+2019,232609,Physician assistants,Doctorate,137,University of Lynchburg,Lynchburg,51680,Private nonprofit,2018-19
+2019,232186,Public health,Doctorate,1,George Mason University,Fairfax,51059,Public,2018-19
+2019,234030,Public health,Doctorate,6,Virginia Commonwealth University,Richmond,51760,Public,2018-19
+2019,232186,Registered nursing,Doctorate,24,George Mason University,Fairfax,51059,Public,2018-19
+2019,232265,Registered nursing,Doctorate,5,Hampton University,Hampton,51650,Private nonprofit,2018-19
+2019,232423,Registered nursing,Doctorate,8,James Madison University,Harrisonburg,51660,Public,2018-19
+2019,232557,Registered nursing,Doctorate,26,Liberty University,Lynchburg,51680,Private nonprofit,2018-19
+2019,232706,Registered nursing,Doctorate,5,Marymount University,Arlington,51013,Private nonprofit,2018-19
+2019,232982,Registered nursing,Doctorate,38,Old Dominion University,Norfolk,51710,Public,2018-19
+2019,233277,Registered nursing,Doctorate,7,Radford University,Radford,51750,Public,2018-19
+2019,234076,Registered nursing,Doctorate,25,University of Virginia-Main Campus,Charlottesville,51003,Public,2018-19
+2019,234030,Registered nursing,Doctorate,53,Virginia Commonwealth University,Richmond,51760,Public,2018-19
+2019,232265,Therapy and rehabilitation,Doctorate,23,Hampton University,Hampton,51650,Private nonprofit,2018-19
+2019,232423,Therapy and rehabilitation,Doctorate,8,James Madison University,Harrisonburg,51660,Public,2018-19
+2019,232672,Therapy and rehabilitation,Doctorate,71,Mary Baldwin University,Staunton,51790,Private nonprofit,2018-19
+2019,232706,Therapy and rehabilitation,Doctorate,40,Marymount University,Arlington,51013,Private nonprofit,2018-19
+2019,232982,Therapy and rehabilitation,Doctorate,41,Old Dominion University,Norfolk,51710,Public,2018-19
+2019,233277,Therapy and rehabilitation,Doctorate,28,Radford University,Radford,51750,Public,2018-19
+2019,233541,Therapy and rehabilitation,Doctorate,86,Shenandoah University,Winchester,51840,Private nonprofit,2018-19
+2019,232609,Therapy and rehabilitation,Doctorate,48,University of Lynchburg,Lynchburg,51680,Private nonprofit,2018-19
+2019,234030,Therapy and rehabilitation,Doctorate,96,Virginia Commonwealth University,Richmond,51760,Public,2018-19
+2020,231536,Behavioral health,Certificate,9,Blue Ridge Community College,Weyers Cave,51015,Public,2019-20
+2020,232450,Behavioral health,Certificate,15,Brightpoint Community College,Chester,51041,Public,2019-20
+2020,232052,Behavioral health,Certificate,1,Eastern Shore Community College,Melfa,51001,Public,2019-20
+2020,232195,Behavioral health,Certificate,12,Germanna Community College,Locust Grove,51137,Public,2019-20
+2020,232414,Behavioral health,Certificate,25,J Sargeant Reynolds Community College,Richmond,51087,Public,2019-20
+2020,232557,Behavioral health,Certificate,8,Liberty University,Lynchburg,51680,Private nonprofit,2019-20
+2020,233639,Behavioral health,Certificate,13,Southside Virginia Community College,Alberta,51025,Public,2019-20
+2020,233903,Behavioral health,Certificate,8,Virginia Highlands Community College,Abingdon,51191,Public,2019-20
+2020,233754,Behavioral health,Certificate,39,Virginia Peninsula Community College,Hampton,51650,Public,2019-20
+2020,234377,Behavioral health,Certificate,12,Wytheville Community College,Wytheville,51197,Public,2019-20
+2020,232797,Clinical laboratory science,Certificate,83,American National University,Salem,51775,Private for-profit,2019-20
+2020,231882,Clinical laboratory science,Certificate,6,Danville Community College,Danville,51590,Public,2019-20
+2020,232414,Clinical laboratory science,Certificate,2,J Sargeant Reynolds Community College,Richmond,51087,Public,2019-20
+2020,232575,Clinical laboratory science,Certificate,8,Laurel Ridge Community College,Middletown,51069,Public,2019-20
+2020,232788,Clinical laboratory science,Certificate,24,Mountain Empire Community College,Big Stone Gap,51195,Public,2019-20
+2020,232946,Clinical laboratory science,Certificate,13,Northern Virginia Community College,Annandale,51059,Public,2019-20
+2020,233037,Clinical laboratory science,Certificate,4,Paul D Camp Community College,Franklin,51620,Public,2019-20
+2020,233310,Clinical laboratory science,Certificate,5,Rappahannock Community College,Glenns,51073,Public,2019-20
+2020,233648,Clinical laboratory science,Certificate,12,Southwest Virginia Community College,Cedar Bluff,51185,Public,2019-20
+2020,233772,Clinical laboratory science,Certificate,15,Tidewater Community College,Norfolk,51710,Public,2019-20
+2020,233949,Clinical laboratory science,Certificate,24,Virginia Western Community College,Roanoke,51770,Public,2019-20
+2020,234377,Clinical laboratory science,Certificate,12,Wytheville Community College,Wytheville,51197,Public,2019-20
+2020,231882,Dental hygiene and assisting,Certificate,18,Danville Community College,Danville,51590,Public,2019-20
+2020,232195,Dental hygiene and assisting,Certificate,9,Germanna Community College,Locust Grove,51137,Public,2019-20
+2020,233903,Dental hygiene and assisting,Certificate,10,Virginia Highlands Community College,Abingdon,51191,Public,2019-20
+2020,233754,Dental hygiene and assisting,Certificate,8,Virginia Peninsula Community College,Hampton,51650,Public,2019-20
+2020,234377,Dental hygiene and assisting,Certificate,28,Wytheville Community College,Wytheville,51197,Public,2019-20
+2020,234030,Dentistry,Doctorate,102,Virginia Commonwealth University,Richmond,51760,Public,2019-20
+2020,232797,Health administration and records,Certificate,10,American National University,Salem,51775,Private for-profit,2019-20
+2020,231536,Health administration and records,Certificate,3,Blue Ridge Community College,Weyers Cave,51015,Public,2019-20
+2020,231697,Health administration and records,Certificate,10,Central Virginia Community College,Lynchburg,51680,Public,2019-20
+2020,377458,Health administration and records,Certificate,17,Centura College-Norfolk,Norfolk,51710,Private for-profit,2019-20
+2020,231882,Health administration and records,Certificate,15,Danville Community College,Danville,51590,Public,2019-20
+2020,232052,Health administration and records,Certificate,3,Eastern Shore Community College,Melfa,51001,Public,2019-20
+2020,231970,Health administration and records,Doctorate,20,Eastern Virginia Medical School,Norfolk,51710,Public,2019-20
+2020,232414,Health administration and records,Certificate,13,J Sargeant Reynolds Community College,Richmond,51087,Public,2019-20
+2020,232575,Health administration and records,Certificate,1,Laurel Ridge Community College,Middletown,51069,Public,2019-20
+2020,232788,Health administration and records,Certificate,4,Mountain Empire Community College,Big Stone Gap,51195,Public,2019-20
+2020,232867,Health administration and records,Certificate,7,New River Community College,Dublin,51155,Public,2019-20
+2020,232946,Health administration and records,Certificate,4,Northern Virginia Community College,Annandale,51059,Public,2019-20
+2020,233019,Health administration and records,Certificate,1,Patrick & Henry Community College,Martinsville,51089,Public,2019-20
+2020,233037,Health administration and records,Certificate,1,Paul D Camp Community College,Franklin,51620,Public,2019-20
+2020,233116,Health administration and records,Certificate,7,Piedmont Virginia Community College,Charlottesville,51003,Public,2019-20
+2020,233639,Health administration and records,Certificate,6,Southside Virginia Community College,Alberta,51025,Public,2019-20
+2020,233648,Health administration and records,Certificate,9,Southwest Virginia Community College,Cedar Bluff,51185,Public,2019-20
+2020,233772,Health administration and records,Certificate,33,Tidewater Community College,Norfolk,51710,Public,2019-20
+2020,234030,Health administration and records,Doctorate,2,Virginia Commonwealth University,Richmond,51760,Public,2019-20
+2020,233903,Health administration and records,Certificate,17,Virginia Highlands Community College,Abingdon,51191,Public,2019-20
+2020,233754,Health administration and records,Certificate,13,Virginia Peninsula Community College,Hampton,51650,Public,2019-20
+2020,233949,Health administration and records,Certificate,40,Virginia Western Community College,Roanoke,51770,Public,2019-20
+2020,234377,Health administration and records,Certificate,28,Wytheville Community College,Wytheville,51197,Public,2019-20
+2020,231536,"Imaging, surgical and emergency care",Certificate,5,Blue Ridge Community College,Weyers Cave,51015,Public,2019-20
+2020,232450,"Imaging, surgical and emergency care",Certificate,2,Brightpoint Community College,Chester,51041,Public,2019-20
+2020,231697,"Imaging, surgical and emergency care",Certificate,72,Central Virginia Community College,Lynchburg,51680,Public,2019-20
+2020,231882,"Imaging, surgical and emergency care",Certificate,46,Danville Community College,Danville,51590,Public,2019-20
+2020,232195,"Imaging, surgical and emergency care",Certificate,136,Germanna Community College,Locust Grove,51137,Public,2019-20
+2020,232414,"Imaging, surgical and emergency care",Certificate,35,J Sargeant Reynolds Community College,Richmond,51087,Public,2019-20
+2020,232575,"Imaging, surgical and emergency care",Certificate,218,Laurel Ridge Community College,Middletown,51069,Public,2019-20
+2020,232788,"Imaging, surgical and emergency care",Certificate,132,Mountain Empire Community College,Big Stone Gap,51195,Public,2019-20
+2020,231873,"Imaging, surgical and emergency care",Certificate,2,Mountain Gateway Community College,Clifton Forge,51005,Public,2019-20
+2020,232946,"Imaging, surgical and emergency care",Certificate,17,Northern Virginia Community College,Annandale,51059,Public,2019-20
+2020,233037,"Imaging, surgical and emergency care",Certificate,1,Paul D Camp Community College,Franklin,51620,Public,2019-20
+2020,233116,"Imaging, surgical and emergency care",Certificate,218,Piedmont Virginia Community College,Charlottesville,51003,Public,2019-20
+2020,233310,"Imaging, surgical and emergency care",Certificate,7,Rappahannock Community College,Glenns,51073,Public,2019-20
+2020,233639,"Imaging, surgical and emergency care",Certificate,53,Southside Virginia Community College,Alberta,51025,Public,2019-20
+2020,233648,"Imaging, surgical and emergency care",Certificate,7,Southwest Virginia Community College,Cedar Bluff,51185,Public,2019-20
+2020,233772,"Imaging, surgical and emergency care",Certificate,37,Tidewater Community College,Norfolk,51710,Public,2019-20
+2020,233949,"Imaging, surgical and emergency care",Certificate,7,Virginia Western Community College,Roanoke,51770,Public,2019-20
+2020,234377,"Imaging, surgical and emergency care",Certificate,109,Wytheville Community College,Wytheville,51197,Public,2019-20
+2020,231970,Medicine (MD and DO),Doctorate,147,Eastern Virginia Medical School,Norfolk,51710,Public,2019-20
+2020,442806,Medicine (MD and DO),Doctorate,503,Edward Via College of Osteopathic Medicine,Blacksburg,51121,Private nonprofit,2019-20
+2020,232557,Medicine (MD and DO),Doctorate,140,Liberty University,Lynchburg,51680,Private nonprofit,2019-20
+2020,234076,Medicine (MD and DO),Doctorate,153,University of Virginia-Main Campus,Charlottesville,51003,Public,2019-20
+2020,234030,Medicine (MD and DO),Doctorate,217,Virginia Commonwealth University,Richmond,51760,Public,2019-20
+2020,233921,Medicine (MD and DO),Doctorate,45,Virginia Polytechnic Institute and State University,Blacksburg,51121,Public,2019-20
+2020,492643,Other health programs,Certificate,91,American Massage & Bodywork Institute,Vienna,51059,Private for-profit,2019-20
+2020,232450,Other health programs,Certificate,9,Brightpoint Community College,Chester,51041,Public,2019-20
+2020,430306,Other health programs,Certificate,29,Cayce/Reilly School of Massage,Virginia Beach,51810,Private nonprofit,2019-20
+2020,420024,Other health programs,Certificate,23,Centura College-Chesapeake,Chesapeake,51550,Private for-profit,2019-20
+2020,377449,Other health programs,Certificate,20,Centura College-Newport News,Newport News,51700,Private for-profit,2019-20
+2020,232016,Other health programs,Certificate,11,Centura College-Virginia Beach,Virginia Beach,51810,Private for-profit,2019-20
+2020,437769,Other health programs,Certificate,3,Chester Career College,CHESTER,51041,Private for-profit,2019-20
+2020,455983,Other health programs,Certificate,4,Columbia College,Vienna,51059,Private for-profit,2019-20
+2020,248934,Other health programs,Certificate,32,ECPI University,Virginia Beach,51810,Private for-profit,2019-20
+2020,441858,Other health programs,Certificate,6,Eastern Virginia Career College,Fredericksburg,51177,Private for-profit,2019-20
+2020,233329,Other health programs,Certificate,16,Fortis College-Norfolk,Norfolk,51710,Private for-profit,2019-20
+2020,382957,Other health programs,Certificate,18,Fortis College-Richmond,Richmond,51087,Private for-profit,2019-20
+2020,232414,Other health programs,Certificate,4,J Sargeant Reynolds Community College,Richmond,51087,Public,2019-20
+2020,232557,Other health programs,Certificate,20,Liberty University,Lynchburg,51680,Private nonprofit,2019-20
+2020,494621,Other health programs,Certificate,21,Lotus Professional College,Richmond,51087,Private for-profit,2019-20
+2020,232946,Other health programs,Certificate,22,Northern Virginia Community College,Annandale,51059,Public,2019-20
+2020,461412,Other health programs,Certificate,114,Northern Virginia School of Therapeutic Massage,Falls Church,51059,Private for-profit,2019-20
+2020,232982,Other health programs,Doctorate,3,Old Dominion University,Norfolk,51710,Public,2019-20
+2020,234030,Other health programs,Doctorate,12,Virginia Commonwealth University,Richmond,51760,Public,2019-20
+2020,449922,Pharmacy,Doctorate,71,Appalachian College of Pharmacy,Oakwood,51027,Private nonprofit,2019-20
+2020,232265,Pharmacy,Doctorate,51,Hampton University,Hampton,51650,Private nonprofit,2019-20
+2020,233541,Pharmacy,Doctorate,120,Shenandoah University,Winchester,51840,Private nonprofit,2019-20
+2020,234030,Pharmacy,Doctorate,132,Virginia Commonwealth University,Richmond,51760,Public,2019-20
+2020,232609,Physician assistants,Doctorate,284,University of Lynchburg,Lynchburg,51680,Private nonprofit,2019-20
+2020,437769,Practical nursing and nursing assistants,Certificate,30,Chester Career College,CHESTER,51041,Private for-profit,2019-20
+2020,231882,Practical nursing and nursing assistants,Certificate,36,Danville Community College,Danville,51590,Public,2019-20
+2020,232052,Practical nursing and nursing assistants,Certificate,31,Eastern Shore Community College,Melfa,51001,Public,2019-20
+2020,232195,Practical nursing and nursing assistants,Certificate,3,Germanna Community College,Locust Grove,51137,Public,2019-20
+2020,232788,Practical nursing and nursing assistants,Certificate,41,Mountain Empire Community College,Big Stone Gap,51195,Public,2019-20
+2020,233019,Practical nursing and nursing assistants,Certificate,1,Patrick & Henry Community College,Martinsville,51089,Public,2019-20
+2020,233037,Practical nursing and nursing assistants,Certificate,1,Paul D Camp Community College,Franklin,51620,Public,2019-20
+2020,233310,Practical nursing and nursing assistants,Certificate,95,Rappahannock Community College,Glenns,51073,Public,2019-20
+2020,233639,Practical nursing and nursing assistants,Certificate,124,Southside Virginia Community College,Alberta,51025,Public,2019-20
+2020,233772,Practical nursing and nursing assistants,Certificate,10,Tidewater Community College,Norfolk,51710,Public,2019-20
+2020,233903,Practical nursing and nursing assistants,Certificate,2,Virginia Highlands Community College,Abingdon,51191,Public,2019-20
+2020,233949,Practical nursing and nursing assistants,Certificate,5,Virginia Western Community College,Roanoke,51770,Public,2019-20
+2020,232186,Public health,Doctorate,3,George Mason University,Fairfax,51059,Public,2019-20
+2020,233277,Public health,Doctorate,8,Radford University,Radford,51750,Public,2019-20
+2020,234030,Public health,Doctorate,3,Virginia Commonwealth University,Richmond,51760,Public,2019-20
+2020,231536,Registered nursing,Certificate,25,Blue Ridge Community College,Weyers Cave,51015,Public,2019-20
+2020,232450,Registered nursing,Certificate,17,Brightpoint Community College,Chester,51041,Public,2019-20
+2020,231697,Registered nursing,Certificate,139,Central Virginia Community College,Lynchburg,51680,Public,2019-20
+2020,232186,Registered nursing,Doctorate,34,George Mason University,Fairfax,51059,Public,2019-20
+2020,232265,Registered nursing,Doctorate,1,Hampton University,Hampton,51650,Private nonprofit,2019-20
+2020,232423,Registered nursing,Doctorate,14,James Madison University,Harrisonburg,51660,Public,2019-20
+2020,232557,Registered nursing,Doctorate,25,Liberty University,Lynchburg,51680,Private nonprofit,2019-20
+2020,232982,Registered nursing,Doctorate,30,Old Dominion University,Norfolk,51710,Public,2019-20
+2020,233019,Registered nursing,Certificate,3,Patrick & Henry Community College,Martinsville,51089,Public,2019-20
+2020,233037,Registered nursing,Certificate,5,Paul D Camp Community College,Franklin,51620,Public,2019-20
+2020,233277,Registered nursing,Doctorate,6,Radford University,Radford,51750,Public,2019-20
+2020,233310,Registered nursing,Certificate,92,Rappahannock Community College,Glenns,51073,Public,2019-20
+2020,233541,Registered nursing,Doctorate,2,Shenandoah University,Winchester,51840,Private nonprofit,2019-20
+2020,234076,Registered nursing,Doctorate,26,University of Virginia-Main Campus,Charlottesville,51003,Public,2019-20
+2020,234030,Registered nursing,Doctorate,60,Virginia Commonwealth University,Richmond,51760,Public,2019-20
+2020,233754,Registered nursing,Certificate,37,Virginia Peninsula Community College,Hampton,51650,Public,2019-20
+2020,232025,Therapy and rehabilitation,Doctorate,32,Emory & Henry University,Emory,51191,Private nonprofit,2019-20
+2020,232265,Therapy and rehabilitation,Doctorate,18,Hampton University,Hampton,51650,Private nonprofit,2019-20
+2020,232423,Therapy and rehabilitation,Doctorate,7,James Madison University,Harrisonburg,51660,Public,2019-20
+2020,232672,Therapy and rehabilitation,Doctorate,60,Mary Baldwin University,Staunton,51790,Private nonprofit,2019-20
+2020,232706,Therapy and rehabilitation,Doctorate,35,Marymount University,Arlington,51013,Private nonprofit,2019-20
+2020,232982,Therapy and rehabilitation,Doctorate,39,Old Dominion University,Norfolk,51710,Public,2019-20
+2020,233277,Therapy and rehabilitation,Doctorate,38,Radford University,Radford,51750,Public,2019-20
+2020,233541,Therapy and rehabilitation,Doctorate,82,Shenandoah University,Winchester,51840,Private nonprofit,2019-20
+2020,232609,Therapy and rehabilitation,Doctorate,46,University of Lynchburg,Lynchburg,51680,Private nonprofit,2019-20
+2020,234030,Therapy and rehabilitation,Doctorate,94,Virginia Commonwealth University,Richmond,51760,Public,2019-20
+2021,231536,Behavioral health,Certificate,24,Blue Ridge Community College,Weyers Cave,51015,Public,2020-21
+2021,232450,Behavioral health,Certificate,8,Brightpoint Community College,Chester,51041,Public,2020-21
+2021,232195,Behavioral health,Certificate,7,Germanna Community College,Locust Grove,51137,Public,2020-21
+2021,232414,Behavioral health,Certificate,21,J Sargeant Reynolds Community College,Richmond,51087,Public,2020-21
+2021,232557,Behavioral health,Certificate,14,Liberty University,Lynchburg,51680,Private nonprofit,2020-21
+2021,232706,Behavioral health,Doctorate,1,Marymount University,Arlington,51013,Private nonprofit,2020-21
+2021,233639,Behavioral health,Certificate,14,Southside Virginia Community College,Alberta,51025,Public,2020-21
+2021,233903,Behavioral health,Certificate,3,Virginia Highlands Community College,Abingdon,51191,Public,2020-21
+2021,233754,Behavioral health,Certificate,14,Virginia Peninsula Community College,Hampton,51650,Public,2020-21
+2021,233949,Behavioral health,Certificate,5,Virginia Western Community College,Roanoke,51770,Public,2020-21
+2021,234377,Behavioral health,Certificate,25,Wytheville Community College,Wytheville,51197,Public,2020-21
+2021,232797,Clinical laboratory science,Certificate,42,American National University,Salem,51775,Private for-profit,2020-21
+2021,231882,Clinical laboratory science,Certificate,2,Danville Community College,Danville,51590,Public,2020-21
+2021,232575,Clinical laboratory science,Certificate,3,Laurel Ridge Community College,Middletown,51069,Public,2020-21
+2021,232788,Clinical laboratory science,Certificate,22,Mountain Empire Community College,Big Stone Gap,51195,Public,2020-21
+2021,232946,Clinical laboratory science,Certificate,14,Northern Virginia Community College,Annandale,51059,Public,2020-21
+2021,233037,Clinical laboratory science,Certificate,8,Paul D Camp Community College,Franklin,51620,Public,2020-21
+2021,233310,Clinical laboratory science,Certificate,3,Rappahannock Community College,Glenns,51073,Public,2020-21
+2021,233648,Clinical laboratory science,Certificate,4,Southwest Virginia Community College,Cedar Bluff,51185,Public,2020-21
+2021,233772,Clinical laboratory science,Certificate,25,Tidewater Community College,Norfolk,51710,Public,2020-21
+2021,233949,Clinical laboratory science,Certificate,20,Virginia Western Community College,Roanoke,51770,Public,2020-21
+2021,234377,Clinical laboratory science,Certificate,8,Wytheville Community College,Wytheville,51197,Public,2020-21
+2021,231882,Dental hygiene and assisting,Certificate,15,Danville Community College,Danville,51590,Public,2020-21
+2021,232195,Dental hygiene and assisting,Certificate,6,Germanna Community College,Locust Grove,51137,Public,2020-21
+2021,232414,Dental hygiene and assisting,Certificate,2,J Sargeant Reynolds Community College,Richmond,51087,Public,2020-21
+2021,232788,Dental hygiene and assisting,Certificate,17,Mountain Empire Community College,Big Stone Gap,51195,Public,2020-21
+2021,233754,Dental hygiene and assisting,Certificate,13,Virginia Peninsula Community College,Hampton,51650,Public,2020-21
+2021,233949,Dental hygiene and assisting,Certificate,3,Virginia Western Community College,Roanoke,51770,Public,2020-21
+2021,234377,Dental hygiene and assisting,Certificate,20,Wytheville Community College,Wytheville,51197,Public,2020-21
+2021,234030,Dentistry,Doctorate,108,Virginia Commonwealth University,Richmond,51760,Public,2020-21
+2021,231536,Health administration and records,Certificate,6,Blue Ridge Community College,Weyers Cave,51015,Public,2020-21
+2021,231697,Health administration and records,Certificate,10,Central Virginia Community College,Lynchburg,51680,Public,2020-21
+2021,377458,Health administration and records,Certificate,21,Centura College-Norfolk,Norfolk,51710,Private for-profit,2020-21
+2021,231882,Health administration and records,Certificate,17,Danville Community College,Danville,51590,Public,2020-21
+2021,232052,Health administration and records,Certificate,2,Eastern Shore Community College,Melfa,51001,Public,2020-21
+2021,231970,Health administration and records,Doctorate,32,Eastern Virginia Medical School,Norfolk,51710,Public,2020-21
+2021,232414,Health administration and records,Certificate,24,J Sargeant Reynolds Community College,Richmond,51087,Public,2020-21
+2021,232575,Health administration and records,Certificate,10,Laurel Ridge Community College,Middletown,51069,Public,2020-21
+2021,232557,Health administration and records,Certificate,1,Liberty University,Lynchburg,51680,Private nonprofit,2020-21
+2021,232788,Health administration and records,Certificate,13,Mountain Empire Community College,Big Stone Gap,51195,Public,2020-21
+2021,232867,Health administration and records,Certificate,12,New River Community College,Dublin,51155,Public,2020-21
+2021,232946,Health administration and records,Certificate,7,Northern Virginia Community College,Annandale,51059,Public,2020-21
+2021,233037,Health administration and records,Certificate,1,Paul D Camp Community College,Franklin,51620,Public,2020-21
+2021,233116,Health administration and records,Certificate,9,Piedmont Virginia Community College,Charlottesville,51003,Public,2020-21
+2021,233639,Health administration and records,Certificate,7,Southside Virginia Community College,Alberta,51025,Public,2020-21
+2021,233648,Health administration and records,Certificate,18,Southwest Virginia Community College,Cedar Bluff,51185,Public,2020-21
+2021,233772,Health administration and records,Certificate,35,Tidewater Community College,Norfolk,51710,Public,2020-21
+2021,234030,Health administration and records,Doctorate,3,Virginia Commonwealth University,Richmond,51760,Public,2020-21
+2021,233903,Health administration and records,Certificate,22,Virginia Highlands Community College,Abingdon,51191,Public,2020-21
+2021,233754,Health administration and records,Certificate,3,Virginia Peninsula Community College,Hampton,51650,Public,2020-21
+2021,233949,Health administration and records,Certificate,56,Virginia Western Community College,Roanoke,51770,Public,2020-21
+2021,234377,Health administration and records,Certificate,10,Wytheville Community College,Wytheville,51197,Public,2020-21
+2021,231536,"Imaging, surgical and emergency care",Certificate,26,Blue Ridge Community College,Weyers Cave,51015,Public,2020-21
+2021,232450,"Imaging, surgical and emergency care",Certificate,2,Brightpoint Community College,Chester,51041,Public,2020-21
+2021,231697,"Imaging, surgical and emergency care",Certificate,46,Central Virginia Community College,Lynchburg,51680,Public,2020-21
+2021,231882,"Imaging, surgical and emergency care",Certificate,24,Danville Community College,Danville,51590,Public,2020-21
+2021,232195,"Imaging, surgical and emergency care",Certificate,86,Germanna Community College,Locust Grove,51137,Public,2020-21
+2021,232414,"Imaging, surgical and emergency care",Certificate,30,J Sargeant Reynolds Community College,Richmond,51087,Public,2020-21
+2021,232575,"Imaging, surgical and emergency care",Certificate,165,Laurel Ridge Community College,Middletown,51069,Public,2020-21
+2021,232788,"Imaging, surgical and emergency care",Certificate,164,Mountain Empire Community College,Big Stone Gap,51195,Public,2020-21
+2021,232946,"Imaging, surgical and emergency care",Certificate,12,Northern Virginia Community College,Annandale,51059,Public,2020-21
+2021,233019,"Imaging, surgical and emergency care",Certificate,8,Patrick & Henry Community College,Martinsville,51089,Public,2020-21
+2021,233037,"Imaging, surgical and emergency care",Certificate,4,Paul D Camp Community College,Franklin,51620,Public,2020-21
+2021,233116,"Imaging, surgical and emergency care",Certificate,192,Piedmont Virginia Community College,Charlottesville,51003,Public,2020-21
+2021,233310,"Imaging, surgical and emergency care",Certificate,1,Rappahannock Community College,Glenns,51073,Public,2020-21
+2021,233639,"Imaging, surgical and emergency care",Certificate,36,Southside Virginia Community College,Alberta,51025,Public,2020-21
+2021,233648,"Imaging, surgical and emergency care",Certificate,31,Southwest Virginia Community College,Cedar Bluff,51185,Public,2020-21
+2021,233772,"Imaging, surgical and emergency care",Certificate,38,Tidewater Community College,Norfolk,51710,Public,2020-21
+2021,233754,"Imaging, surgical and emergency care",Certificate,1,Virginia Peninsula Community College,Hampton,51650,Public,2020-21
+2021,233949,"Imaging, surgical and emergency care",Certificate,36,Virginia Western Community College,Roanoke,51770,Public,2020-21
+2021,234377,"Imaging, surgical and emergency care",Certificate,127,Wytheville Community College,Wytheville,51197,Public,2020-21
+2021,231970,Medicine (MD and DO),Doctorate,144,Eastern Virginia Medical School,Norfolk,51710,Public,2020-21
+2021,442806,Medicine (MD and DO),Doctorate,475,Edward Via College of Osteopathic Medicine,Blacksburg,51121,Private nonprofit,2020-21
+2021,232557,Medicine (MD and DO),Doctorate,136,Liberty University,Lynchburg,51680,Private nonprofit,2020-21
+2021,234076,Medicine (MD and DO),Doctorate,148,University of Virginia-Main Campus,Charlottesville,51003,Public,2020-21
+2021,234030,Medicine (MD and DO),Doctorate,203,Virginia Commonwealth University,Richmond,51760,Public,2020-21
+2021,233921,Medicine (MD and DO),Doctorate,38,Virginia Polytechnic Institute and State University,Blacksburg,51121,Public,2020-21
+2021,492643,Other health programs,Certificate,95,American Massage & Bodywork Institute,Vienna,51059,Private for-profit,2020-21
+2021,448257,Other health programs,Certificate,2,Avi Career Training,Great Falls,51059,Private for-profit,2020-21
+2021,232450,Other health programs,Certificate,10,Brightpoint Community College,Chester,51041,Public,2020-21
+2021,430306,Other health programs,Certificate,33,Cayce/Reilly School of Massage,Virginia Beach,51810,Private nonprofit,2020-21
+2021,420024,Other health programs,Certificate,34,Centura College-Chesapeake,Chesapeake,51550,Private for-profit,2020-21
+2021,377449,Other health programs,Certificate,14,Centura College-Newport News,Newport News,51700,Private for-profit,2020-21
+2021,437769,Other health programs,Certificate,6,Chester Career College,CHESTER,51041,Private for-profit,2020-21
+2021,455983,Other health programs,Certificate,3,Columbia College,Vienna,51059,Private for-profit,2020-21
+2021,248934,Other health programs,Certificate,22,ECPI University,Virginia Beach,51810,Private for-profit,2020-21
+2021,441858,Other health programs,Certificate,7,Eastern Virginia Career College,Fredericksburg,51177,Private for-profit,2020-21
+2021,233329,Other health programs,Certificate,7,Fortis College-Norfolk,Norfolk,51710,Private for-profit,2020-21
+2021,382957,Other health programs,Certificate,14,Fortis College-Richmond,Richmond,51087,Private for-profit,2020-21
+2021,232414,Other health programs,Certificate,4,J Sargeant Reynolds Community College,Richmond,51087,Public,2020-21
+2021,232557,Other health programs,Certificate,19,Liberty University,Lynchburg,51680,Private nonprofit,2020-21
+2021,494621,Other health programs,Certificate,28,Lotus Professional College,Richmond,51087,Private for-profit,2020-21
+2021,232946,Other health programs,Certificate,1,Northern Virginia Community College,Annandale,51059,Public,2020-21
+2021,461412,Other health programs,Certificate,152,Northern Virginia School of Therapeutic Massage,Falls Church,51059,Private for-profit,2020-21
+2021,232982,Other health programs,Doctorate,4,Old Dominion University,Norfolk,51710,Public,2020-21
+2021,234030,Other health programs,Doctorate,9,Virginia Commonwealth University,Richmond,51760,Public,2020-21
+2021,490106,Other health programs,Doctorate,32,Virginia University of Integrative Medicine,Vienna,51059,Private nonprofit,2020-21
+2021,449922,Pharmacy,Doctorate,55,Appalachian College of Pharmacy,Oakwood,51027,Private nonprofit,2020-21
+2021,232265,Pharmacy,Doctorate,36,Hampton University,Hampton,51650,Private nonprofit,2020-21
+2021,233541,Pharmacy,Doctorate,159,Shenandoah University,Winchester,51840,Private nonprofit,2020-21
+2021,234030,Pharmacy,Doctorate,128,Virginia Commonwealth University,Richmond,51760,Public,2020-21
+2021,232609,Physician assistants,Doctorate,283,University of Lynchburg,Lynchburg,51680,Private nonprofit,2020-21
+2021,231536,Practical nursing and nursing assistants,Certificate,1,Blue Ridge Community College,Weyers Cave,51015,Public,2020-21
+2021,437769,Practical nursing and nursing assistants,Certificate,35,Chester Career College,CHESTER,51041,Private for-profit,2020-21
+2021,231882,Practical nursing and nursing assistants,Certificate,34,Danville Community College,Danville,51590,Public,2020-21
+2021,232052,Practical nursing and nursing assistants,Certificate,5,Eastern Shore Community College,Melfa,51001,Public,2020-21
+2021,232195,Practical nursing and nursing assistants,Certificate,2,Germanna Community College,Locust Grove,51137,Public,2020-21
+2021,232414,Practical nursing and nursing assistants,Certificate,1,J Sargeant Reynolds Community College,Richmond,51087,Public,2020-21
+2021,232575,Practical nursing and nursing assistants,Certificate,2,Laurel Ridge Community College,Middletown,51069,Public,2020-21
+2021,232788,Practical nursing and nursing assistants,Certificate,18,Mountain Empire Community College,Big Stone Gap,51195,Public,2020-21
+2021,233019,Practical nursing and nursing assistants,Certificate,1,Patrick & Henry Community College,Martinsville,51089,Public,2020-21
+2021,233037,Practical nursing and nursing assistants,Certificate,1,Paul D Camp Community College,Franklin,51620,Public,2020-21
+2021,233310,Practical nursing and nursing assistants,Certificate,84,Rappahannock Community College,Glenns,51073,Public,2020-21
+2021,233639,Practical nursing and nursing assistants,Certificate,93,Southside Virginia Community College,Alberta,51025,Public,2020-21
+2021,233772,Practical nursing and nursing assistants,Certificate,7,Tidewater Community College,Norfolk,51710,Public,2020-21
+2021,233949,Practical nursing and nursing assistants,Certificate,1,Virginia Western Community College,Roanoke,51770,Public,2020-21
+2021,232186,Public health,Doctorate,3,George Mason University,Fairfax,51059,Public,2020-21
+2021,233277,Public health,Doctorate,10,Radford University,Radford,51750,Public,2020-21
+2021,234030,Public health,Doctorate,7,Virginia Commonwealth University,Richmond,51760,Public,2020-21
+2021,231536,Registered nursing,Certificate,88,Blue Ridge Community College,Weyers Cave,51015,Public,2020-21
+2021,232450,Registered nursing,Certificate,10,Brightpoint Community College,Chester,51041,Public,2020-21
+2021,231697,Registered nursing,Certificate,145,Central Virginia Community College,Lynchburg,51680,Public,2020-21
+2021,232043,Registered nursing,Doctorate,4,Eastern Mennonite University,Harrisonburg,51660,Private nonprofit,2020-21
+2021,232186,Registered nursing,Doctorate,36,George Mason University,Fairfax,51059,Public,2020-21
+2021,232195,Registered nursing,Certificate,1,Germanna Community College,Locust Grove,51137,Public,2020-21
+2021,232265,Registered nursing,Doctorate,4,Hampton University,Hampton,51650,Private nonprofit,2020-21
+2021,232414,Registered nursing,Certificate,2,J Sargeant Reynolds Community College,Richmond,51087,Public,2020-21
+2021,232423,Registered nursing,Doctorate,9,James Madison University,Harrisonburg,51660,Public,2020-21
+2021,232557,Registered nursing,Doctorate,42,Liberty University,Lynchburg,51680,Private nonprofit,2020-21
+2021,232706,Registered nursing,Doctorate,1,Marymount University,Arlington,51013,Private nonprofit,2020-21
+2021,232982,Registered nursing,Doctorate,44,Old Dominion University,Norfolk,51710,Public,2020-21
+2021,233019,Registered nursing,Certificate,1,Patrick & Henry Community College,Martinsville,51089,Public,2020-21
+2021,233037,Registered nursing,Certificate,3,Paul D Camp Community College,Franklin,51620,Public,2020-21
+2021,233277,Registered nursing,Doctorate,10,Radford University,Radford,51750,Public,2020-21
+2021,233310,Registered nursing,Certificate,44,Rappahannock Community College,Glenns,51073,Public,2020-21
+2021,233541,Registered nursing,Doctorate,9,Shenandoah University,Winchester,51840,Private nonprofit,2020-21
+2021,234076,Registered nursing,Doctorate,20,University of Virginia-Main Campus,Charlottesville,51003,Public,2020-21
+2021,234030,Registered nursing,Doctorate,58,Virginia Commonwealth University,Richmond,51760,Public,2020-21
+2021,233754,Registered nursing,Certificate,27,Virginia Peninsula Community College,Hampton,51650,Public,2020-21
+2021,233949,Registered nursing,Certificate,4,Virginia Western Community College,Roanoke,51770,Public,2020-21
+2021,232025,Therapy and rehabilitation,Doctorate,32,Emory & Henry University,Emory,51191,Private nonprofit,2020-21
+2021,232265,Therapy and rehabilitation,Doctorate,25,Hampton University,Hampton,51650,Private nonprofit,2020-21
+2021,232423,Therapy and rehabilitation,Doctorate,8,James Madison University,Harrisonburg,51660,Public,2020-21
+2021,232672,Therapy and rehabilitation,Doctorate,70,Mary Baldwin University,Staunton,51790,Private nonprofit,2020-21
+2021,232706,Therapy and rehabilitation,Doctorate,37,Marymount University,Arlington,51013,Private nonprofit,2020-21
+2021,232982,Therapy and rehabilitation,Doctorate,39,Old Dominion University,Norfolk,51710,Public,2020-21
+2021,233277,Therapy and rehabilitation,Doctorate,28,Radford University,Radford,51750,Public,2020-21
+2021,233541,Therapy and rehabilitation,Doctorate,97,Shenandoah University,Winchester,51840,Private nonprofit,2020-21
+2021,232609,Therapy and rehabilitation,Doctorate,48,University of Lynchburg,Lynchburg,51680,Private nonprofit,2020-21
+2021,234030,Therapy and rehabilitation,Doctorate,95,Virginia Commonwealth University,Richmond,51760,Public,2020-21
+2022,231536,Behavioral health,Certificate,40,Blue Ridge Community College,Weyers Cave,51015,Public,2021-22
+2022,232450,Behavioral health,Certificate,8,Brightpoint Community College,Chester,51041,Public,2021-22
+2022,232195,Behavioral health,Certificate,8,Germanna Community College,Locust Grove,51137,Public,2021-22
+2022,232414,Behavioral health,Certificate,17,J Sargeant Reynolds Community College,Richmond,51087,Public,2021-22
+2022,232557,Behavioral health,Certificate,7,Liberty University,Lynchburg,51680,Private nonprofit,2021-22
+2022,233019,Behavioral health,Certificate,4,Patrick & Henry Community College,Martinsville,51089,Public,2021-22
+2022,233639,Behavioral health,Certificate,3,Southside Virginia Community College,Alberta,51025,Public,2021-22
+2022,233903,Behavioral health,Certificate,10,Virginia Highlands Community College,Abingdon,51191,Public,2021-22
+2022,233754,Behavioral health,Certificate,20,Virginia Peninsula Community College,Hampton,51650,Public,2021-22
+2022,233949,Behavioral health,Certificate,44,Virginia Western Community College,Roanoke,51770,Public,2021-22
+2022,234377,Behavioral health,Certificate,12,Wytheville Community College,Wytheville,51197,Public,2021-22
+2022,437769,Clinical laboratory science,Certificate,10,Chester Career College,CHESTER,51041,Private for-profit,2021-22
+2022,231882,Clinical laboratory science,Certificate,13,Danville Community College,Danville,51590,Public,2021-22
+2022,232414,Clinical laboratory science,Certificate,6,J Sargeant Reynolds Community College,Richmond,51087,Public,2021-22
+2022,232575,Clinical laboratory science,Certificate,3,Laurel Ridge Community College,Middletown,51069,Public,2021-22
+2022,232788,Clinical laboratory science,Certificate,19,Mountain Empire Community College,Big Stone Gap,51195,Public,2021-22
+2022,232946,Clinical laboratory science,Certificate,18,Northern Virginia Community College,Annandale,51059,Public,2021-22
+2022,233037,Clinical laboratory science,Certificate,1,Paul D Camp Community College,Franklin,51620,Public,2021-22
+2022,233310,Clinical laboratory science,Certificate,6,Rappahannock Community College,Glenns,51073,Public,2021-22
+2022,233648,Clinical laboratory science,Certificate,8,Southwest Virginia Community College,Cedar Bluff,51185,Public,2021-22
+2022,233772,Clinical laboratory science,Certificate,13,Tidewater Community College,Norfolk,51710,Public,2021-22
+2022,233949,Clinical laboratory science,Certificate,28,Virginia Western Community College,Roanoke,51770,Public,2021-22
+2022,234377,Clinical laboratory science,Certificate,13,Wytheville Community College,Wytheville,51197,Public,2021-22
+2022,231882,Dental hygiene and assisting,Certificate,9,Danville Community College,Danville,51590,Public,2021-22
+2022,232195,Dental hygiene and assisting,Certificate,5,Germanna Community College,Locust Grove,51137,Public,2021-22
+2022,232788,Dental hygiene and assisting,Certificate,16,Mountain Empire Community College,Big Stone Gap,51195,Public,2021-22
+2022,233754,Dental hygiene and assisting,Certificate,10,Virginia Peninsula Community College,Hampton,51650,Public,2021-22
+2022,233949,Dental hygiene and assisting,Certificate,4,Virginia Western Community College,Roanoke,51770,Public,2021-22
+2022,234377,Dental hygiene and assisting,Certificate,19,Wytheville Community College,Wytheville,51197,Public,2021-22
+2022,234030,Dentistry,Doctorate,104,Virginia Commonwealth University,Richmond,51760,Public,2021-22
+2022,231536,Health administration and records,Certificate,8,Blue Ridge Community College,Weyers Cave,51015,Public,2021-22
+2022,231697,Health administration and records,Certificate,15,Central Virginia Community College,Lynchburg,51680,Public,2021-22
+2022,377458,Health administration and records,Certificate,21,Centura College-Norfolk,Norfolk,51710,Private for-profit,2021-22
+2022,231882,Health administration and records,Certificate,19,Danville Community College,Danville,51590,Public,2021-22
+2022,232052,Health administration and records,Certificate,2,Eastern Shore Community College,Melfa,51001,Public,2021-22
+2022,231970,Health administration and records,Doctorate,26,Eastern Virginia Medical School,Norfolk,51710,Public,2021-22
+2022,232414,Health administration and records,Certificate,38,J Sargeant Reynolds Community College,Richmond,51087,Public,2021-22
+2022,232575,Health administration and records,Certificate,7,Laurel Ridge Community College,Middletown,51069,Public,2021-22
+2022,232557,Health administration and records,Certificate,15,Liberty University,Lynchburg,51680,Private nonprofit,2021-22
+2022,232788,Health administration and records,Certificate,4,Mountain Empire Community College,Big Stone Gap,51195,Public,2021-22
+2022,232867,Health administration and records,Certificate,16,New River Community College,Dublin,51155,Public,2021-22
+2022,232946,Health administration and records,Certificate,11,Northern Virginia Community College,Annandale,51059,Public,2021-22
+2022,233019,Health administration and records,Certificate,2,Patrick & Henry Community College,Martinsville,51089,Public,2021-22
+2022,233037,Health administration and records,Certificate,4,Paul D Camp Community College,Franklin,51620,Public,2021-22
+2022,233116,Health administration and records,Certificate,6,Piedmont Virginia Community College,Charlottesville,51003,Public,2021-22
+2022,233639,Health administration and records,Certificate,19,Southside Virginia Community College,Alberta,51025,Public,2021-22
+2022,233648,Health administration and records,Certificate,16,Southwest Virginia Community College,Cedar Bluff,51185,Public,2021-22
+2022,233772,Health administration and records,Certificate,27,Tidewater Community College,Norfolk,51710,Public,2021-22
+2022,234030,Health administration and records,Doctorate,2,Virginia Commonwealth University,Richmond,51760,Public,2021-22
+2022,233903,Health administration and records,Certificate,24,Virginia Highlands Community College,Abingdon,51191,Public,2021-22
+2022,233754,Health administration and records,Certificate,7,Virginia Peninsula Community College,Hampton,51650,Public,2021-22
+2022,233949,Health administration and records,Certificate,54,Virginia Western Community College,Roanoke,51770,Public,2021-22
+2022,234377,Health administration and records,Certificate,20,Wytheville Community College,Wytheville,51197,Public,2021-22
+2022,231536,"Imaging, surgical and emergency care",Certificate,38,Blue Ridge Community College,Weyers Cave,51015,Public,2021-22
+2022,231697,"Imaging, surgical and emergency care",Certificate,22,Central Virginia Community College,Lynchburg,51680,Public,2021-22
+2022,231882,"Imaging, surgical and emergency care",Certificate,37,Danville Community College,Danville,51590,Public,2021-22
+2022,232195,"Imaging, surgical and emergency care",Certificate,155,Germanna Community College,Locust Grove,51137,Public,2021-22
+2022,232414,"Imaging, surgical and emergency care",Certificate,55,J Sargeant Reynolds Community College,Richmond,51087,Public,2021-22
+2022,232575,"Imaging, surgical and emergency care",Certificate,173,Laurel Ridge Community College,Middletown,51069,Public,2021-22
+2022,232788,"Imaging, surgical and emergency care",Certificate,189,Mountain Empire Community College,Big Stone Gap,51195,Public,2021-22
+2022,232946,"Imaging, surgical and emergency care",Certificate,3,Northern Virginia Community College,Annandale,51059,Public,2021-22
+2022,233019,"Imaging, surgical and emergency care",Certificate,21,Patrick & Henry Community College,Martinsville,51089,Public,2021-22
+2022,233116,"Imaging, surgical and emergency care",Certificate,145,Piedmont Virginia Community College,Charlottesville,51003,Public,2021-22
+2022,233310,"Imaging, surgical and emergency care",Certificate,9,Rappahannock Community College,Glenns,51073,Public,2021-22
+2022,233639,"Imaging, surgical and emergency care",Certificate,36,Southside Virginia Community College,Alberta,51025,Public,2021-22
+2022,233648,"Imaging, surgical and emergency care",Certificate,22,Southwest Virginia Community College,Cedar Bluff,51185,Public,2021-22
+2022,233772,"Imaging, surgical and emergency care",Certificate,56,Tidewater Community College,Norfolk,51710,Public,2021-22
+2022,233903,"Imaging, surgical and emergency care",Certificate,6,Virginia Highlands Community College,Abingdon,51191,Public,2021-22
+2022,233754,"Imaging, surgical and emergency care",Certificate,14,Virginia Peninsula Community College,Hampton,51650,Public,2021-22
+2022,233949,"Imaging, surgical and emergency care",Certificate,13,Virginia Western Community College,Roanoke,51770,Public,2021-22
+2022,234377,"Imaging, surgical and emergency care",Certificate,9,Wytheville Community College,Wytheville,51197,Public,2021-22
+2022,232797,Medical assisting and health aides,Certificate,34,American National University,Salem,51775,Private for-profit,2021-22
+2022,441858,Medical assisting and health aides,Certificate,17,Eastern Virginia Career College,Fredericksburg,51177,Private for-profit,2021-22
+2022,233949,Medical assisting and health aides,Certificate,2,Virginia Western Community College,Roanoke,51770,Public,2021-22
+2022,231970,Medicine (MD and DO),Doctorate,145,Eastern Virginia Medical School,Norfolk,51710,Public,2021-22
+2022,442806,Medicine (MD and DO),Doctorate,470,Edward Via College of Osteopathic Medicine,Blacksburg,51121,Private nonprofit,2021-22
+2022,232557,Medicine (MD and DO),Doctorate,144,Liberty University,Lynchburg,51680,Private nonprofit,2021-22
+2022,234076,Medicine (MD and DO),Doctorate,165,University of Virginia-Main Campus,Charlottesville,51003,Public,2021-22
+2022,234030,Medicine (MD and DO),Doctorate,179,Virginia Commonwealth University,Richmond,51760,Public,2021-22
+2022,233921,Medicine (MD and DO),Doctorate,41,Virginia Polytechnic Institute and State University,Blacksburg,51121,Public,2021-22
+2022,492643,Other health programs,Certificate,81,American Massage & Bodywork Institute,Vienna,51059,Private for-profit,2021-22
+2022,232450,Other health programs,Certificate,6,Brightpoint Community College,Chester,51041,Public,2021-22
+2022,430306,Other health programs,Certificate,44,Cayce/Reilly School of Massage,Virginia Beach,51810,Private nonprofit,2021-22
+2022,420024,Other health programs,Certificate,28,Centura College-Chesapeake,Chesapeake,51550,Private for-profit,2021-22
+2022,377449,Other health programs,Certificate,40,Centura College-Newport News,Newport News,51700,Private for-profit,2021-22
+2022,437769,Other health programs,Certificate,2,Chester Career College,CHESTER,51041,Private for-profit,2021-22
+2022,455983,Other health programs,Certificate,56,Columbia College,Vienna,51059,Private for-profit,2021-22
+2022,248934,Other health programs,Certificate,31,ECPI University,Virginia Beach,51810,Private for-profit,2021-22
+2022,441858,Other health programs,Certificate,3,Eastern Virginia Career College,Fredericksburg,51177,Private for-profit,2021-22
+2022,233329,Other health programs,Certificate,8,Fortis College-Norfolk,Norfolk,51710,Private for-profit,2021-22
+2022,382957,Other health programs,Certificate,10,Fortis College-Richmond,Richmond,51087,Private for-profit,2021-22
+2022,232414,Other health programs,Certificate,8,J Sargeant Reynolds Community College,Richmond,51087,Public,2021-22
+2022,232557,Other health programs,Certificate,18,Liberty University,Lynchburg,51680,Private nonprofit,2021-22
+2022,494621,Other health programs,Certificate,37,Lotus Professional College,Richmond,51087,Private for-profit,2021-22
+2022,461412,Other health programs,Certificate,119,Northern Virginia School of Therapeutic Massage,Falls Church,51059,Private for-profit,2021-22
+2022,232982,Other health programs,Doctorate,2,Old Dominion University,Norfolk,51710,Public,2021-22
+2022,234030,Other health programs,Doctorate,5,Virginia Commonwealth University,Richmond,51760,Public,2021-22
+2022,490106,Other health programs,Doctorate,19,Virginia University of Integrative Medicine,Vienna,51059,Private nonprofit,2021-22
+2022,449922,Pharmacy,Doctorate,60,Appalachian College of Pharmacy,Oakwood,51027,Private nonprofit,2021-22
+2022,232265,Pharmacy,Doctorate,20,Hampton University,Hampton,51650,Private nonprofit,2021-22
+2022,233541,Pharmacy,Doctorate,152,Shenandoah University,Winchester,51840,Private nonprofit,2021-22
+2022,234030,Pharmacy,Doctorate,121,Virginia Commonwealth University,Richmond,51760,Public,2021-22
+2022,232609,Physician assistants,Doctorate,346,University of Lynchburg,Lynchburg,51680,Private nonprofit,2021-22
+2022,231536,Practical nursing and nursing assistants,Certificate,3,Blue Ridge Community College,Weyers Cave,51015,Public,2021-22
+2022,437769,Practical nursing and nursing assistants,Certificate,30,Chester Career College,CHESTER,51041,Private for-profit,2021-22
+2022,231882,Practical nursing and nursing assistants,Certificate,22,Danville Community College,Danville,51590,Public,2021-22
+2022,232052,Practical nursing and nursing assistants,Certificate,6,Eastern Shore Community College,Melfa,51001,Public,2021-22
+2022,232195,Practical nursing and nursing assistants,Certificate,10,Germanna Community College,Locust Grove,51137,Public,2021-22
+2022,232575,Practical nursing and nursing assistants,Certificate,4,Laurel Ridge Community College,Middletown,51069,Public,2021-22
+2022,232788,Practical nursing and nursing assistants,Certificate,42,Mountain Empire Community College,Big Stone Gap,51195,Public,2021-22
+2022,233310,Practical nursing and nursing assistants,Certificate,119,Rappahannock Community College,Glenns,51073,Public,2021-22
+2022,233639,Practical nursing and nursing assistants,Certificate,89,Southside Virginia Community College,Alberta,51025,Public,2021-22
+2022,233772,Practical nursing and nursing assistants,Certificate,7,Tidewater Community College,Norfolk,51710,Public,2021-22
+2022,233903,Practical nursing and nursing assistants,Certificate,2,Virginia Highlands Community College,Abingdon,51191,Public,2021-22
+2022,233949,Practical nursing and nursing assistants,Certificate,6,Virginia Western Community College,Roanoke,51770,Public,2021-22
+2022,232186,Public health,Doctorate,3,George Mason University,Fairfax,51059,Public,2021-22
+2022,233277,Public health,Doctorate,6,Radford University,Radford,51750,Public,2021-22
+2022,234030,Public health,Doctorate,6,Virginia Commonwealth University,Richmond,51760,Public,2021-22
+2022,231536,Registered nursing,Certificate,105,Blue Ridge Community College,Weyers Cave,51015,Public,2021-22
+2022,231697,Registered nursing,Certificate,152,Central Virginia Community College,Lynchburg,51680,Public,2021-22
+2022,232043,Registered nursing,Doctorate,1,Eastern Mennonite University,Harrisonburg,51660,Private nonprofit,2021-22
+2022,232186,Registered nursing,Doctorate,20,George Mason University,Fairfax,51059,Public,2021-22
+2022,232414,Registered nursing,Certificate,1,J Sargeant Reynolds Community College,Richmond,51087,Public,2021-22
+2022,232423,Registered nursing,Doctorate,4,James Madison University,Harrisonburg,51660,Public,2021-22
+2022,232557,Registered nursing,Doctorate,32,Liberty University,Lynchburg,51680,Private nonprofit,2021-22
+2022,232706,Registered nursing,Doctorate,4,Marymount University,Arlington,51013,Private nonprofit,2021-22
+2022,232982,Registered nursing,Doctorate,34,Old Dominion University,Norfolk,51710,Public,2021-22
+2022,233019,Registered nursing,Certificate,1,Patrick & Henry Community College,Martinsville,51089,Public,2021-22
+2022,233037,Registered nursing,Certificate,1,Paul D Camp Community College,Franklin,51620,Public,2021-22
+2022,233277,Registered nursing,Doctorate,14,Radford University,Radford,51750,Public,2021-22
+2022,233310,Registered nursing,Certificate,111,Rappahannock Community College,Glenns,51073,Public,2021-22
+2022,233541,Registered nursing,Doctorate,4,Shenandoah University,Winchester,51840,Private nonprofit,2021-22
+2022,234076,Registered nursing,Doctorate,20,University of Virginia-Main Campus,Charlottesville,51003,Public,2021-22
+2022,234030,Registered nursing,Doctorate,61,Virginia Commonwealth University,Richmond,51760,Public,2021-22
+2022,233754,Registered nursing,Certificate,36,Virginia Peninsula Community College,Hampton,51650,Public,2021-22
+2022,233949,Registered nursing,Certificate,12,Virginia Western Community College,Roanoke,51770,Public,2021-22
+2022,232025,Therapy and rehabilitation,Doctorate,31,Emory & Henry University,Emory,51191,Private nonprofit,2021-22
+2022,232265,Therapy and rehabilitation,Doctorate,16,Hampton University,Hampton,51650,Private nonprofit,2021-22
+2022,232423,Therapy and rehabilitation,Doctorate,9,James Madison University,Harrisonburg,51660,Public,2021-22
+2022,232672,Therapy and rehabilitation,Doctorate,74,Mary Baldwin University,Staunton,51790,Private nonprofit,2021-22
+2022,232706,Therapy and rehabilitation,Doctorate,41,Marymount University,Arlington,51013,Private nonprofit,2021-22
+2022,232982,Therapy and rehabilitation,Doctorate,43,Old Dominion University,Norfolk,51710,Public,2021-22
+2022,233277,Therapy and rehabilitation,Doctorate,30,Radford University,Radford,51750,Public,2021-22
+2022,233541,Therapy and rehabilitation,Doctorate,93,Shenandoah University,Winchester,51840,Private nonprofit,2021-22
+2022,232609,Therapy and rehabilitation,Doctorate,40,University of Lynchburg,Lynchburg,51680,Private nonprofit,2021-22
+2022,234030,Therapy and rehabilitation,Doctorate,103,Virginia Commonwealth University,Richmond,51760,Public,2021-22
+2023,231536,Behavioral health,Associate degree,14,Blue Ridge Community College,Weyers Cave,51015,Public,2022-23
+2023,231536,Behavioral health,Certificate,38,Blue Ridge Community College,Weyers Cave,51015,Public,2022-23
+2023,231554,Behavioral health,Master's degree,5,Bluefield University,Bluefield,51185,Private nonprofit,2022-23
+2023,232450,Behavioral health,Associate degree,21,Brightpoint Community College,Chester,51041,Public,2022-23
+2023,232450,Behavioral health,Certificate,11,Brightpoint Community College,Chester,51041,Public,2022-23
+2023,445869,Behavioral health,Master's degree,47,Divine Mercy University,Sterling,51107,Private nonprofit,2022-23
+2023,232043,Behavioral health,Master's degree,13,Eastern Mennonite University,Harrisonburg,51660,Private nonprofit,2022-23
+2023,232195,Behavioral health,Certificate,18,Germanna Community College,Locust Grove,51137,Public,2022-23
+2023,232414,Behavioral health,Associate degree,11,J Sargeant Reynolds Community College,Richmond,51087,Public,2022-23
+2023,232414,Behavioral health,Certificate,32,J Sargeant Reynolds Community College,Richmond,51087,Public,2022-23
+2023,232423,Behavioral health,Bachelor's degree,413,James Madison University,Harrisonburg,51660,Public,2022-23
+2023,232557,Behavioral health,Certificate,5,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232557,Behavioral health,Graduate certificate,7,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232557,Behavioral health,Master's degree,775,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232706,Behavioral health,Master's degree,50,Marymount University,Arlington,51013,Private nonprofit,2022-23
+2023,232867,Behavioral health,Associate degree,13,New River Community College,Dublin,51155,Public,2022-23
+2023,232867,Behavioral health,Certificate,6,New River Community College,Dublin,51155,Public,2022-23
+2023,232946,Behavioral health,Certificate,15,Northern Virginia Community College,Annandale,51059,Public,2022-23
+2023,232982,Behavioral health,Bachelor's degree,155,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,232982,Behavioral health,Certificate,81,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,231651,Behavioral health,Master's degree,123,Regent University,Virginia Beach,51810,Private nonprofit,2022-23
+2023,459259,Behavioral health,Master's degree,6,South University-Richmond,Glen Allen,51087,Private for-profit,2022-23
+2023,459268,Behavioral health,Master's degree,12,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2022-23
+2023,233639,Behavioral health,Associate degree,21,Southside Virginia Community College,Alberta,51025,Public,2022-23
+2023,233639,Behavioral health,Certificate,16,Southside Virginia Community College,Alberta,51025,Public,2022-23
+2023,233648,Behavioral health,Associate degree,9,Southwest Virginia Community College,Cedar Bluff,51185,Public,2022-23
+2023,233648,Behavioral health,Certificate,4,Southwest Virginia Community College,Cedar Bluff,51185,Public,2022-23
+2023,233772,Behavioral health,Associate degree,23,Tidewater Community College,Norfolk,51710,Public,2022-23
+2023,232609,Behavioral health,Master's degree,5,University of Lynchburg,Lynchburg,51680,Private nonprofit,2022-23
+2023,234030,Behavioral health,Graduate certificate,8,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,234030,Behavioral health,Master's degree,21,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,233903,Behavioral health,Associate degree,7,Virginia Highlands Community College,Abingdon,51191,Public,2022-23
+2023,233903,Behavioral health,Certificate,8,Virginia Highlands Community College,Abingdon,51191,Public,2022-23
+2023,233754,Behavioral health,Associate degree,25,Virginia Peninsula Community College,Hampton,51650,Public,2022-23
+2023,233754,Behavioral health,Certificate,16,Virginia Peninsula Community College,Hampton,51650,Public,2022-23
+2023,233949,Behavioral health,Associate degree,23,Virginia Western Community College,Roanoke,51770,Public,2022-23
+2023,233949,Behavioral health,Certificate,46,Virginia Western Community College,Roanoke,51770,Public,2022-23
+2023,231624,Behavioral health,Graduate certificate,1,William & Mary,Williamsburg,51830,Public,2022-23
+2023,234377,Behavioral health,Certificate,8,Wytheville Community College,Wytheville,51197,Public,2022-23
+2023,231697,Clinical laboratory science,Associate degree,4,Central Virginia Community College,Lynchburg,51680,Public,2022-23
+2023,437769,Clinical laboratory science,Certificate,18,Chester Career College,CHESTER,51041,Private for-profit,2022-23
+2023,231882,Clinical laboratory science,Certificate,13,Danville Community College,Danville,51590,Public,2022-23
+2023,441858,Clinical laboratory science,Certificate,16,Eastern Virginia Career College,Fredericksburg,51177,Private for-profit,2022-23
+2023,231970,Clinical laboratory science,Master's degree,4,Eastern Virginia Medical School,Norfolk,51710,Public,2022-23
+2023,382957,Clinical laboratory science,Certificate,5,Fortis College-Richmond,Richmond,51087,Private for-profit,2022-23
+2023,232186,Clinical laboratory science,Bachelor's degree,9,George Mason University,Fairfax,51059,Public,2022-23
+2023,232414,Clinical laboratory science,Associate degree,22,J Sargeant Reynolds Community College,Richmond,51087,Public,2022-23
+2023,232414,Clinical laboratory science,Certificate,4,J Sargeant Reynolds Community College,Richmond,51087,Public,2022-23
+2023,232575,Clinical laboratory science,Associate degree,6,Laurel Ridge Community College,Middletown,51069,Public,2022-23
+2023,232575,Clinical laboratory science,Certificate,1,Laurel Ridge Community College,Middletown,51069,Public,2022-23
+2023,232788,Clinical laboratory science,Certificate,22,Mountain Empire Community College,Big Stone Gap,51195,Public,2022-23
+2023,232946,Clinical laboratory science,Associate degree,10,Northern Virginia Community College,Annandale,51059,Public,2022-23
+2023,232946,Clinical laboratory science,Certificate,25,Northern Virginia Community College,Annandale,51059,Public,2022-23
+2023,232982,Clinical laboratory science,Bachelor's degree,20,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,232982,Clinical laboratory science,Graduate certificate,1,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,233037,Clinical laboratory science,Certificate,3,Paul D Camp Community College,Franklin,51620,Public,2022-23
+2023,233277,Clinical laboratory science,Bachelor's degree,17,Radford University,Radford,51750,Public,2022-23
+2023,233310,Clinical laboratory science,Certificate,4,Rappahannock Community College,Glenns,51073,Public,2022-23
+2023,233648,Clinical laboratory science,Certificate,4,Southwest Virginia Community College,Cedar Bluff,51185,Public,2022-23
+2023,233772,Clinical laboratory science,Associate degree,8,Tidewater Community College,Norfolk,51710,Public,2022-23
+2023,233772,Clinical laboratory science,Certificate,29,Tidewater Community College,Norfolk,51710,Public,2022-23
+2023,234030,Clinical laboratory science,Bachelor's degree,44,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,234030,Clinical laboratory science,Master's degree,6,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,233949,Clinical laboratory science,Associate degree,7,Virginia Western Community College,Roanoke,51770,Public,2022-23
+2023,233949,Clinical laboratory science,Certificate,29,Virginia Western Community College,Roanoke,51770,Public,2022-23
+2023,234377,Clinical laboratory science,Certificate,16,Wytheville Community College,Wytheville,51197,Public,2022-23
+2023,377458,Dental hygiene and assisting,Certificate,16,Centura College-Norfolk,Norfolk,51710,Private for-profit,2022-23
+2023,455983,Dental hygiene and assisting,Associate degree,1,Columbia College,Vienna,51059,Private for-profit,2022-23
+2023,455983,Dental hygiene and assisting,Certificate,3,Columbia College,Vienna,51059,Private for-profit,2022-23
+2023,231882,Dental hygiene and assisting,Certificate,11,Danville Community College,Danville,51590,Public,2022-23
+2023,248934,Dental hygiene and assisting,Associate degree,49,ECPI University,Virginia Beach,51810,Private for-profit,2022-23
+2023,233329,Dental hygiene and assisting,Certificate,11,Fortis College-Norfolk,Norfolk,51710,Private for-profit,2022-23
+2023,382957,Dental hygiene and assisting,Certificate,16,Fortis College-Richmond,Richmond,51087,Private for-profit,2022-23
+2023,232195,Dental hygiene and assisting,Certificate,7,Germanna Community College,Locust Grove,51137,Public,2022-23
+2023,232414,Dental hygiene and assisting,Certificate,18,J Sargeant Reynolds Community College,Richmond,51087,Public,2022-23
+2023,232788,Dental hygiene and assisting,Certificate,11,Mountain Empire Community College,Big Stone Gap,51195,Public,2022-23
+2023,232946,Dental hygiene and assisting,Associate degree,24,Northern Virginia Community College,Annandale,51059,Public,2022-23
+2023,232946,Dental hygiene and assisting,Certificate,13,Northern Virginia Community College,Annandale,51059,Public,2022-23
+2023,232982,Dental hygiene and assisting,Bachelor's degree,47,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,232982,Dental hygiene and assisting,Master's degree,32,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,234030,Dental hygiene and assisting,Bachelor's degree,13,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,233754,Dental hygiene and assisting,Associate degree,9,Virginia Peninsula Community College,Hampton,51650,Public,2022-23
+2023,233754,Dental hygiene and assisting,Certificate,12,Virginia Peninsula Community College,Hampton,51650,Public,2022-23
+2023,233949,Dental hygiene and assisting,Associate degree,27,Virginia Western Community College,Roanoke,51770,Public,2022-23
+2023,233949,Dental hygiene and assisting,Certificate,3,Virginia Western Community College,Roanoke,51770,Public,2022-23
+2023,234377,Dental hygiene and assisting,Associate degree,15,Wytheville Community College,Wytheville,51197,Public,2022-23
+2023,234377,Dental hygiene and assisting,Certificate,8,Wytheville Community College,Wytheville,51197,Public,2022-23
+2023,234030,Dentistry,Doctorate,100,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,234030,Dentistry,Master's degree,18,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,232797,Health administration and records,Associate degree,22,American National University,Salem,51775,Private for-profit,2022-23
+2023,232797,Health administration and records,Bachelor's degree,9,American National University,Salem,51775,Private for-profit,2022-23
+2023,232797,Health administration and records,Certificate,61,American National University,Salem,51775,Private for-profit,2022-23
+2023,231420,Health administration and records,Master's degree,2,Averett University,Danville,51590,Private nonprofit,2022-23
+2023,231536,Health administration and records,Certificate,2,Blue Ridge Community College,Weyers Cave,51015,Public,2022-23
+2023,231785,Health administration and records,Associate degree,17,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2022-23
+2023,231785,Health administration and records,Bachelor's degree,1,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2022-23
+2023,231785,Health administration and records,Certificate,6,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2022-23
+2023,231697,Health administration and records,Certificate,13,Central Virginia Community College,Lynchburg,51680,Public,2022-23
+2023,420024,Health administration and records,Associate degree,19,Centura College-Chesapeake,Chesapeake,51550,Private for-profit,2022-23
+2023,420024,Health administration and records,Certificate,65,Centura College-Chesapeake,Chesapeake,51550,Private for-profit,2022-23
+2023,377449,Health administration and records,Certificate,53,Centura College-Newport News,Newport News,51700,Private for-profit,2022-23
+2023,377458,Health administration and records,Associate degree,13,Centura College-Norfolk,Norfolk,51710,Private for-profit,2022-23
+2023,377458,Health administration and records,Certificate,61,Centura College-Norfolk,Norfolk,51710,Private for-profit,2022-23
+2023,427982,Health administration and records,Certificate,32,Centura College-Richmond Main,North Chesterfield,51041,Private for-profit,2022-23
+2023,232016,Health administration and records,Associate degree,5,Centura College-Virginia Beach,Virginia Beach,51810,Private for-profit,2022-23
+2023,232016,Health administration and records,Certificate,41,Centura College-Virginia Beach,Virginia Beach,51810,Private for-profit,2022-23
+2023,231882,Health administration and records,Certificate,13,Danville Community College,Danville,51590,Public,2022-23
+2023,482653,Health administration and records,Bachelor's degree,1,DeVry University-Virginia,Arlington,51013,Private for-profit,2022-23
+2023,248934,Health administration and records,Associate degree,1,ECPI University,Virginia Beach,51810,Private for-profit,2022-23
+2023,248934,Health administration and records,Bachelor's degree,81,ECPI University,Virginia Beach,51810,Private for-profit,2022-23
+2023,248934,Health administration and records,Master's degree,12,ECPI University,Virginia Beach,51810,Private for-profit,2022-23
+2023,232043,Health administration and records,Master's degree,1,Eastern Mennonite University,Harrisonburg,51660,Private nonprofit,2022-23
+2023,232052,Health administration and records,Certificate,12,Eastern Shore Community College,Melfa,51001,Public,2022-23
+2023,231970,Health administration and records,Doctorate,27,Eastern Virginia Medical School,Norfolk,51710,Public,2022-23
+2023,231970,Health administration and records,Master's degree,4,Eastern Virginia Medical School,Norfolk,51710,Public,2022-23
+2023,232186,Health administration and records,Bachelor's degree,8,George Mason University,Fairfax,51059,Public,2022-23
+2023,232186,Health administration and records,Graduate certificate,5,George Mason University,Fairfax,51059,Public,2022-23
+2023,232186,Health administration and records,Master's degree,149,George Mason University,Fairfax,51059,Public,2022-23
+2023,232414,Health administration and records,Certificate,39,J Sargeant Reynolds Community College,Richmond,51087,Public,2022-23
+2023,232423,Health administration and records,Bachelor's degree,69,James Madison University,Harrisonburg,51660,Public,2022-23
+2023,232575,Health administration and records,Associate degree,9,Laurel Ridge Community College,Middletown,51069,Public,2022-23
+2023,232575,Health administration and records,Certificate,9,Laurel Ridge Community College,Middletown,51069,Public,2022-23
+2023,232557,Health administration and records,Associate degree,43,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232557,Health administration and records,Bachelor's degree,66,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232557,Health administration and records,Certificate,25,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232557,Health administration and records,Master's degree,117,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232672,Health administration and records,Bachelor's degree,5,Mary Baldwin University,Staunton,51790,Private nonprofit,2022-23
+2023,232672,Health administration and records,Master's degree,13,Mary Baldwin University,Staunton,51790,Private nonprofit,2022-23
+2023,232706,Health administration and records,Graduate certificate,2,Marymount University,Arlington,51013,Private nonprofit,2022-23
+2023,232706,Health administration and records,Master's degree,10,Marymount University,Arlington,51013,Private nonprofit,2022-23
+2023,232788,Health administration and records,Associate degree,6,Mountain Empire Community College,Big Stone Gap,51195,Public,2022-23
+2023,232788,Health administration and records,Certificate,13,Mountain Empire Community College,Big Stone Gap,51195,Public,2022-23
+2023,232867,Health administration and records,Certificate,32,New River Community College,Dublin,51155,Public,2022-23
+2023,232937,Health administration and records,Bachelor's degree,49,Norfolk State University,Norfolk,51710,Public,2022-23
+2023,232937,Health administration and records,Master's degree,6,Norfolk State University,Norfolk,51710,Public,2022-23
+2023,232946,Health administration and records,Associate degree,13,Northern Virginia Community College,Annandale,51059,Public,2022-23
+2023,232946,Health administration and records,Certificate,8,Northern Virginia Community College,Annandale,51059,Public,2022-23
+2023,233019,Health administration and records,Certificate,3,Patrick & Henry Community College,Martinsville,51089,Public,2022-23
+2023,233037,Health administration and records,Certificate,10,Paul D Camp Community College,Franklin,51620,Public,2022-23
+2023,233116,Health administration and records,Certificate,15,Piedmont Virginia Community College,Charlottesville,51003,Public,2022-23
+2023,233277,Health administration and records,Bachelor's degree,11,Radford University,Radford,51750,Public,2022-23
+2023,233277,Health administration and records,Master's degree,9,Radford University,Radford,51750,Public,2022-23
+2023,231651,Health administration and records,Bachelor's degree,12,Regent University,Virginia Beach,51810,Private nonprofit,2022-23
+2023,459259,Health administration and records,Associate degree,2,South University-Richmond,Glen Allen,51087,Private for-profit,2022-23
+2023,459268,Health administration and records,Associate degree,5,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2022-23
+2023,459268,Health administration and records,Bachelor's degree,3,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2022-23
+2023,233639,Health administration and records,Certificate,12,Southside Virginia Community College,Alberta,51025,Public,2022-23
+2023,233648,Health administration and records,Certificate,23,Southwest Virginia Community College,Cedar Bluff,51185,Public,2022-23
+2023,233684,Health administration and records,Master's degree,19,Strayer University-Virginia,Arlington,51013,Private for-profit,2022-23
+2023,233772,Health administration and records,Associate degree,16,Tidewater Community College,Norfolk,51710,Public,2022-23
+2023,233772,Health administration and records,Certificate,23,Tidewater Community College,Norfolk,51710,Public,2022-23
+2023,232609,Health administration and records,Graduate certificate,34,University of Lynchburg,Lynchburg,51680,Private nonprofit,2022-23
+2023,437097,Health administration and records,Bachelor's degree,2,University of Management and Technology,Arlington,51013,Private for-profit,2022-23
+2023,234076,Health administration and records,Bachelor's degree,14,University of Virginia-Main Campus,Charlottesville,51003,Public,2022-23
+2023,234076,Health administration and records,Graduate certificate,1,University of Virginia-Main Campus,Charlottesville,51003,Public,2022-23
+2023,442639,Health administration and records,Master's degree,10,University of the Potomac-VA Campus,FALLS CHURCH,51059,Private for-profit,2022-23
+2023,234030,Health administration and records,Bachelor's degree,13,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,234030,Health administration and records,Graduate certificate,4,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,234030,Health administration and records,Master's degree,48,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,233903,Health administration and records,Certificate,26,Virginia Highlands Community College,Abingdon,51191,Public,2022-23
+2023,233754,Health administration and records,Certificate,9,Virginia Peninsula Community College,Hampton,51650,Public,2022-23
+2023,234164,Health administration and records,Master's degree,4,Virginia Union University,Richmond,51760,Private nonprofit,2022-23
+2023,233949,Health administration and records,Certificate,41,Virginia Western Community College,Roanoke,51770,Public,2022-23
+2023,234377,Health administration and records,Certificate,17,Wytheville Community College,Wytheville,51197,Public,2022-23
+2023,231536,"Imaging, surgical and emergency care",Associate degree,8,Blue Ridge Community College,Weyers Cave,51015,Public,2022-23
+2023,231536,"Imaging, surgical and emergency care",Certificate,14,Blue Ridge Community College,Weyers Cave,51015,Public,2022-23
+2023,233480,"Imaging, surgical and emergency care",Certificate,12,Bon Secours St Mary's Hospital School of Medical Imaging,Richmond,51087,Private nonprofit,2022-23
+2023,231581,"Imaging, surgical and emergency care",Master's degree,6,Bridgewater College,Bridgewater,51165,Private nonprofit,2022-23
+2023,232450,"Imaging, surgical and emergency care",Associate degree,6,Brightpoint Community College,Chester,51041,Public,2022-23
+2023,231697,"Imaging, surgical and emergency care",Associate degree,32,Central Virginia Community College,Lynchburg,51680,Public,2022-23
+2023,231697,"Imaging, surgical and emergency care",Certificate,91,Central Virginia Community College,Lynchburg,51680,Public,2022-23
+2023,437769,"Imaging, surgical and emergency care",Associate degree,8,Chester Career College,CHESTER,51041,Private for-profit,2022-23
+2023,231882,"Imaging, surgical and emergency care",Associate degree,4,Danville Community College,Danville,51590,Public,2022-23
+2023,231882,"Imaging, surgical and emergency care",Certificate,49,Danville Community College,Danville,51590,Public,2022-23
+2023,248934,"Imaging, surgical and emergency care",Associate degree,113,ECPI University,Virginia Beach,51810,Private for-profit,2022-23
+2023,248934,"Imaging, surgical and emergency care",Bachelor's degree,19,ECPI University,Virginia Beach,51810,Private for-profit,2022-23
+2023,232052,"Imaging, surgical and emergency care",Certificate,2,Eastern Shore Community College,Melfa,51001,Public,2022-23
+2023,382957,"Imaging, surgical and emergency care",Associate degree,14,Fortis College-Richmond,Richmond,51087,Private for-profit,2022-23
+2023,232186,"Imaging, surgical and emergency care",Master's degree,12,George Mason University,Fairfax,51059,Public,2022-23
+2023,232195,"Imaging, surgical and emergency care",Certificate,134,Germanna Community College,Locust Grove,51137,Public,2022-23
+2023,232414,"Imaging, surgical and emergency care",Associate degree,26,J Sargeant Reynolds Community College,Richmond,51087,Public,2022-23
+2023,232414,"Imaging, surgical and emergency care",Certificate,47,J Sargeant Reynolds Community College,Richmond,51087,Public,2022-23
+2023,232423,"Imaging, surgical and emergency care",Master's degree,11,James Madison University,Harrisonburg,51660,Public,2022-23
+2023,232575,"Imaging, surgical and emergency care",Associate degree,20,Laurel Ridge Community College,Middletown,51069,Public,2022-23
+2023,232575,"Imaging, surgical and emergency care",Certificate,108,Laurel Ridge Community College,Middletown,51069,Public,2022-23
+2023,232557,"Imaging, surgical and emergency care",Bachelor's degree,23,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232557,"Imaging, surgical and emergency care",Master's degree,2,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232566,"Imaging, surgical and emergency care",Bachelor's degree,1,Longwood University,Farmville,51147,Public,2022-23
+2023,232788,"Imaging, surgical and emergency care",Associate degree,15,Mountain Empire Community College,Big Stone Gap,51195,Public,2022-23
+2023,232788,"Imaging, surgical and emergency care",Certificate,106,Mountain Empire Community College,Big Stone Gap,51195,Public,2022-23
+2023,231873,"Imaging, surgical and emergency care",Certificate,33,Mountain Gateway Community College,Clifton Forge,51005,Public,2022-23
+2023,232867,"Imaging, surgical and emergency care",Certificate,8,New River Community College,Dublin,51155,Public,2022-23
+2023,232946,"Imaging, surgical and emergency care",Associate degree,85,Northern Virginia Community College,Annandale,51059,Public,2022-23
+2023,232982,"Imaging, surgical and emergency care",Bachelor's degree,8,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,232982,"Imaging, surgical and emergency care",Graduate certificate,3,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,232982,"Imaging, surgical and emergency care",Master's degree,9,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,233019,"Imaging, surgical and emergency care",Associate degree,16,Patrick & Henry Community College,Martinsville,51089,Public,2022-23
+2023,233019,"Imaging, surgical and emergency care",Certificate,14,Patrick & Henry Community College,Martinsville,51089,Public,2022-23
+2023,233116,"Imaging, surgical and emergency care",Associate degree,32,Piedmont Virginia Community College,Charlottesville,51003,Public,2022-23
+2023,233116,"Imaging, surgical and emergency care",Certificate,152,Piedmont Virginia Community College,Charlottesville,51003,Public,2022-23
+2023,233277,"Imaging, surgical and emergency care",Bachelor's degree,27,Radford University,Radford,51750,Public,2022-23
+2023,233310,"Imaging, surgical and emergency care",Certificate,9,Rappahannock Community College,Glenns,51073,Public,2022-23
+2023,233408,"Imaging, surgical and emergency care",Associate degree,25,Riverside College of Health Careers,Newport News,51700,Private nonprofit,2022-23
+2023,233408,"Imaging, surgical and emergency care",Certificate,4,Riverside College of Health Careers,Newport News,51700,Private nonprofit,2022-23
+2023,232885,"Imaging, surgical and emergency care",Associate degree,35,Sentara College of Health Sciences,Chesapeake,51550,Private nonprofit,2022-23
+2023,233541,"Imaging, surgical and emergency care",Master's degree,15,Shenandoah University,Winchester,51840,Private nonprofit,2022-23
+2023,233082,"Imaging, surgical and emergency care",Associate degree,21,Southside College of Health Sciences,Colonial Heights,51570,Private nonprofit,2022-23
+2023,233639,"Imaging, surgical and emergency care",Associate degree,7,Southside Virginia Community College,Alberta,51025,Public,2022-23
+2023,233639,"Imaging, surgical and emergency care",Certificate,35,Southside Virginia Community College,Alberta,51025,Public,2022-23
+2023,233648,"Imaging, surgical and emergency care",Associate degree,19,Southwest Virginia Community College,Cedar Bluff,51185,Public,2022-23
+2023,233648,"Imaging, surgical and emergency care",Certificate,65,Southwest Virginia Community College,Cedar Bluff,51185,Public,2022-23
+2023,232724,"Imaging, surgical and emergency care",Associate degree,12,Sovah School of Health Professions,Danville,51590,Private for-profit,2022-23
+2023,233772,"Imaging, surgical and emergency care",Associate degree,85,Tidewater Community College,Norfolk,51710,Public,2022-23
+2023,233772,"Imaging, surgical and emergency care",Certificate,91,Tidewater Community College,Norfolk,51710,Public,2022-23
+2023,232609,"Imaging, surgical and emergency care",Master's degree,12,University of Lynchburg,Lynchburg,51680,Private nonprofit,2022-23
+2023,234076,"Imaging, surgical and emergency care",Master's degree,12,University of Virginia-Main Campus,Charlottesville,51003,Public,2022-23
+2023,234030,"Imaging, surgical and emergency care",Bachelor's degree,44,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,233903,"Imaging, surgical and emergency care",Associate degree,8,Virginia Highlands Community College,Abingdon,51191,Public,2022-23
+2023,233903,"Imaging, surgical and emergency care",Certificate,19,Virginia Highlands Community College,Abingdon,51191,Public,2022-23
+2023,233754,"Imaging, surgical and emergency care",Associate degree,11,Virginia Peninsula Community College,Hampton,51650,Public,2022-23
+2023,233754,"Imaging, surgical and emergency care",Certificate,1,Virginia Peninsula Community College,Hampton,51650,Public,2022-23
+2023,233949,"Imaging, surgical and emergency care",Associate degree,40,Virginia Western Community College,Roanoke,51770,Public,2022-23
+2023,233949,"Imaging, surgical and emergency care",Certificate,17,Virginia Western Community College,Roanoke,51770,Public,2022-23
+2023,234377,"Imaging, surgical and emergency care",Certificate,8,Wytheville Community College,Wytheville,51197,Public,2022-23
+2023,232797,Medical assisting and health aides,Associate degree,7,American National University,Salem,51775,Private for-profit,2022-23
+2023,232797,Medical assisting and health aides,Certificate,6,American National University,Salem,51775,Private for-profit,2022-23
+2023,231785,Medical assisting and health aides,Associate degree,34,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2022-23
+2023,437769,Medical assisting and health aides,Associate degree,8,Chester Career College,CHESTER,51041,Private for-profit,2022-23
+2023,437769,Medical assisting and health aides,Certificate,2,Chester Career College,CHESTER,51041,Private for-profit,2022-23
+2023,248934,Medical assisting and health aides,Associate degree,341,ECPI University,Virginia Beach,51810,Private for-profit,2022-23
+2023,248934,Medical assisting and health aides,Certificate,5,ECPI University,Virginia Beach,51810,Private for-profit,2022-23
+2023,232052,Medical assisting and health aides,Certificate,11,Eastern Shore Community College,Melfa,51001,Public,2022-23
+2023,441858,Medical assisting and health aides,Associate degree,4,Eastern Virginia Career College,Fredericksburg,51177,Private for-profit,2022-23
+2023,441858,Medical assisting and health aides,Certificate,17,Eastern Virginia Career College,Fredericksburg,51177,Private for-profit,2022-23
+2023,231970,Medical assisting and health aides,Master's degree,47,Eastern Virginia Medical School,Norfolk,51710,Public,2022-23
+2023,233329,Medical assisting and health aides,Certificate,19,Fortis College-Norfolk,Norfolk,51710,Private for-profit,2022-23
+2023,382957,Medical assisting and health aides,Certificate,37,Fortis College-Richmond,Richmond,51087,Private for-profit,2022-23
+2023,232195,Medical assisting and health aides,Associate degree,17,Germanna Community College,Locust Grove,51137,Public,2022-23
+2023,498757,Medical assisting and health aides,Certificate,42,Medical Solutions Academy,Danville,51590,Private for-profit,2022-23
+2023,232946,Medical assisting and health aides,Associate degree,40,Northern Virginia Community College,Annandale,51059,Public,2022-23
+2023,233019,Medical assisting and health aides,Associate degree,12,Patrick & Henry Community College,Martinsville,51089,Public,2022-23
+2023,233277,Medical assisting and health aides,Associate degree,13,Radford University,Radford,51750,Public,2022-23
+2023,233408,Medical assisting and health aides,Associate degree,12,Riverside College of Health Careers,Newport News,51700,Private nonprofit,2022-23
+2023,459259,Medical assisting and health aides,Associate degree,14,South University-Richmond,Glen Allen,51087,Private for-profit,2022-23
+2023,459268,Medical assisting and health aides,Associate degree,5,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2022-23
+2023,233648,Medical assisting and health aides,Associate degree,13,Southwest Virginia Community College,Cedar Bluff,51185,Public,2022-23
+2023,233772,Medical assisting and health aides,Associate degree,54,Tidewater Community College,Norfolk,51710,Public,2022-23
+2023,233949,Medical assisting and health aides,Certificate,4,Virginia Western Community College,Roanoke,51770,Public,2022-23
+2023,234377,Medical assisting and health aides,Associate degree,11,Wytheville Community College,Wytheville,51197,Public,2022-23
+2023,231970,Medicine (MD and DO),Doctorate,149,Eastern Virginia Medical School,Norfolk,51710,Public,2022-23
+2023,442806,Medicine (MD and DO),Doctorate,471,Edward Via College of Osteopathic Medicine,Blacksburg,51121,Private nonprofit,2022-23
+2023,232557,Medicine (MD and DO),Doctorate,148,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,234076,Medicine (MD and DO),Doctorate,162,University of Virginia-Main Campus,Charlottesville,51003,Public,2022-23
+2023,234030,Medicine (MD and DO),Doctorate,189,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,233921,Medicine (MD and DO),Doctorate,43,Virginia Polytechnic Institute and State University,Blacksburg,51121,Public,2022-23
+2023,492643,Other health programs,Certificate,76,American Massage & Bodywork Institute,Vienna,51059,Private for-profit,2022-23
+2023,231420,Other health programs,Bachelor's degree,4,Averett University,Danville,51590,Private nonprofit,2022-23
+2023,232450,Other health programs,Associate degree,115,Brightpoint Community College,Chester,51041,Public,2022-23
+2023,232450,Other health programs,Certificate,14,Brightpoint Community College,Chester,51041,Public,2022-23
+2023,430306,Other health programs,Certificate,75,Cayce/Reilly School of Massage,Virginia Beach,51810,Private nonprofit,2022-23
+2023,420024,Other health programs,Certificate,47,Centura College-Chesapeake,Chesapeake,51550,Private for-profit,2022-23
+2023,377449,Other health programs,Certificate,28,Centura College-Newport News,Newport News,51700,Private for-profit,2022-23
+2023,437769,Other health programs,Certificate,15,Chester Career College,CHESTER,51041,Private for-profit,2022-23
+2023,455983,Other health programs,Certificate,73,Columbia College,Vienna,51059,Private for-profit,2022-23
+2023,248934,Other health programs,Certificate,29,ECPI University,Virginia Beach,51810,Private for-profit,2022-23
+2023,232043,Other health programs,Graduate certificate,5,Eastern Mennonite University,Harrisonburg,51660,Private nonprofit,2022-23
+2023,441858,Other health programs,Certificate,9,Eastern Virginia Career College,Fredericksburg,51177,Private for-profit,2022-23
+2023,231970,Other health programs,Master's degree,24,Eastern Virginia Medical School,Norfolk,51710,Public,2022-23
+2023,233329,Other health programs,Certificate,7,Fortis College-Norfolk,Norfolk,51710,Private for-profit,2022-23
+2023,382957,Other health programs,Certificate,17,Fortis College-Richmond,Richmond,51087,Private for-profit,2022-23
+2023,232186,Other health programs,Bachelor's degree,88,George Mason University,Fairfax,51059,Public,2022-23
+2023,232186,Other health programs,Graduate certificate,2,George Mason University,Fairfax,51059,Public,2022-23
+2023,232186,Other health programs,Master's degree,9,George Mason University,Fairfax,51059,Public,2022-23
+2023,232265,Other health programs,Bachelor's degree,21,Hampton University,Hampton,51650,Private nonprofit,2022-23
+2023,232414,Other health programs,Associate degree,18,J Sargeant Reynolds Community College,Richmond,51087,Public,2022-23
+2023,232414,Other health programs,Certificate,5,J Sargeant Reynolds Community College,Richmond,51087,Public,2022-23
+2023,232557,Other health programs,Bachelor's degree,125,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232557,Other health programs,Certificate,17,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232557,Other health programs,Doctorate,4,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232557,Other health programs,Graduate certificate,42,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,494621,Other health programs,Certificate,40,Lotus Professional College,Richmond,51087,Private for-profit,2022-23
+2023,232672,Other health programs,Bachelor's degree,31,Mary Baldwin University,Staunton,51790,Private nonprofit,2022-23
+2023,232706,Other health programs,Bachelor's degree,40,Marymount University,Arlington,51013,Private nonprofit,2022-23
+2023,461412,Other health programs,Certificate,94,Northern Virginia School of Therapeutic Massage,Falls Church,51059,Private for-profit,2022-23
+2023,232982,Other health programs,Bachelor's degree,105,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,232982,Other health programs,Doctorate,1,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,232982,Other health programs,Graduate certificate,5,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,233277,Other health programs,Bachelor's degree,61,Radford University,Radford,51750,Public,2022-23
+2023,233277,Other health programs,Master's degree,2,Radford University,Radford,51750,Public,2022-23
+2023,233286,Other health programs,Certificate,18,Sylvain Melloul International Hair Academy,Lynchburg,51680,Private for-profit,2022-23
+2023,232609,Other health programs,Graduate certificate,3,University of Lynchburg,Lynchburg,51680,Private nonprofit,2022-23
+2023,233374,Other health programs,Bachelor's degree,27,University of Richmond,University of Richmond,51760,Private nonprofit,2022-23
+2023,234076,Other health programs,Master's degree,4,University of Virginia-Main Campus,Charlottesville,51003,Public,2022-23
+2023,234030,Other health programs,Doctorate,4,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,233754,Other health programs,Associate degree,41,Virginia Peninsula Community College,Hampton,51650,Public,2022-23
+2023,233921,Other health programs,Master's degree,20,Virginia Polytechnic Institute and State University,Blacksburg,51121,Public,2022-23
+2023,234155,Other health programs,Graduate certificate,5,Virginia State University,Petersburg,51041,Public,2022-23
+2023,234164,Other health programs,Bachelor's degree,3,Virginia Union University,Richmond,51760,Private nonprofit,2022-23
+2023,490106,Other health programs,Doctorate,12,Virginia University of Integrative Medicine,Vienna,51059,Private nonprofit,2022-23
+2023,490106,Other health programs,Graduate certificate,9,Virginia University of Integrative Medicine,Vienna,51059,Private nonprofit,2022-23
+2023,490106,Other health programs,Master's degree,95,Virginia University of Integrative Medicine,Vienna,51059,Private nonprofit,2022-23
+2023,234173,Other health programs,Bachelor's degree,1,Virginia Wesleyan University,Virginia Beach,51810,Private nonprofit,2022-23
+2023,232797,Pharmacy,Associate degree,1,American National University,Salem,51775,Private for-profit,2022-23
+2023,232797,Pharmacy,Certificate,6,American National University,Salem,51775,Private for-profit,2022-23
+2023,449922,Pharmacy,Doctorate,57,Appalachian College of Pharmacy,Oakwood,51027,Private nonprofit,2022-23
+2023,232450,Pharmacy,Certificate,4,Brightpoint Community College,Chester,51041,Public,2022-23
+2023,232265,Pharmacy,Bachelor's degree,1,Hampton University,Hampton,51650,Private nonprofit,2022-23
+2023,232265,Pharmacy,Doctorate,9,Hampton University,Hampton,51650,Private nonprofit,2022-23
+2023,233541,Pharmacy,Doctorate,148,Shenandoah University,Winchester,51840,Private nonprofit,2022-23
+2023,234030,Pharmacy,Doctorate,104,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,234030,Pharmacy,Master's degree,1,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,231970,Physician assistants,Master's degree,67,Eastern Virginia Medical School,Norfolk,51710,Public,2022-23
+2023,232025,Physician assistants,Master's degree,30,Emory & Henry University,Emory,51191,Private nonprofit,2022-23
+2023,232423,Physician assistants,Master's degree,31,James Madison University,Harrisonburg,51660,Public,2022-23
+2023,232672,Physician assistants,Master's degree,34,Mary Baldwin University,Staunton,51790,Private nonprofit,2022-23
+2023,233277,Physician assistants,Master's degree,41,Radford University,Radford,51750,Public,2022-23
+2023,233541,Physician assistants,Doctorate,19,Shenandoah University,Winchester,51840,Private nonprofit,2022-23
+2023,233541,Physician assistants,Master's degree,56,Shenandoah University,Winchester,51840,Private nonprofit,2022-23
+2023,459259,Physician assistants,Master's degree,34,South University-Richmond,Glen Allen,51087,Private for-profit,2022-23
+2023,232609,Physician assistants,Doctorate,312,University of Lynchburg,Lynchburg,51680,Private nonprofit,2022-23
+2023,232609,Physician assistants,Graduate certificate,1,University of Lynchburg,Lynchburg,51680,Private nonprofit,2022-23
+2023,232609,Physician assistants,Master's degree,40,University of Lynchburg,Lynchburg,51680,Private nonprofit,2022-23
+2023,232450,Practical nursing and nursing assistants,Certificate,4,Brightpoint Community College,Chester,51041,Public,2022-23
+2023,231785,Practical nursing and nursing assistants,Certificate,105,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2022-23
+2023,232618,Practical nursing and nursing assistants,Certificate,20,Centra College,Lynchburg,51680,Private nonprofit,2022-23
+2023,231688,Practical nursing and nursing assistants,Certificate,11,Central School of Practical Nursing,Norfolk,51710,Public,2022-23
+2023,437769,Practical nursing and nursing assistants,Certificate,27,Chester Career College,CHESTER,51041,Private for-profit,2022-23
+2023,231882,Practical nursing and nursing assistants,Certificate,26,Danville Community College,Danville,51590,Public,2022-23
+2023,248934,Practical nursing and nursing assistants,Certificate,676,ECPI University,Virginia Beach,51810,Private for-profit,2022-23
+2023,232052,Practical nursing and nursing assistants,Certificate,32,Eastern Shore Community College,Melfa,51001,Public,2022-23
+2023,441858,Practical nursing and nursing assistants,Certificate,16,Eastern Virginia Career College,Fredericksburg,51177,Private for-profit,2022-23
+2023,233329,Practical nursing and nursing assistants,Certificate,15,Fortis College-Norfolk,Norfolk,51710,Private for-profit,2022-23
+2023,382957,Practical nursing and nursing assistants,Certificate,16,Fortis College-Richmond,Richmond,51087,Private for-profit,2022-23
+2023,232195,Practical nursing and nursing assistants,Certificate,9,Germanna Community College,Locust Grove,51137,Public,2022-23
+2023,431266,Practical nursing and nursing assistants,Certificate,28,Henrico County-Saint Marys Hospital School of Practical Nursing,Richmond,51087,Public,2022-23
+2023,232414,Practical nursing and nursing assistants,Certificate,13,J Sargeant Reynolds Community College,Richmond,51087,Public,2022-23
+2023,232575,Practical nursing and nursing assistants,Certificate,18,Laurel Ridge Community College,Middletown,51069,Public,2022-23
+2023,498757,Practical nursing and nursing assistants,Certificate,60,Medical Solutions Academy,Danville,51590,Private for-profit,2022-23
+2023,232788,Practical nursing and nursing assistants,Certificate,32,Mountain Empire Community College,Big Stone Gap,51195,Public,2022-23
+2023,231873,Practical nursing and nursing assistants,Certificate,12,Mountain Gateway Community College,Clifton Forge,51005,Public,2022-23
+2023,232867,Practical nursing and nursing assistants,Certificate,7,New River Community College,Dublin,51155,Public,2022-23
+2023,233019,Practical nursing and nursing assistants,Certificate,9,Patrick & Henry Community College,Martinsville,51089,Public,2022-23
+2023,233037,Practical nursing and nursing assistants,Certificate,6,Paul D Camp Community College,Franklin,51620,Public,2022-23
+2023,233116,Practical nursing and nursing assistants,Certificate,12,Piedmont Virginia Community College,Charlottesville,51003,Public,2022-23
+2023,233310,Practical nursing and nursing assistants,Certificate,95,Rappahannock Community College,Glenns,51073,Public,2022-23
+2023,233408,Practical nursing and nursing assistants,Certificate,21,Riverside College of Health Careers,Newport News,51700,Private nonprofit,2022-23
+2023,233639,Practical nursing and nursing assistants,Certificate,100,Southside Virginia Community College,Alberta,51025,Public,2022-23
+2023,233648,Practical nursing and nursing assistants,Certificate,11,Southwest Virginia Community College,Cedar Bluff,51185,Public,2022-23
+2023,483814,Practical nursing and nursing assistants,Certificate,224,Standard Healthcare Services-College of Nursing,Falls Church,51059,Private for-profit,2022-23
+2023,233772,Practical nursing and nursing assistants,Certificate,8,Tidewater Community College,Norfolk,51710,Public,2022-23
+2023,377485,Practical nursing and nursing assistants,Certificate,11,Virginia Beach City Public Schools School of Practical Nursing,Virginia Beach,51810,Public,2022-23
+2023,233903,Practical nursing and nursing assistants,Certificate,12,Virginia Highlands Community College,Abingdon,51191,Public,2022-23
+2023,233949,Practical nursing and nursing assistants,Certificate,12,Virginia Western Community College,Roanoke,51770,Public,2022-23
+2023,234377,Practical nursing and nursing assistants,Certificate,10,Wytheville Community College,Wytheville,51197,Public,2022-23
+2023,231785,Public health,Associate degree,8,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2022-23
+2023,231785,Public health,Bachelor's degree,6,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2022-23
+2023,231785,Public health,Certificate,1,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2022-23
+2023,231970,Public health,Master's degree,27,Eastern Virginia Medical School,Norfolk,51710,Public,2022-23
+2023,232186,Public health,Bachelor's degree,178,George Mason University,Fairfax,51059,Public,2022-23
+2023,232186,Public health,Doctorate,7,George Mason University,Fairfax,51059,Public,2022-23
+2023,232186,Public health,Graduate certificate,5,George Mason University,Fairfax,51059,Public,2022-23
+2023,232186,Public health,Master's degree,60,George Mason University,Fairfax,51059,Public,2022-23
+2023,232308,Public health,Bachelor's degree,3,Hollins University,Roanoke,51161,Private nonprofit,2022-23
+2023,232557,Public health,Bachelor's degree,46,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232557,Public health,Graduate certificate,32,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232557,Public health,Master's degree,251,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232706,Public health,Master's degree,8,Marymount University,Arlington,51013,Private nonprofit,2022-23
+2023,232982,Public health,Bachelor's degree,14,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,232982,Public health,Graduate certificate,5,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,233277,Public health,Bachelor's degree,8,Radford University,Radford,51750,Public,2022-23
+2023,233277,Public health,Doctorate,9,Radford University,Radford,51750,Public,2022-23
+2023,233426,Public health,Bachelor's degree,16,Roanoke College,Salem,51775,Private nonprofit,2022-23
+2023,233541,Public health,Bachelor's degree,14,Shenandoah University,Winchester,51840,Private nonprofit,2022-23
+2023,233541,Public health,Graduate certificate,4,Shenandoah University,Winchester,51840,Private nonprofit,2022-23
+2023,233541,Public health,Master's degree,9,Shenandoah University,Winchester,51840,Private nonprofit,2022-23
+2023,459259,Public health,Bachelor's degree,2,South University-Richmond,Glen Allen,51087,Private for-profit,2022-23
+2023,459268,Public health,Bachelor's degree,3,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2022-23
+2023,459268,Public health,Master's degree,2,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2022-23
+2023,232609,Public health,Bachelor's degree,15,University of Lynchburg,Lynchburg,51680,Private nonprofit,2022-23
+2023,232609,Public health,Graduate certificate,1,University of Lynchburg,Lynchburg,51680,Private nonprofit,2022-23
+2023,232609,Public health,Master's degree,15,University of Lynchburg,Lynchburg,51680,Private nonprofit,2022-23
+2023,437097,Public health,Master's degree,6,University of Management and Technology,Arlington,51013,Private for-profit,2022-23
+2023,234076,Public health,Master's degree,48,University of Virginia-Main Campus,Charlottesville,51003,Public,2022-23
+2023,234030,Public health,Doctorate,4,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,234030,Public health,Master's degree,15,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,233921,Public health,Bachelor's degree,107,Virginia Polytechnic Institute and State University,Blacksburg,51121,Public,2022-23
+2023,233921,Public health,Graduate certificate,6,Virginia Polytechnic Institute and State University,Blacksburg,51121,Public,2022-23
+2023,233921,Public health,Master's degree,53,Virginia Polytechnic Institute and State University,Blacksburg,51121,Public,2022-23
+2023,234164,Public health,Master's degree,9,Virginia Union University,Richmond,51760,Private nonprofit,2022-23
+2023,232797,Registered nursing,Bachelor's degree,3,American National University,Salem,51775,Private for-profit,2022-23
+2023,231420,Registered nursing,Bachelor's degree,60,Averett University,Danville,51590,Private nonprofit,2022-23
+2023,231420,Registered nursing,Master's degree,7,Averett University,Danville,51590,Private nonprofit,2022-23
+2023,231536,Registered nursing,Associate degree,37,Blue Ridge Community College,Weyers Cave,51015,Public,2022-23
+2023,231536,Registered nursing,Certificate,23,Blue Ridge Community College,Weyers Cave,51015,Public,2022-23
+2023,231554,Registered nursing,Bachelor's degree,14,Bluefield University,Bluefield,51185,Private nonprofit,2022-23
+2023,231554,Registered nursing,Master's degree,13,Bluefield University,Bluefield,51185,Private nonprofit,2022-23
+2023,233356,Registered nursing,Bachelor's degree,145,Bon Secours Memorial College of Nursing,Richmond,51087,Private nonprofit,2022-23
+2023,232450,Registered nursing,Associate degree,89,Brightpoint Community College,Chester,51041,Public,2022-23
+2023,231785,Registered nursing,Associate degree,162,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2022-23
+2023,232618,Registered nursing,Associate degree,84,Centra College,Lynchburg,51680,Private nonprofit,2022-23
+2023,232618,Registered nursing,Bachelor's degree,11,Centra College,Lynchburg,51680,Private nonprofit,2022-23
+2023,231697,Registered nursing,Certificate,77,Central Virginia Community College,Lynchburg,51680,Public,2022-23
+2023,460871,Registered nursing,Bachelor's degree,188,Chamberlain University-Virginia,Vienna,51059,Private for-profit,2022-23
+2023,248934,Registered nursing,Associate degree,678,ECPI University,Virginia Beach,51810,Private for-profit,2022-23
+2023,248934,Registered nursing,Bachelor's degree,202,ECPI University,Virginia Beach,51810,Private for-profit,2022-23
+2023,248934,Registered nursing,Master's degree,33,ECPI University,Virginia Beach,51810,Private for-profit,2022-23
+2023,232043,Registered nursing,Bachelor's degree,53,Eastern Mennonite University,Harrisonburg,51660,Private nonprofit,2022-23
+2023,232043,Registered nursing,Graduate certificate,4,Eastern Mennonite University,Harrisonburg,51660,Private nonprofit,2022-23
+2023,232043,Registered nursing,Master's degree,15,Eastern Mennonite University,Harrisonburg,51660,Private nonprofit,2022-23
+2023,441858,Registered nursing,Associate degree,67,Eastern Virginia Career College,Fredericksburg,51177,Private for-profit,2022-23
+2023,232089,Registered nursing,Bachelor's degree,11,Ferrum College,Ferrum,51067,Private nonprofit,2022-23
+2023,233329,Registered nursing,Associate degree,52,Fortis College-Norfolk,Norfolk,51710,Private for-profit,2022-23
+2023,382957,Registered nursing,Associate degree,26,Fortis College-Richmond,Richmond,51087,Private for-profit,2022-23
+2023,232186,Registered nursing,Bachelor's degree,206,George Mason University,Fairfax,51059,Public,2022-23
+2023,232186,Registered nursing,Doctorate,38,George Mason University,Fairfax,51059,Public,2022-23
+2023,232186,Registered nursing,Graduate certificate,10,George Mason University,Fairfax,51059,Public,2022-23
+2023,232186,Registered nursing,Master's degree,106,George Mason University,Fairfax,51059,Public,2022-23
+2023,232195,Registered nursing,Associate degree,131,Germanna Community College,Locust Grove,51137,Public,2022-23
+2023,232265,Registered nursing,Bachelor's degree,12,Hampton University,Hampton,51650,Private nonprofit,2022-23
+2023,232265,Registered nursing,Doctorate,4,Hampton University,Hampton,51650,Private nonprofit,2022-23
+2023,232414,Registered nursing,Associate degree,55,J Sargeant Reynolds Community College,Richmond,51087,Public,2022-23
+2023,232423,Registered nursing,Bachelor's degree,286,James Madison University,Harrisonburg,51660,Public,2022-23
+2023,232423,Registered nursing,Doctorate,11,James Madison University,Harrisonburg,51660,Public,2022-23
+2023,232423,Registered nursing,Master's degree,31,James Madison University,Harrisonburg,51660,Public,2022-23
+2023,232575,Registered nursing,Associate degree,77,Laurel Ridge Community College,Middletown,51069,Public,2022-23
+2023,232557,Registered nursing,Bachelor's degree,291,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232557,Registered nursing,Doctorate,44,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232557,Registered nursing,Graduate certificate,139,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232557,Registered nursing,Master's degree,160,Liberty University,Lynchburg,51680,Private nonprofit,2022-23
+2023,232566,Registered nursing,Bachelor's degree,47,Longwood University,Farmville,51147,Public,2022-23
+2023,232672,Registered nursing,Bachelor's degree,10,Mary Baldwin University,Staunton,51790,Private nonprofit,2022-23
+2023,232672,Registered nursing,Master's degree,2,Mary Baldwin University,Staunton,51790,Private nonprofit,2022-23
+2023,232706,Registered nursing,Bachelor's degree,104,Marymount University,Arlington,51013,Private nonprofit,2022-23
+2023,232706,Registered nursing,Doctorate,3,Marymount University,Arlington,51013,Private nonprofit,2022-23
+2023,232706,Registered nursing,Graduate certificate,2,Marymount University,Arlington,51013,Private nonprofit,2022-23
+2023,232706,Registered nursing,Master's degree,29,Marymount University,Arlington,51013,Private nonprofit,2022-23
+2023,232788,Registered nursing,Associate degree,47,Mountain Empire Community College,Big Stone Gap,51195,Public,2022-23
+2023,231873,Registered nursing,Associate degree,32,Mountain Gateway Community College,Clifton Forge,51005,Public,2022-23
+2023,232867,Registered nursing,Associate degree,46,New River Community College,Dublin,51155,Public,2022-23
+2023,232937,Registered nursing,Bachelor's degree,32,Norfolk State University,Norfolk,51710,Public,2022-23
+2023,232946,Registered nursing,Associate degree,106,Northern Virginia Community College,Annandale,51059,Public,2022-23
+2023,232982,Registered nursing,Bachelor's degree,178,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,232982,Registered nursing,Doctorate,44,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,232982,Registered nursing,Graduate certificate,3,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,232982,Registered nursing,Master's degree,69,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,233019,Registered nursing,Associate degree,19,Patrick & Henry Community College,Martinsville,51089,Public,2022-23
+2023,233019,Registered nursing,Certificate,2,Patrick & Henry Community College,Martinsville,51089,Public,2022-23
+2023,233037,Registered nursing,Associate degree,27,Paul D Camp Community College,Franklin,51620,Public,2022-23
+2023,233037,Registered nursing,Certificate,2,Paul D Camp Community College,Franklin,51620,Public,2022-23
+2023,233116,Registered nursing,Associate degree,69,Piedmont Virginia Community College,Charlottesville,51003,Public,2022-23
+2023,233277,Registered nursing,Bachelor's degree,258,Radford University,Radford,51750,Public,2022-23
+2023,233277,Registered nursing,Doctorate,7,Radford University,Radford,51750,Public,2022-23
+2023,233277,Registered nursing,Graduate certificate,1,Radford University,Radford,51750,Public,2022-23
+2023,233277,Registered nursing,Master's degree,24,Radford University,Radford,51750,Public,2022-23
+2023,233295,Registered nursing,Bachelor's degree,36,Randolph-Macon College,Ashland,51085,Private nonprofit,2022-23
+2023,233310,Registered nursing,Associate degree,47,Rappahannock Community College,Glenns,51073,Public,2022-23
+2023,233310,Registered nursing,Certificate,34,Rappahannock Community College,Glenns,51073,Public,2022-23
+2023,231651,Registered nursing,Bachelor's degree,15,Regent University,Virginia Beach,51810,Private nonprofit,2022-23
+2023,231651,Registered nursing,Master's degree,15,Regent University,Virginia Beach,51810,Private nonprofit,2022-23
+2023,233408,Registered nursing,Associate degree,68,Riverside College of Health Careers,Newport News,51700,Private nonprofit,2022-23
+2023,233408,Registered nursing,Bachelor's degree,25,Riverside College of Health Careers,Newport News,51700,Private nonprofit,2022-23
+2023,232885,Registered nursing,Bachelor's degree,91,Sentara College of Health Sciences,Chesapeake,51550,Private nonprofit,2022-23
+2023,232885,Registered nursing,Master's degree,30,Sentara College of Health Sciences,Chesapeake,51550,Private nonprofit,2022-23
+2023,233541,Registered nursing,Bachelor's degree,113,Shenandoah University,Winchester,51840,Private nonprofit,2022-23
+2023,233541,Registered nursing,Doctorate,1,Shenandoah University,Winchester,51840,Private nonprofit,2022-23
+2023,233541,Registered nursing,Graduate certificate,23,Shenandoah University,Winchester,51840,Private nonprofit,2022-23
+2023,233541,Registered nursing,Master's degree,17,Shenandoah University,Winchester,51840,Private nonprofit,2022-23
+2023,459259,Registered nursing,Bachelor's degree,26,South University-Richmond,Glen Allen,51087,Private for-profit,2022-23
+2023,459259,Registered nursing,Graduate certificate,1,South University-Richmond,Glen Allen,51087,Private for-profit,2022-23
+2023,459259,Registered nursing,Master's degree,8,South University-Richmond,Glen Allen,51087,Private for-profit,2022-23
+2023,459268,Registered nursing,Bachelor's degree,24,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2022-23
+2023,459268,Registered nursing,Master's degree,2,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2022-23
+2023,233082,Registered nursing,Associate degree,33,Southside College of Health Sciences,Colonial Heights,51570,Private nonprofit,2022-23
+2023,233639,Registered nursing,Associate degree,40,Southside Virginia Community College,Alberta,51025,Public,2022-23
+2023,233648,Registered nursing,Associate degree,47,Southwest Virginia Community College,Cedar Bluff,51185,Public,2022-23
+2023,483814,Registered nursing,Associate degree,70,Standard Healthcare Services-College of Nursing,Falls Church,51059,Private for-profit,2022-23
+2023,233772,Registered nursing,Associate degree,54,Tidewater Community College,Norfolk,51710,Public,2022-23
+2023,232609,Registered nursing,Bachelor's degree,33,University of Lynchburg,Lynchburg,51680,Private nonprofit,2022-23
+2023,232681,Registered nursing,Bachelor's degree,39,University of Mary Washington,Fredericksburg,51630,Public,2022-23
+2023,233897,Registered nursing,Bachelor's degree,20,University of Virginia's College at Wise,Wise,51195,Public,2022-23
+2023,234076,Registered nursing,Bachelor's degree,120,University of Virginia-Main Campus,Charlottesville,51003,Public,2022-23
+2023,234076,Registered nursing,Doctorate,28,University of Virginia-Main Campus,Charlottesville,51003,Public,2022-23
+2023,234076,Registered nursing,Graduate certificate,17,University of Virginia-Main Campus,Charlottesville,51003,Public,2022-23
+2023,234076,Registered nursing,Master's degree,112,University of Virginia-Main Campus,Charlottesville,51003,Public,2022-23
+2023,234030,Registered nursing,Bachelor's degree,210,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,234030,Registered nursing,Doctorate,69,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,234030,Registered nursing,Graduate certificate,6,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,234030,Registered nursing,Master's degree,96,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,233903,Registered nursing,Associate degree,77,Virginia Highlands Community College,Abingdon,51191,Public,2022-23
+2023,233754,Registered nursing,Associate degree,69,Virginia Peninsula Community College,Hampton,51650,Public,2022-23
+2023,233754,Registered nursing,Certificate,57,Virginia Peninsula Community College,Hampton,51650,Public,2022-23
+2023,234155,Registered nursing,Bachelor's degree,5,Virginia State University,Petersburg,51041,Public,2022-23
+2023,233949,Registered nursing,Associate degree,48,Virginia Western Community College,Roanoke,51770,Public,2022-23
+2023,233949,Registered nursing,Certificate,20,Virginia Western Community College,Roanoke,51770,Public,2022-23
+2023,234377,Registered nursing,Associate degree,41,Wytheville Community College,Wytheville,51197,Public,2022-23
+2023,231970,Therapy and rehabilitation,Master's degree,14,Eastern Virginia Medical School,Norfolk,51710,Public,2022-23
+2023,232025,Therapy and rehabilitation,Doctorate,32,Emory & Henry University,Emory,51191,Private nonprofit,2022-23
+2023,232186,Therapy and rehabilitation,Bachelor's degree,2,George Mason University,Fairfax,51059,Public,2022-23
+2023,232265,Therapy and rehabilitation,Bachelor's degree,6,Hampton University,Hampton,51650,Private nonprofit,2022-23
+2023,232265,Therapy and rehabilitation,Doctorate,9,Hampton University,Hampton,51650,Private nonprofit,2022-23
+2023,232265,Therapy and rehabilitation,Master's degree,19,Hampton University,Hampton,51650,Private nonprofit,2022-23
+2023,232423,Therapy and rehabilitation,Bachelor's degree,71,James Madison University,Harrisonburg,51660,Public,2022-23
+2023,232423,Therapy and rehabilitation,Doctorate,7,James Madison University,Harrisonburg,51660,Public,2022-23
+2023,232423,Therapy and rehabilitation,Master's degree,51,James Madison University,Harrisonburg,51660,Public,2022-23
+2023,232566,Therapy and rehabilitation,Bachelor's degree,28,Longwood University,Farmville,51147,Public,2022-23
+2023,232566,Therapy and rehabilitation,Master's degree,23,Longwood University,Farmville,51147,Public,2022-23
+2023,232672,Therapy and rehabilitation,Doctorate,63,Mary Baldwin University,Staunton,51790,Private nonprofit,2022-23
+2023,232706,Therapy and rehabilitation,Doctorate,55,Marymount University,Arlington,51013,Private nonprofit,2022-23
+2023,232982,Therapy and rehabilitation,Bachelor's degree,46,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,232982,Therapy and rehabilitation,Doctorate,40,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,232982,Therapy and rehabilitation,Master's degree,26,Old Dominion University,Norfolk,51710,Public,2022-23
+2023,233277,Therapy and rehabilitation,Bachelor's degree,17,Radford University,Radford,51750,Public,2022-23
+2023,233277,Therapy and rehabilitation,Doctorate,30,Radford University,Radford,51750,Public,2022-23
+2023,233277,Therapy and rehabilitation,Master's degree,69,Radford University,Radford,51750,Public,2022-23
+2023,233541,Therapy and rehabilitation,Bachelor's degree,7,Shenandoah University,Winchester,51840,Private nonprofit,2022-23
+2023,233541,Therapy and rehabilitation,Doctorate,129,Shenandoah University,Winchester,51840,Private nonprofit,2022-23
+2023,233541,Therapy and rehabilitation,Graduate certificate,10,Shenandoah University,Winchester,51840,Private nonprofit,2022-23
+2023,233541,Therapy and rehabilitation,Master's degree,36,Shenandoah University,Winchester,51840,Private nonprofit,2022-23
+2023,232609,Therapy and rehabilitation,Doctorate,43,University of Lynchburg,Lynchburg,51680,Private nonprofit,2022-23
+2023,234076,Therapy and rehabilitation,Bachelor's degree,33,University of Virginia-Main Campus,Charlottesville,51003,Public,2022-23
+2023,234076,Therapy and rehabilitation,Master's degree,30,University of Virginia-Main Campus,Charlottesville,51003,Public,2022-23
+2023,234030,Therapy and rehabilitation,Doctorate,104,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,234030,Therapy and rehabilitation,Graduate certificate,3,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,234030,Therapy and rehabilitation,Master's degree,40,Virginia Commonwealth University,Richmond,51760,Public,2022-23
+2023,234173,Therapy and rehabilitation,Bachelor's degree,7,Virginia Wesleyan University,Virginia Beach,51810,Private nonprofit,2022-23
+2024,231536,Behavioral health,Associate degree,14,Blue Ridge Community College,Weyers Cave,51015,Public,2023-24
+2024,231536,Behavioral health,Certificate,64,Blue Ridge Community College,Weyers Cave,51015,Public,2023-24
+2024,231554,Behavioral health,Master's degree,11,Bluefield University,Bluefield,51185,Private nonprofit,2023-24
+2024,231581,Behavioral health,Master's degree,6,Bridgewater College,Bridgewater,51165,Private nonprofit,2023-24
+2024,232450,Behavioral health,Associate degree,21,Brightpoint Community College,Chester,51041,Public,2023-24
+2024,232450,Behavioral health,Certificate,11,Brightpoint Community College,Chester,51041,Public,2023-24
+2024,445869,Behavioral health,Master's degree,54,Divine Mercy University,Sterling,51107,Private nonprofit,2023-24
+2024,232043,Behavioral health,Master's degree,14,Eastern Mennonite University,Harrisonburg,51660,Private nonprofit,2023-24
+2024,232025,Behavioral health,Master's degree,8,Emory & Henry University,Emory,51191,Private nonprofit,2023-24
+2024,232195,Behavioral health,Certificate,17,Germanna Community College,Locust Grove,51137,Public,2023-24
+2024,232414,Behavioral health,Associate degree,24,J Sargeant Reynolds Community College,Richmond,51087,Public,2023-24
+2024,232414,Behavioral health,Certificate,114,J Sargeant Reynolds Community College,Richmond,51087,Public,2023-24
+2024,232423,Behavioral health,Bachelor's degree,449,James Madison University,Harrisonburg,51660,Public,2023-24
+2024,232557,Behavioral health,Certificate,4,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232557,Behavioral health,Graduate certificate,13,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232557,Behavioral health,Master's degree,738,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232706,Behavioral health,Master's degree,39,Marymount University,Arlington,51013,Private nonprofit,2023-24
+2024,232867,Behavioral health,Associate degree,16,New River Community College,Dublin,51155,Public,2023-24
+2024,232867,Behavioral health,Certificate,8,New River Community College,Dublin,51155,Public,2023-24
+2024,232946,Behavioral health,Certificate,9,Northern Virginia Community College,Annandale,51059,Public,2023-24
+2024,232982,Behavioral health,Bachelor's degree,143,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,232982,Behavioral health,Certificate,71,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,233019,Behavioral health,Certificate,10,Patrick & Henry Community College,Martinsville,51089,Public,2023-24
+2024,231651,Behavioral health,Master's degree,158,Regent University,Virginia Beach,51810,Private nonprofit,2023-24
+2024,459259,Behavioral health,Master's degree,8,South University-Richmond,Glen Allen,51087,Private for-profit,2023-24
+2024,459268,Behavioral health,Master's degree,10,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2023-24
+2024,233639,Behavioral health,Associate degree,23,Southside Virginia Community College,Alberta,51025,Public,2023-24
+2024,233639,Behavioral health,Certificate,17,Southside Virginia Community College,Alberta,51025,Public,2023-24
+2024,233648,Behavioral health,Associate degree,21,Southwest Virginia Community College,Cedar Bluff,51185,Public,2023-24
+2024,233648,Behavioral health,Certificate,4,Southwest Virginia Community College,Cedar Bluff,51185,Public,2023-24
+2024,233772,Behavioral health,Associate degree,30,Tidewater Community College,Norfolk,51710,Public,2023-24
+2024,232609,Behavioral health,Master's degree,8,University of Lynchburg,Lynchburg,51680,Private nonprofit,2023-24
+2024,234030,Behavioral health,Graduate certificate,9,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,234030,Behavioral health,Master's degree,21,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,233903,Behavioral health,Associate degree,6,Virginia Highlands Community College,Abingdon,51191,Public,2023-24
+2024,233903,Behavioral health,Certificate,4,Virginia Highlands Community College,Abingdon,51191,Public,2023-24
+2024,233754,Behavioral health,Associate degree,22,Virginia Peninsula Community College,Hampton,51650,Public,2023-24
+2024,233754,Behavioral health,Certificate,9,Virginia Peninsula Community College,Hampton,51650,Public,2023-24
+2024,234164,Behavioral health,Master's degree,7,Virginia Union University,Richmond,51760,Private nonprofit,2023-24
+2024,233949,Behavioral health,Associate degree,16,Virginia Western Community College,Roanoke,51770,Public,2023-24
+2024,233949,Behavioral health,Certificate,31,Virginia Western Community College,Roanoke,51770,Public,2023-24
+2024,234377,Behavioral health,Certificate,4,Wytheville Community College,Wytheville,51197,Public,2023-24
+2024,232797,Clinical laboratory science,Certificate,3,American National University,Salem,51775,Private for-profit,2023-24
+2024,231697,Clinical laboratory science,Associate degree,3,Central Virginia Community College,Lynchburg,51680,Public,2023-24
+2024,437769,Clinical laboratory science,Certificate,14,Chester Career College,CHESTER,51041,Private for-profit,2023-24
+2024,231882,Clinical laboratory science,Certificate,34,Danville Community College,Danville,51590,Public,2023-24
+2024,232043,Clinical laboratory science,Bachelor's degree,3,Eastern Mennonite University,Harrisonburg,51660,Private nonprofit,2023-24
+2024,441858,Clinical laboratory science,Certificate,15,Eastern Virginia Career College,Fredericksburg,51177,Private for-profit,2023-24
+2024,231970,Clinical laboratory science,Master's degree,2,Eastern Virginia Medical School,Norfolk,51710,Public,2023-24
+2024,232186,Clinical laboratory science,Bachelor's degree,14,George Mason University,Fairfax,51059,Public,2023-24
+2024,232414,Clinical laboratory science,Associate degree,28,J Sargeant Reynolds Community College,Richmond,51087,Public,2023-24
+2024,232414,Clinical laboratory science,Certificate,2,J Sargeant Reynolds Community College,Richmond,51087,Public,2023-24
+2024,232575,Clinical laboratory science,Associate degree,4,Laurel Ridge Community College,Middletown,51069,Public,2023-24
+2024,232672,Clinical laboratory science,Bachelor's degree,1,Mary Baldwin University,Staunton,51790,Private nonprofit,2023-24
+2024,232788,Clinical laboratory science,Certificate,21,Mountain Empire Community College,Big Stone Gap,51195,Public,2023-24
+2024,232946,Clinical laboratory science,Associate degree,5,Northern Virginia Community College,Annandale,51059,Public,2023-24
+2024,232946,Clinical laboratory science,Certificate,20,Northern Virginia Community College,Annandale,51059,Public,2023-24
+2024,232982,Clinical laboratory science,Bachelor's degree,19,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,232982,Clinical laboratory science,Graduate certificate,1,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,233037,Clinical laboratory science,Certificate,4,Paul D Camp Community College,Franklin,51620,Public,2023-24
+2024,233277,Clinical laboratory science,Bachelor's degree,16,Radford University,Radford,51750,Public,2023-24
+2024,233648,Clinical laboratory science,Certificate,8,Southwest Virginia Community College,Cedar Bluff,51185,Public,2023-24
+2024,233772,Clinical laboratory science,Associate degree,13,Tidewater Community College,Norfolk,51710,Public,2023-24
+2024,233772,Clinical laboratory science,Certificate,29,Tidewater Community College,Norfolk,51710,Public,2023-24
+2024,234030,Clinical laboratory science,Bachelor's degree,26,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,234030,Clinical laboratory science,Master's degree,9,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,233949,Clinical laboratory science,Associate degree,7,Virginia Western Community College,Roanoke,51770,Public,2023-24
+2024,233949,Clinical laboratory science,Certificate,28,Virginia Western Community College,Roanoke,51770,Public,2023-24
+2024,234377,Clinical laboratory science,Associate degree,12,Wytheville Community College,Wytheville,51197,Public,2023-24
+2024,234377,Clinical laboratory science,Certificate,14,Wytheville Community College,Wytheville,51197,Public,2023-24
+2024,377458,Dental hygiene and assisting,Certificate,17,Centura College-Norfolk,Norfolk,51710,Private for-profit,2023-24
+2024,455983,Dental hygiene and assisting,Associate degree,9,Columbia College,Vienna,51059,Private for-profit,2023-24
+2024,455983,Dental hygiene and assisting,Certificate,6,Columbia College,Vienna,51059,Private for-profit,2023-24
+2024,231882,Dental hygiene and assisting,Certificate,12,Danville Community College,Danville,51590,Public,2023-24
+2024,248934,Dental hygiene and assisting,Associate degree,49,ECPI University,Virginia Beach,51810,Private for-profit,2023-24
+2024,233329,Dental hygiene and assisting,Certificate,11,Fortis College-Norfolk,Norfolk,51710,Private for-profit,2023-24
+2024,382957,Dental hygiene and assisting,Certificate,10,Fortis College-Richmond,Richmond,51087,Private for-profit,2023-24
+2024,232195,Dental hygiene and assisting,Associate degree,5,Germanna Community College,Locust Grove,51137,Public,2023-24
+2024,232195,Dental hygiene and assisting,Certificate,16,Germanna Community College,Locust Grove,51137,Public,2023-24
+2024,232414,Dental hygiene and assisting,Certificate,15,J Sargeant Reynolds Community College,Richmond,51087,Public,2023-24
+2024,232788,Dental hygiene and assisting,Certificate,6,Mountain Empire Community College,Big Stone Gap,51195,Public,2023-24
+2024,232946,Dental hygiene and assisting,Associate degree,30,Northern Virginia Community College,Annandale,51059,Public,2023-24
+2024,232946,Dental hygiene and assisting,Certificate,14,Northern Virginia Community College,Annandale,51059,Public,2023-24
+2024,232982,Dental hygiene and assisting,Bachelor's degree,41,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,232982,Dental hygiene and assisting,Master's degree,38,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,234030,Dental hygiene and assisting,Bachelor's degree,16,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,233754,Dental hygiene and assisting,Associate degree,10,Virginia Peninsula Community College,Hampton,51650,Public,2023-24
+2024,233754,Dental hygiene and assisting,Certificate,1,Virginia Peninsula Community College,Hampton,51650,Public,2023-24
+2024,233949,Dental hygiene and assisting,Associate degree,34,Virginia Western Community College,Roanoke,51770,Public,2023-24
+2024,233949,Dental hygiene and assisting,Certificate,23,Virginia Western Community College,Roanoke,51770,Public,2023-24
+2024,234377,Dental hygiene and assisting,Associate degree,18,Wytheville Community College,Wytheville,51197,Public,2023-24
+2024,234377,Dental hygiene and assisting,Certificate,29,Wytheville Community College,Wytheville,51197,Public,2023-24
+2024,234030,Dentistry,Doctorate,108,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,234030,Dentistry,Master's degree,16,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,232797,Health administration and records,Associate degree,25,American National University,Salem,51775,Private for-profit,2023-24
+2024,232797,Health administration and records,Bachelor's degree,5,American National University,Salem,51775,Private for-profit,2023-24
+2024,232797,Health administration and records,Certificate,36,American National University,Salem,51775,Private for-profit,2023-24
+2024,231536,Health administration and records,Certificate,11,Blue Ridge Community College,Weyers Cave,51015,Public,2023-24
+2024,231785,Health administration and records,Associate degree,9,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2023-24
+2024,231785,Health administration and records,Certificate,11,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2023-24
+2024,231697,Health administration and records,Certificate,18,Central Virginia Community College,Lynchburg,51680,Public,2023-24
+2024,420024,Health administration and records,Associate degree,28,Centura College-Chesapeake,Chesapeake,51550,Private for-profit,2023-24
+2024,420024,Health administration and records,Certificate,53,Centura College-Chesapeake,Chesapeake,51550,Private for-profit,2023-24
+2024,377449,Health administration and records,Certificate,101,Centura College-Newport News,Newport News,51700,Private for-profit,2023-24
+2024,377458,Health administration and records,Associate degree,9,Centura College-Norfolk,Norfolk,51710,Private for-profit,2023-24
+2024,377458,Health administration and records,Certificate,96,Centura College-Norfolk,Norfolk,51710,Private for-profit,2023-24
+2024,232016,Health administration and records,Associate degree,1,Centura College-Virginia Beach,Virginia Beach,51810,Private for-profit,2023-24
+2024,232016,Health administration and records,Certificate,10,Centura College-Virginia Beach,Virginia Beach,51810,Private for-profit,2023-24
+2024,231882,Health administration and records,Certificate,15,Danville Community College,Danville,51590,Public,2023-24
+2024,248934,Health administration and records,Bachelor's degree,70,ECPI University,Virginia Beach,51810,Private for-profit,2023-24
+2024,248934,Health administration and records,Master's degree,14,ECPI University,Virginia Beach,51810,Private for-profit,2023-24
+2024,232052,Health administration and records,Certificate,26,Eastern Shore Community College,Melfa,51001,Public,2023-24
+2024,231970,Health administration and records,Doctorate,21,Eastern Virginia Medical School,Norfolk,51710,Public,2023-24
+2024,231970,Health administration and records,Master's degree,2,Eastern Virginia Medical School,Norfolk,51710,Public,2023-24
+2024,232186,Health administration and records,Bachelor's degree,13,George Mason University,Fairfax,51059,Public,2023-24
+2024,232186,Health administration and records,Graduate certificate,4,George Mason University,Fairfax,51059,Public,2023-24
+2024,232186,Health administration and records,Master's degree,151,George Mason University,Fairfax,51059,Public,2023-24
+2024,232414,Health administration and records,Certificate,34,J Sargeant Reynolds Community College,Richmond,51087,Public,2023-24
+2024,232423,Health administration and records,Bachelor's degree,61,James Madison University,Harrisonburg,51660,Public,2023-24
+2024,232575,Health administration and records,Associate degree,17,Laurel Ridge Community College,Middletown,51069,Public,2023-24
+2024,232575,Health administration and records,Certificate,13,Laurel Ridge Community College,Middletown,51069,Public,2023-24
+2024,232557,Health administration and records,Associate degree,40,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232557,Health administration and records,Bachelor's degree,65,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232557,Health administration and records,Certificate,14,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232557,Health administration and records,Master's degree,90,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232672,Health administration and records,Bachelor's degree,10,Mary Baldwin University,Staunton,51790,Private nonprofit,2023-24
+2024,232672,Health administration and records,Master's degree,13,Mary Baldwin University,Staunton,51790,Private nonprofit,2023-24
+2024,232706,Health administration and records,Graduate certificate,1,Marymount University,Arlington,51013,Private nonprofit,2023-24
+2024,498757,Health administration and records,Certificate,4,Medical Solutions Academy,Danville,51590,Private for-profit,2023-24
+2024,232788,Health administration and records,Associate degree,6,Mountain Empire Community College,Big Stone Gap,51195,Public,2023-24
+2024,232788,Health administration and records,Certificate,26,Mountain Empire Community College,Big Stone Gap,51195,Public,2023-24
+2024,232867,Health administration and records,Certificate,49,New River Community College,Dublin,51155,Public,2023-24
+2024,232937,Health administration and records,Bachelor's degree,53,Norfolk State University,Norfolk,51710,Public,2023-24
+2024,232937,Health administration and records,Master's degree,8,Norfolk State University,Norfolk,51710,Public,2023-24
+2024,232946,Health administration and records,Associate degree,4,Northern Virginia Community College,Annandale,51059,Public,2023-24
+2024,232946,Health administration and records,Certificate,9,Northern Virginia Community College,Annandale,51059,Public,2023-24
+2024,233019,Health administration and records,Certificate,2,Patrick & Henry Community College,Martinsville,51089,Public,2023-24
+2024,233037,Health administration and records,Certificate,11,Paul D Camp Community College,Franklin,51620,Public,2023-24
+2024,233116,Health administration and records,Certificate,6,Piedmont Virginia Community College,Charlottesville,51003,Public,2023-24
+2024,233277,Health administration and records,Bachelor's degree,16,Radford University,Radford,51750,Public,2023-24
+2024,233277,Health administration and records,Master's degree,9,Radford University,Radford,51750,Public,2023-24
+2024,231651,Health administration and records,Bachelor's degree,8,Regent University,Virginia Beach,51810,Private nonprofit,2023-24
+2024,231651,Health administration and records,Master's degree,3,Regent University,Virginia Beach,51810,Private nonprofit,2023-24
+2024,233541,Health administration and records,Graduate certificate,1,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,459259,Health administration and records,Bachelor's degree,1,South University-Richmond,Glen Allen,51087,Private for-profit,2023-24
+2024,459268,Health administration and records,Associate degree,7,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2023-24
+2024,459268,Health administration and records,Bachelor's degree,3,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2023-24
+2024,459268,Health administration and records,Master's degree,1,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2023-24
+2024,233639,Health administration and records,Certificate,13,Southside Virginia Community College,Alberta,51025,Public,2023-24
+2024,233648,Health administration and records,Certificate,20,Southwest Virginia Community College,Cedar Bluff,51185,Public,2023-24
+2024,233684,Health administration and records,Master's degree,13,Strayer University-Virginia,Arlington,51013,Private for-profit,2023-24
+2024,233772,Health administration and records,Associate degree,19,Tidewater Community College,Norfolk,51710,Public,2023-24
+2024,233772,Health administration and records,Certificate,21,Tidewater Community College,Norfolk,51710,Public,2023-24
+2024,232609,Health administration and records,Graduate certificate,12,University of Lynchburg,Lynchburg,51680,Private nonprofit,2023-24
+2024,437097,Health administration and records,Bachelor's degree,2,University of Management and Technology,Arlington,51013,Private for-profit,2023-24
+2024,234076,Health administration and records,Bachelor's degree,2,University of Virginia-Main Campus,Charlottesville,51003,Public,2023-24
+2024,234076,Health administration and records,Graduate certificate,2,University of Virginia-Main Campus,Charlottesville,51003,Public,2023-24
+2024,442639,Health administration and records,Master's degree,22,University of the Potomac-VA Campus,FALLS CHURCH,51059,Private for-profit,2023-24
+2024,234030,Health administration and records,Bachelor's degree,42,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,234030,Health administration and records,Doctorate,1,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,234030,Health administration and records,Graduate certificate,14,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,234030,Health administration and records,Master's degree,52,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,233903,Health administration and records,Certificate,35,Virginia Highlands Community College,Abingdon,51191,Public,2023-24
+2024,233754,Health administration and records,Certificate,1,Virginia Peninsula Community College,Hampton,51650,Public,2023-24
+2024,234164,Health administration and records,Master's degree,6,Virginia Union University,Richmond,51760,Private nonprofit,2023-24
+2024,233949,Health administration and records,Certificate,43,Virginia Western Community College,Roanoke,51770,Public,2023-24
+2024,234377,Health administration and records,Certificate,25,Wytheville Community College,Wytheville,51197,Public,2023-24
+2024,231536,"Imaging, surgical and emergency care",Associate degree,10,Blue Ridge Community College,Weyers Cave,51015,Public,2023-24
+2024,231536,"Imaging, surgical and emergency care",Certificate,39,Blue Ridge Community College,Weyers Cave,51015,Public,2023-24
+2024,233480,"Imaging, surgical and emergency care",Associate degree,12,Bon Secours St Mary's Hospital School of Medical Imaging,Richmond,51087,Private nonprofit,2023-24
+2024,231581,"Imaging, surgical and emergency care",Master's degree,7,Bridgewater College,Bridgewater,51165,Private nonprofit,2023-24
+2024,232450,"Imaging, surgical and emergency care",Associate degree,2,Brightpoint Community College,Chester,51041,Public,2023-24
+2024,232450,"Imaging, surgical and emergency care",Certificate,1,Brightpoint Community College,Chester,51041,Public,2023-24
+2024,231697,"Imaging, surgical and emergency care",Associate degree,27,Central Virginia Community College,Lynchburg,51680,Public,2023-24
+2024,231697,"Imaging, surgical and emergency care",Certificate,117,Central Virginia Community College,Lynchburg,51680,Public,2023-24
+2024,437769,"Imaging, surgical and emergency care",Associate degree,14,Chester Career College,CHESTER,51041,Private for-profit,2023-24
+2024,231882,"Imaging, surgical and emergency care",Associate degree,2,Danville Community College,Danville,51590,Public,2023-24
+2024,231882,"Imaging, surgical and emergency care",Certificate,20,Danville Community College,Danville,51590,Public,2023-24
+2024,248934,"Imaging, surgical and emergency care",Associate degree,130,ECPI University,Virginia Beach,51810,Private for-profit,2023-24
+2024,248934,"Imaging, surgical and emergency care",Bachelor's degree,5,ECPI University,Virginia Beach,51810,Private for-profit,2023-24
+2024,232052,"Imaging, surgical and emergency care",Certificate,1,Eastern Shore Community College,Melfa,51001,Public,2023-24
+2024,382957,"Imaging, surgical and emergency care",Associate degree,8,Fortis College-Richmond,Richmond,51087,Private for-profit,2023-24
+2024,232186,"Imaging, surgical and emergency care",Master's degree,9,George Mason University,Fairfax,51059,Public,2023-24
+2024,232195,"Imaging, surgical and emergency care",Associate degree,2,Germanna Community College,Locust Grove,51137,Public,2023-24
+2024,232195,"Imaging, surgical and emergency care",Certificate,495,Germanna Community College,Locust Grove,51137,Public,2023-24
+2024,232414,"Imaging, surgical and emergency care",Associate degree,29,J Sargeant Reynolds Community College,Richmond,51087,Public,2023-24
+2024,232414,"Imaging, surgical and emergency care",Certificate,71,J Sargeant Reynolds Community College,Richmond,51087,Public,2023-24
+2024,232423,"Imaging, surgical and emergency care",Master's degree,17,James Madison University,Harrisonburg,51660,Public,2023-24
+2024,232575,"Imaging, surgical and emergency care",Associate degree,11,Laurel Ridge Community College,Middletown,51069,Public,2023-24
+2024,232575,"Imaging, surgical and emergency care",Certificate,84,Laurel Ridge Community College,Middletown,51069,Public,2023-24
+2024,232557,"Imaging, surgical and emergency care",Bachelor's degree,24,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232557,"Imaging, surgical and emergency care",Master's degree,3,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232788,"Imaging, surgical and emergency care",Associate degree,12,Mountain Empire Community College,Big Stone Gap,51195,Public,2023-24
+2024,232788,"Imaging, surgical and emergency care",Certificate,104,Mountain Empire Community College,Big Stone Gap,51195,Public,2023-24
+2024,231873,"Imaging, surgical and emergency care",Certificate,23,Mountain Gateway Community College,Clifton Forge,51005,Public,2023-24
+2024,232867,"Imaging, surgical and emergency care",Certificate,28,New River Community College,Dublin,51155,Public,2023-24
+2024,232946,"Imaging, surgical and emergency care",Associate degree,83,Northern Virginia Community College,Annandale,51059,Public,2023-24
+2024,232982,"Imaging, surgical and emergency care",Bachelor's degree,7,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,232982,"Imaging, surgical and emergency care",Graduate certificate,3,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,232982,"Imaging, surgical and emergency care",Master's degree,11,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,233019,"Imaging, surgical and emergency care",Associate degree,1,Patrick & Henry Community College,Martinsville,51089,Public,2023-24
+2024,233019,"Imaging, surgical and emergency care",Certificate,1,Patrick & Henry Community College,Martinsville,51089,Public,2023-24
+2024,233037,"Imaging, surgical and emergency care",Certificate,1,Paul D Camp Community College,Franklin,51620,Public,2023-24
+2024,233116,"Imaging, surgical and emergency care",Associate degree,48,Piedmont Virginia Community College,Charlottesville,51003,Public,2023-24
+2024,233116,"Imaging, surgical and emergency care",Certificate,155,Piedmont Virginia Community College,Charlottesville,51003,Public,2023-24
+2024,233277,"Imaging, surgical and emergency care",Bachelor's degree,44,Radford University,Radford,51750,Public,2023-24
+2024,233277,"Imaging, surgical and emergency care",Master's degree,2,Radford University,Radford,51750,Public,2023-24
+2024,233310,"Imaging, surgical and emergency care",Certificate,38,Rappahannock Community College,Glenns,51073,Public,2023-24
+2024,233408,"Imaging, surgical and emergency care",Associate degree,28,Riverside College of Health Careers,Newport News,51700,Private nonprofit,2023-24
+2024,233408,"Imaging, surgical and emergency care",Certificate,7,Riverside College of Health Careers,Newport News,51700,Private nonprofit,2023-24
+2024,232885,"Imaging, surgical and emergency care",Associate degree,21,Sentara College of Health Sciences,Chesapeake,51550,Private nonprofit,2023-24
+2024,233541,"Imaging, surgical and emergency care",Master's degree,11,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,233082,"Imaging, surgical and emergency care",Associate degree,23,Southside College of Health Sciences,Colonial Heights,51570,Private nonprofit,2023-24
+2024,233639,"Imaging, surgical and emergency care",Associate degree,6,Southside Virginia Community College,Alberta,51025,Public,2023-24
+2024,233639,"Imaging, surgical and emergency care",Certificate,69,Southside Virginia Community College,Alberta,51025,Public,2023-24
+2024,233648,"Imaging, surgical and emergency care",Associate degree,16,Southwest Virginia Community College,Cedar Bluff,51185,Public,2023-24
+2024,233648,"Imaging, surgical and emergency care",Certificate,53,Southwest Virginia Community College,Cedar Bluff,51185,Public,2023-24
+2024,232724,"Imaging, surgical and emergency care",Associate degree,22,Sovah School of Health Professions,Danville,51590,Private for-profit,2023-24
+2024,233772,"Imaging, surgical and emergency care",Associate degree,70,Tidewater Community College,Norfolk,51710,Public,2023-24
+2024,233772,"Imaging, surgical and emergency care",Certificate,89,Tidewater Community College,Norfolk,51710,Public,2023-24
+2024,232609,"Imaging, surgical and emergency care",Master's degree,14,University of Lynchburg,Lynchburg,51680,Private nonprofit,2023-24
+2024,234076,"Imaging, surgical and emergency care",Master's degree,20,University of Virginia-Main Campus,Charlottesville,51003,Public,2023-24
+2024,234030,"Imaging, surgical and emergency care",Bachelor's degree,38,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,233903,"Imaging, surgical and emergency care",Associate degree,18,Virginia Highlands Community College,Abingdon,51191,Public,2023-24
+2024,233903,"Imaging, surgical and emergency care",Certificate,18,Virginia Highlands Community College,Abingdon,51191,Public,2023-24
+2024,233754,"Imaging, surgical and emergency care",Associate degree,15,Virginia Peninsula Community College,Hampton,51650,Public,2023-24
+2024,233949,"Imaging, surgical and emergency care",Associate degree,42,Virginia Western Community College,Roanoke,51770,Public,2023-24
+2024,233949,"Imaging, surgical and emergency care",Certificate,31,Virginia Western Community College,Roanoke,51770,Public,2023-24
+2024,234377,"Imaging, surgical and emergency care",Certificate,13,Wytheville Community College,Wytheville,51197,Public,2023-24
+2024,232797,Medical assisting and health aides,Associate degree,23,American National University,Salem,51775,Private for-profit,2023-24
+2024,232797,Medical assisting and health aides,Certificate,12,American National University,Salem,51775,Private for-profit,2023-24
+2024,231785,Medical assisting and health aides,Associate degree,25,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2023-24
+2024,437769,Medical assisting and health aides,Associate degree,3,Chester Career College,CHESTER,51041,Private for-profit,2023-24
+2024,437769,Medical assisting and health aides,Certificate,1,Chester Career College,CHESTER,51041,Private for-profit,2023-24
+2024,248934,Medical assisting and health aides,Associate degree,294,ECPI University,Virginia Beach,51810,Private for-profit,2023-24
+2024,248934,Medical assisting and health aides,Certificate,1,ECPI University,Virginia Beach,51810,Private for-profit,2023-24
+2024,232052,Medical assisting and health aides,Certificate,13,Eastern Shore Community College,Melfa,51001,Public,2023-24
+2024,441858,Medical assisting and health aides,Associate degree,6,Eastern Virginia Career College,Fredericksburg,51177,Private for-profit,2023-24
+2024,441858,Medical assisting and health aides,Certificate,8,Eastern Virginia Career College,Fredericksburg,51177,Private for-profit,2023-24
+2024,231970,Medical assisting and health aides,Master's degree,23,Eastern Virginia Medical School,Norfolk,51710,Public,2023-24
+2024,233329,Medical assisting and health aides,Certificate,28,Fortis College-Norfolk,Norfolk,51710,Private for-profit,2023-24
+2024,382957,Medical assisting and health aides,Certificate,45,Fortis College-Richmond,Richmond,51087,Private for-profit,2023-24
+2024,232195,Medical assisting and health aides,Associate degree,9,Germanna Community College,Locust Grove,51137,Public,2023-24
+2024,498757,Medical assisting and health aides,Certificate,43,Medical Solutions Academy,Danville,51590,Private for-profit,2023-24
+2024,232946,Medical assisting and health aides,Associate degree,36,Northern Virginia Community College,Annandale,51059,Public,2023-24
+2024,233019,Medical assisting and health aides,Associate degree,13,Patrick & Henry Community College,Martinsville,51089,Public,2023-24
+2024,233277,Medical assisting and health aides,Associate degree,15,Radford University,Radford,51750,Public,2023-24
+2024,233408,Medical assisting and health aides,Associate degree,6,Riverside College of Health Careers,Newport News,51700,Private nonprofit,2023-24
+2024,459259,Medical assisting and health aides,Associate degree,14,South University-Richmond,Glen Allen,51087,Private for-profit,2023-24
+2024,459268,Medical assisting and health aides,Associate degree,9,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2023-24
+2024,233648,Medical assisting and health aides,Associate degree,15,Southwest Virginia Community College,Cedar Bluff,51185,Public,2023-24
+2024,233772,Medical assisting and health aides,Associate degree,34,Tidewater Community College,Norfolk,51710,Public,2023-24
+2024,233949,Medical assisting and health aides,Associate degree,22,Virginia Western Community College,Roanoke,51770,Public,2023-24
+2024,233949,Medical assisting and health aides,Certificate,7,Virginia Western Community College,Roanoke,51770,Public,2023-24
+2024,234377,Medical assisting and health aides,Associate degree,7,Wytheville Community College,Wytheville,51197,Public,2023-24
+2024,231970,Medicine (MD and DO),Doctorate,135,Eastern Virginia Medical School,Norfolk,51710,Public,2023-24
+2024,442806,Medicine (MD and DO),Doctorate,612,Edward Via College of Osteopathic Medicine,Blacksburg,51121,Private nonprofit,2023-24
+2024,232557,Medicine (MD and DO),Doctorate,145,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,234076,Medicine (MD and DO),Doctorate,144,University of Virginia-Main Campus,Charlottesville,51003,Public,2023-24
+2024,234030,Medicine (MD and DO),Doctorate,175,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,233921,Medicine (MD and DO),Doctorate,42,Virginia Polytechnic Institute and State University,Blacksburg,51121,Public,2023-24
+2024,231420,Other health programs,Bachelor's degree,8,Averett University,Danville,51590,Private nonprofit,2023-24
+2024,232450,Other health programs,Associate degree,94,Brightpoint Community College,Chester,51041,Public,2023-24
+2024,232450,Other health programs,Certificate,10,Brightpoint Community College,Chester,51041,Public,2023-24
+2024,430306,Other health programs,Certificate,38,Cayce/Reilly School of Massage,Virginia Beach,51810,Private nonprofit,2023-24
+2024,420024,Other health programs,Certificate,45,Centura College-Chesapeake,Chesapeake,51550,Private for-profit,2023-24
+2024,377449,Other health programs,Certificate,11,Centura College-Newport News,Newport News,51700,Private for-profit,2023-24
+2024,437769,Other health programs,Certificate,9,Chester Career College,CHESTER,51041,Private for-profit,2023-24
+2024,455983,Other health programs,Certificate,76,Columbia College,Vienna,51059,Private for-profit,2023-24
+2024,248934,Other health programs,Certificate,10,ECPI University,Virginia Beach,51810,Private for-profit,2023-24
+2024,232043,Other health programs,Graduate certificate,3,Eastern Mennonite University,Harrisonburg,51660,Private nonprofit,2023-24
+2024,441858,Other health programs,Certificate,13,Eastern Virginia Career College,Fredericksburg,51177,Private for-profit,2023-24
+2024,231970,Other health programs,Master's degree,12,Eastern Virginia Medical School,Norfolk,51710,Public,2023-24
+2024,233329,Other health programs,Certificate,1,Fortis College-Norfolk,Norfolk,51710,Private for-profit,2023-24
+2024,382957,Other health programs,Certificate,30,Fortis College-Richmond,Richmond,51087,Private for-profit,2023-24
+2024,232186,Other health programs,Bachelor's degree,93,George Mason University,Fairfax,51059,Public,2023-24
+2024,232186,Other health programs,Graduate certificate,2,George Mason University,Fairfax,51059,Public,2023-24
+2024,232186,Other health programs,Master's degree,7,George Mason University,Fairfax,51059,Public,2023-24
+2024,232265,Other health programs,Bachelor's degree,10,Hampton University,Hampton,51650,Private nonprofit,2023-24
+2024,232414,Other health programs,Associate degree,11,J Sargeant Reynolds Community College,Richmond,51087,Public,2023-24
+2024,232414,Other health programs,Certificate,3,J Sargeant Reynolds Community College,Richmond,51087,Public,2023-24
+2024,232557,Other health programs,Bachelor's degree,151,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232557,Other health programs,Certificate,20,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232557,Other health programs,Doctorate,37,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232557,Other health programs,Graduate certificate,29,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,494621,Other health programs,Certificate,27,Lotus Professional College,Richmond,51087,Private for-profit,2023-24
+2024,494621,Other health programs,Master's degree,4,Lotus Professional College,Richmond,51087,Private for-profit,2023-24
+2024,232672,Other health programs,Bachelor's degree,17,Mary Baldwin University,Staunton,51790,Private nonprofit,2023-24
+2024,232706,Other health programs,Bachelor's degree,37,Marymount University,Arlington,51013,Private nonprofit,2023-24
+2024,232706,Other health programs,Master's degree,3,Marymount University,Arlington,51013,Private nonprofit,2023-24
+2024,232946,Other health programs,Associate degree,36,Northern Virginia Community College,Annandale,51059,Public,2023-24
+2024,461412,Other health programs,Certificate,98,Northern Virginia School of Therapeutic Massage,Falls Church,51059,Private for-profit,2023-24
+2024,232982,Other health programs,Bachelor's degree,117,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,232982,Other health programs,Doctorate,2,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,232982,Other health programs,Graduate certificate,4,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,233019,Other health programs,Certificate,6,Patrick & Henry Community College,Martinsville,51089,Public,2023-24
+2024,233277,Other health programs,Bachelor's degree,64,Radford University,Radford,51750,Public,2023-24
+2024,233277,Other health programs,Master's degree,6,Radford University,Radford,51750,Public,2023-24
+2024,233541,Other health programs,Graduate certificate,4,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,233541,Other health programs,Master's degree,2,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,459259,Other health programs,Bachelor's degree,2,South University-Richmond,Glen Allen,51087,Private for-profit,2023-24
+2024,459268,Other health programs,Bachelor's degree,4,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2023-24
+2024,233286,Other health programs,Certificate,7,Sylvain Melloul International Hair Academy,Lynchburg,51680,Private for-profit,2023-24
+2024,232609,Other health programs,Graduate certificate,5,University of Lynchburg,Lynchburg,51680,Private nonprofit,2023-24
+2024,233374,Other health programs,Bachelor's degree,34,University of Richmond,University of Richmond,51760,Private nonprofit,2023-24
+2024,234076,Other health programs,Master's degree,7,University of Virginia-Main Campus,Charlottesville,51003,Public,2023-24
+2024,234030,Other health programs,Doctorate,5,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,233754,Other health programs,Associate degree,66,Virginia Peninsula Community College,Hampton,51650,Public,2023-24
+2024,233921,Other health programs,Graduate certificate,1,Virginia Polytechnic Institute and State University,Blacksburg,51121,Public,2023-24
+2024,233921,Other health programs,Master's degree,17,Virginia Polytechnic Institute and State University,Blacksburg,51121,Public,2023-24
+2024,234155,Other health programs,Graduate certificate,1,Virginia State University,Petersburg,51041,Public,2023-24
+2024,234164,Other health programs,Bachelor's degree,3,Virginia Union University,Richmond,51760,Private nonprofit,2023-24
+2024,490106,Other health programs,Doctorate,10,Virginia University of Integrative Medicine,Vienna,51059,Private nonprofit,2023-24
+2024,490106,Other health programs,Graduate certificate,2,Virginia University of Integrative Medicine,Vienna,51059,Private nonprofit,2023-24
+2024,490106,Other health programs,Master's degree,114,Virginia University of Integrative Medicine,Vienna,51059,Private nonprofit,2023-24
+2024,234173,Other health programs,Bachelor's degree,6,Virginia Wesleyan University,Virginia Beach,51810,Private nonprofit,2023-24
+2024,449922,Pharmacy,Doctorate,38,Appalachian College of Pharmacy,Oakwood,51027,Private nonprofit,2023-24
+2024,232450,Pharmacy,Certificate,16,Brightpoint Community College,Chester,51041,Public,2023-24
+2024,232265,Pharmacy,Bachelor's degree,3,Hampton University,Hampton,51650,Private nonprofit,2023-24
+2024,232265,Pharmacy,Doctorate,1,Hampton University,Hampton,51650,Private nonprofit,2023-24
+2024,233541,Pharmacy,Doctorate,119,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,234030,Pharmacy,Doctorate,114,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,234030,Pharmacy,Master's degree,4,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,231970,Physician assistants,Doctorate,5,Eastern Virginia Medical School,Norfolk,51710,Public,2023-24
+2024,231970,Physician assistants,Master's degree,78,Eastern Virginia Medical School,Norfolk,51710,Public,2023-24
+2024,232025,Physician assistants,Master's degree,31,Emory & Henry University,Emory,51191,Private nonprofit,2023-24
+2024,232423,Physician assistants,Master's degree,32,James Madison University,Harrisonburg,51660,Public,2023-24
+2024,232672,Physician assistants,Master's degree,38,Mary Baldwin University,Staunton,51790,Private nonprofit,2023-24
+2024,233277,Physician assistants,Master's degree,40,Radford University,Radford,51750,Public,2023-24
+2024,233541,Physician assistants,Doctorate,74,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,233541,Physician assistants,Master's degree,56,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,459259,Physician assistants,Master's degree,34,South University-Richmond,Glen Allen,51087,Private for-profit,2023-24
+2024,232609,Physician assistants,Doctorate,402,University of Lynchburg,Lynchburg,51680,Private nonprofit,2023-24
+2024,232609,Physician assistants,Master's degree,38,University of Lynchburg,Lynchburg,51680,Private nonprofit,2023-24
+2024,231536,Practical nursing and nursing assistants,Certificate,4,Blue Ridge Community College,Weyers Cave,51015,Public,2023-24
+2024,232450,Practical nursing and nursing assistants,Certificate,13,Brightpoint Community College,Chester,51041,Public,2023-24
+2024,231785,Practical nursing and nursing assistants,Certificate,116,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2023-24
+2024,232618,Practical nursing and nursing assistants,Certificate,19,Centra College,Lynchburg,51680,Private nonprofit,2023-24
+2024,231688,Practical nursing and nursing assistants,Certificate,12,Central School of Practical Nursing,Norfolk,51710,Public,2023-24
+2024,437769,Practical nursing and nursing assistants,Certificate,48,Chester Career College,CHESTER,51041,Private for-profit,2023-24
+2024,231882,Practical nursing and nursing assistants,Certificate,2,Danville Community College,Danville,51590,Public,2023-24
+2024,248934,Practical nursing and nursing assistants,Certificate,747,ECPI University,Virginia Beach,51810,Private for-profit,2023-24
+2024,232052,Practical nursing and nursing assistants,Certificate,23,Eastern Shore Community College,Melfa,51001,Public,2023-24
+2024,441858,Practical nursing and nursing assistants,Certificate,14,Eastern Virginia Career College,Fredericksburg,51177,Private for-profit,2023-24
+2024,233329,Practical nursing and nursing assistants,Certificate,32,Fortis College-Norfolk,Norfolk,51710,Private for-profit,2023-24
+2024,382957,Practical nursing and nursing assistants,Certificate,14,Fortis College-Richmond,Richmond,51087,Private for-profit,2023-24
+2024,232195,Practical nursing and nursing assistants,Certificate,67,Germanna Community College,Locust Grove,51137,Public,2023-24
+2024,431266,Practical nursing and nursing assistants,Certificate,28,Henrico County-Saint Marys Hospital School of Practical Nursing,Richmond,51087,Public,2023-24
+2024,232414,Practical nursing and nursing assistants,Certificate,21,J Sargeant Reynolds Community College,Richmond,51087,Public,2023-24
+2024,232575,Practical nursing and nursing assistants,Certificate,13,Laurel Ridge Community College,Middletown,51069,Public,2023-24
+2024,498757,Practical nursing and nursing assistants,Certificate,154,Medical Solutions Academy,Danville,51590,Private for-profit,2023-24
+2024,232788,Practical nursing and nursing assistants,Certificate,34,Mountain Empire Community College,Big Stone Gap,51195,Public,2023-24
+2024,232867,Practical nursing and nursing assistants,Certificate,11,New River Community College,Dublin,51155,Public,2023-24
+2024,233019,Practical nursing and nursing assistants,Certificate,6,Patrick & Henry Community College,Martinsville,51089,Public,2023-24
+2024,233037,Practical nursing and nursing assistants,Certificate,8,Paul D Camp Community College,Franklin,51620,Public,2023-24
+2024,233116,Practical nursing and nursing assistants,Certificate,15,Piedmont Virginia Community College,Charlottesville,51003,Public,2023-24
+2024,233310,Practical nursing and nursing assistants,Certificate,132,Rappahannock Community College,Glenns,51073,Public,2023-24
+2024,233408,Practical nursing and nursing assistants,Certificate,16,Riverside College of Health Careers,Newport News,51700,Private nonprofit,2023-24
+2024,233639,Practical nursing and nursing assistants,Certificate,104,Southside Virginia Community College,Alberta,51025,Public,2023-24
+2024,233648,Practical nursing and nursing assistants,Certificate,23,Southwest Virginia Community College,Cedar Bluff,51185,Public,2023-24
+2024,483814,Practical nursing and nursing assistants,Certificate,278,Standard Healthcare Services-College of Nursing,Falls Church,51059,Private for-profit,2023-24
+2024,233772,Practical nursing and nursing assistants,Certificate,3,Tidewater Community College,Norfolk,51710,Public,2023-24
+2024,377485,Practical nursing and nursing assistants,Certificate,14,Virginia Beach City Public Schools School of Practical Nursing,Virginia Beach,51810,Public,2023-24
+2024,233903,Practical nursing and nursing assistants,Certificate,1,Virginia Highlands Community College,Abingdon,51191,Public,2023-24
+2024,233949,Practical nursing and nursing assistants,Certificate,24,Virginia Western Community College,Roanoke,51770,Public,2023-24
+2024,234377,Practical nursing and nursing assistants,Certificate,10,Wytheville Community College,Wytheville,51197,Public,2023-24
+2024,231785,Public health,Associate degree,9,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2023-24
+2024,231785,Public health,Bachelor's degree,13,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2023-24
+2024,231785,Public health,Certificate,1,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2023-24
+2024,231970,Public health,Graduate certificate,1,Eastern Virginia Medical School,Norfolk,51710,Public,2023-24
+2024,231970,Public health,Master's degree,30,Eastern Virginia Medical School,Norfolk,51710,Public,2023-24
+2024,232186,Public health,Bachelor's degree,157,George Mason University,Fairfax,51059,Public,2023-24
+2024,232186,Public health,Doctorate,5,George Mason University,Fairfax,51059,Public,2023-24
+2024,232186,Public health,Graduate certificate,6,George Mason University,Fairfax,51059,Public,2023-24
+2024,232186,Public health,Master's degree,64,George Mason University,Fairfax,51059,Public,2023-24
+2024,232308,Public health,Bachelor's degree,4,Hollins University,Roanoke,51161,Private nonprofit,2023-24
+2024,232557,Public health,Bachelor's degree,45,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232557,Public health,Graduate certificate,43,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232557,Public health,Master's degree,197,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232706,Public health,Master's degree,7,Marymount University,Arlington,51013,Private nonprofit,2023-24
+2024,232982,Public health,Bachelor's degree,18,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,232982,Public health,Graduate certificate,2,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,233277,Public health,Bachelor's degree,4,Radford University,Radford,51750,Public,2023-24
+2024,233277,Public health,Doctorate,15,Radford University,Radford,51750,Public,2023-24
+2024,233426,Public health,Bachelor's degree,13,Roanoke College,Salem,51775,Private nonprofit,2023-24
+2024,233541,Public health,Bachelor's degree,17,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,233541,Public health,Graduate certificate,2,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,233541,Public health,Master's degree,14,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,459259,Public health,Bachelor's degree,2,South University-Richmond,Glen Allen,51087,Private for-profit,2023-24
+2024,459268,Public health,Bachelor's degree,3,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2023-24
+2024,232609,Public health,Bachelor's degree,19,University of Lynchburg,Lynchburg,51680,Private nonprofit,2023-24
+2024,232609,Public health,Graduate certificate,1,University of Lynchburg,Lynchburg,51680,Private nonprofit,2023-24
+2024,232609,Public health,Master's degree,12,University of Lynchburg,Lynchburg,51680,Private nonprofit,2023-24
+2024,437097,Public health,Master's degree,9,University of Management and Technology,Arlington,51013,Private for-profit,2023-24
+2024,234076,Public health,Master's degree,52,University of Virginia-Main Campus,Charlottesville,51003,Public,2023-24
+2024,234030,Public health,Doctorate,7,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,234030,Public health,Graduate certificate,1,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,234030,Public health,Master's degree,22,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,233921,Public health,Bachelor's degree,105,Virginia Polytechnic Institute and State University,Blacksburg,51121,Public,2023-24
+2024,233921,Public health,Graduate certificate,3,Virginia Polytechnic Institute and State University,Blacksburg,51121,Public,2023-24
+2024,233921,Public health,Master's degree,47,Virginia Polytechnic Institute and State University,Blacksburg,51121,Public,2023-24
+2024,234164,Public health,Master's degree,7,Virginia Union University,Richmond,51760,Private nonprofit,2023-24
+2024,232797,Registered nursing,Bachelor's degree,1,American National University,Salem,51775,Private for-profit,2023-24
+2024,231420,Registered nursing,Bachelor's degree,78,Averett University,Danville,51590,Private nonprofit,2023-24
+2024,231420,Registered nursing,Master's degree,2,Averett University,Danville,51590,Private nonprofit,2023-24
+2024,231536,Registered nursing,Associate degree,53,Blue Ridge Community College,Weyers Cave,51015,Public,2023-24
+2024,231536,Registered nursing,Certificate,75,Blue Ridge Community College,Weyers Cave,51015,Public,2023-24
+2024,231554,Registered nursing,Bachelor's degree,17,Bluefield University,Bluefield,51185,Private nonprofit,2023-24
+2024,231554,Registered nursing,Master's degree,19,Bluefield University,Bluefield,51185,Private nonprofit,2023-24
+2024,233356,Registered nursing,Bachelor's degree,137,Bon Secours Memorial College of Nursing,Richmond,51087,Private nonprofit,2023-24
+2024,232450,Registered nursing,Associate degree,144,Brightpoint Community College,Chester,51041,Public,2023-24
+2024,231785,Registered nursing,Associate degree,200,Bryant & Stratton College-Virginia Beach,Virginia Beach,51810,Private nonprofit,2023-24
+2024,232618,Registered nursing,Associate degree,68,Centra College,Lynchburg,51680,Private nonprofit,2023-24
+2024,232618,Registered nursing,Bachelor's degree,8,Centra College,Lynchburg,51680,Private nonprofit,2023-24
+2024,231697,Registered nursing,Certificate,443,Central Virginia Community College,Lynchburg,51680,Public,2023-24
+2024,460871,Registered nursing,Bachelor's degree,217,Chamberlain University-Virginia,Vienna,51059,Private for-profit,2023-24
+2024,231882,Registered nursing,Associate degree,30,Danville Community College,Danville,51590,Public,2023-24
+2024,248934,Registered nursing,Associate degree,797,ECPI University,Virginia Beach,51810,Private for-profit,2023-24
+2024,248934,Registered nursing,Bachelor's degree,205,ECPI University,Virginia Beach,51810,Private for-profit,2023-24
+2024,248934,Registered nursing,Master's degree,14,ECPI University,Virginia Beach,51810,Private for-profit,2023-24
+2024,232043,Registered nursing,Bachelor's degree,56,Eastern Mennonite University,Harrisonburg,51660,Private nonprofit,2023-24
+2024,232043,Registered nursing,Doctorate,1,Eastern Mennonite University,Harrisonburg,51660,Private nonprofit,2023-24
+2024,232043,Registered nursing,Graduate certificate,13,Eastern Mennonite University,Harrisonburg,51660,Private nonprofit,2023-24
+2024,232043,Registered nursing,Master's degree,13,Eastern Mennonite University,Harrisonburg,51660,Private nonprofit,2023-24
+2024,441858,Registered nursing,Associate degree,53,Eastern Virginia Career College,Fredericksburg,51177,Private for-profit,2023-24
+2024,232025,Registered nursing,Bachelor's degree,9,Emory & Henry University,Emory,51191,Private nonprofit,2023-24
+2024,232089,Registered nursing,Bachelor's degree,10,Ferrum College,Ferrum,51067,Private nonprofit,2023-24
+2024,233329,Registered nursing,Associate degree,54,Fortis College-Norfolk,Norfolk,51710,Private for-profit,2023-24
+2024,382957,Registered nursing,Associate degree,16,Fortis College-Richmond,Richmond,51087,Private for-profit,2023-24
+2024,498094,Registered nursing,Associate degree,93,Galen Health Institutes-Richmond,Richmond,51041,Private for-profit,2023-24
+2024,499282,Registered nursing,Associate degree,2,Galen Health Institutes-Roanoke,Roanoke,51161,Private for-profit,2023-24
+2024,232186,Registered nursing,Bachelor's degree,205,George Mason University,Fairfax,51059,Public,2023-24
+2024,232186,Registered nursing,Doctorate,25,George Mason University,Fairfax,51059,Public,2023-24
+2024,232186,Registered nursing,Graduate certificate,12,George Mason University,Fairfax,51059,Public,2023-24
+2024,232186,Registered nursing,Master's degree,55,George Mason University,Fairfax,51059,Public,2023-24
+2024,232195,Registered nursing,Associate degree,159,Germanna Community College,Locust Grove,51137,Public,2023-24
+2024,232265,Registered nursing,Bachelor's degree,8,Hampton University,Hampton,51650,Private nonprofit,2023-24
+2024,232265,Registered nursing,Doctorate,2,Hampton University,Hampton,51650,Private nonprofit,2023-24
+2024,232414,Registered nursing,Associate degree,88,J Sargeant Reynolds Community College,Richmond,51087,Public,2023-24
+2024,232423,Registered nursing,Bachelor's degree,274,James Madison University,Harrisonburg,51660,Public,2023-24
+2024,232423,Registered nursing,Doctorate,11,James Madison University,Harrisonburg,51660,Public,2023-24
+2024,232423,Registered nursing,Master's degree,32,James Madison University,Harrisonburg,51660,Public,2023-24
+2024,232575,Registered nursing,Associate degree,62,Laurel Ridge Community College,Middletown,51069,Public,2023-24
+2024,232557,Registered nursing,Bachelor's degree,240,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232557,Registered nursing,Doctorate,58,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232557,Registered nursing,Graduate certificate,139,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232557,Registered nursing,Master's degree,182,Liberty University,Lynchburg,51680,Private nonprofit,2023-24
+2024,232566,Registered nursing,Bachelor's degree,55,Longwood University,Farmville,51147,Public,2023-24
+2024,232672,Registered nursing,Bachelor's degree,8,Mary Baldwin University,Staunton,51790,Private nonprofit,2023-24
+2024,232672,Registered nursing,Doctorate,4,Mary Baldwin University,Staunton,51790,Private nonprofit,2023-24
+2024,232672,Registered nursing,Master's degree,1,Mary Baldwin University,Staunton,51790,Private nonprofit,2023-24
+2024,232706,Registered nursing,Bachelor's degree,105,Marymount University,Arlington,51013,Private nonprofit,2023-24
+2024,232706,Registered nursing,Doctorate,10,Marymount University,Arlington,51013,Private nonprofit,2023-24
+2024,232706,Registered nursing,Graduate certificate,2,Marymount University,Arlington,51013,Private nonprofit,2023-24
+2024,232706,Registered nursing,Master's degree,25,Marymount University,Arlington,51013,Private nonprofit,2023-24
+2024,232788,Registered nursing,Associate degree,42,Mountain Empire Community College,Big Stone Gap,51195,Public,2023-24
+2024,231873,Registered nursing,Associate degree,31,Mountain Gateway Community College,Clifton Forge,51005,Public,2023-24
+2024,232867,Registered nursing,Associate degree,43,New River Community College,Dublin,51155,Public,2023-24
+2024,232937,Registered nursing,Bachelor's degree,24,Norfolk State University,Norfolk,51710,Public,2023-24
+2024,232946,Registered nursing,Associate degree,127,Northern Virginia Community College,Annandale,51059,Public,2023-24
+2024,232982,Registered nursing,Bachelor's degree,184,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,232982,Registered nursing,Doctorate,49,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,232982,Registered nursing,Graduate certificate,4,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,232982,Registered nursing,Master's degree,80,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,233019,Registered nursing,Associate degree,16,Patrick & Henry Community College,Martinsville,51089,Public,2023-24
+2024,233019,Registered nursing,Certificate,2,Patrick & Henry Community College,Martinsville,51089,Public,2023-24
+2024,233037,Registered nursing,Associate degree,27,Paul D Camp Community College,Franklin,51620,Public,2023-24
+2024,233037,Registered nursing,Certificate,7,Paul D Camp Community College,Franklin,51620,Public,2023-24
+2024,233116,Registered nursing,Associate degree,88,Piedmont Virginia Community College,Charlottesville,51003,Public,2023-24
+2024,233277,Registered nursing,Bachelor's degree,259,Radford University,Radford,51750,Public,2023-24
+2024,233277,Registered nursing,Doctorate,7,Radford University,Radford,51750,Public,2023-24
+2024,233277,Registered nursing,Graduate certificate,8,Radford University,Radford,51750,Public,2023-24
+2024,233277,Registered nursing,Master's degree,43,Radford University,Radford,51750,Public,2023-24
+2024,233295,Registered nursing,Bachelor's degree,27,Randolph-Macon College,Ashland,51085,Private nonprofit,2023-24
+2024,233310,Registered nursing,Associate degree,74,Rappahannock Community College,Glenns,51073,Public,2023-24
+2024,233310,Registered nursing,Certificate,32,Rappahannock Community College,Glenns,51073,Public,2023-24
+2024,231651,Registered nursing,Bachelor's degree,10,Regent University,Virginia Beach,51810,Private nonprofit,2023-24
+2024,231651,Registered nursing,Master's degree,8,Regent University,Virginia Beach,51810,Private nonprofit,2023-24
+2024,233408,Registered nursing,Associate degree,68,Riverside College of Health Careers,Newport News,51700,Private nonprofit,2023-24
+2024,233408,Registered nursing,Bachelor's degree,29,Riverside College of Health Careers,Newport News,51700,Private nonprofit,2023-24
+2024,232885,Registered nursing,Bachelor's degree,81,Sentara College of Health Sciences,Chesapeake,51550,Private nonprofit,2023-24
+2024,232885,Registered nursing,Master's degree,19,Sentara College of Health Sciences,Chesapeake,51550,Private nonprofit,2023-24
+2024,233541,Registered nursing,Bachelor's degree,108,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,233541,Registered nursing,Doctorate,2,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,233541,Registered nursing,Graduate certificate,19,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,233541,Registered nursing,Master's degree,21,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,459259,Registered nursing,Bachelor's degree,30,South University-Richmond,Glen Allen,51087,Private for-profit,2023-24
+2024,459259,Registered nursing,Master's degree,4,South University-Richmond,Glen Allen,51087,Private for-profit,2023-24
+2024,459268,Registered nursing,Bachelor's degree,28,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2023-24
+2024,459268,Registered nursing,Master's degree,1,South University-Virginia Beach,Virginia Beach,51810,Private for-profit,2023-24
+2024,233082,Registered nursing,Associate degree,45,Southside College of Health Sciences,Colonial Heights,51570,Private nonprofit,2023-24
+2024,233639,Registered nursing,Associate degree,48,Southside Virginia Community College,Alberta,51025,Public,2023-24
+2024,233648,Registered nursing,Associate degree,37,Southwest Virginia Community College,Cedar Bluff,51185,Public,2023-24
+2024,483814,Registered nursing,Associate degree,86,Standard Healthcare Services-College of Nursing,Falls Church,51059,Private for-profit,2023-24
+2024,233772,Registered nursing,Associate degree,69,Tidewater Community College,Norfolk,51710,Public,2023-24
+2024,232609,Registered nursing,Bachelor's degree,38,University of Lynchburg,Lynchburg,51680,Private nonprofit,2023-24
+2024,232681,Registered nursing,Bachelor's degree,37,University of Mary Washington,Fredericksburg,51630,Public,2023-24
+2024,233897,Registered nursing,Bachelor's degree,28,University of Virginia's College at Wise,Wise,51195,Public,2023-24
+2024,234076,Registered nursing,Bachelor's degree,153,University of Virginia-Main Campus,Charlottesville,51003,Public,2023-24
+2024,234076,Registered nursing,Doctorate,15,University of Virginia-Main Campus,Charlottesville,51003,Public,2023-24
+2024,234076,Registered nursing,Graduate certificate,9,University of Virginia-Main Campus,Charlottesville,51003,Public,2023-24
+2024,234076,Registered nursing,Master's degree,98,University of Virginia-Main Campus,Charlottesville,51003,Public,2023-24
+2024,234030,Registered nursing,Bachelor's degree,203,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,234030,Registered nursing,Doctorate,81,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,234030,Registered nursing,Graduate certificate,9,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,234030,Registered nursing,Master's degree,67,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,233903,Registered nursing,Associate degree,76,Virginia Highlands Community College,Abingdon,51191,Public,2023-24
+2024,233754,Registered nursing,Associate degree,41,Virginia Peninsula Community College,Hampton,51650,Public,2023-24
+2024,233754,Registered nursing,Certificate,5,Virginia Peninsula Community College,Hampton,51650,Public,2023-24
+2024,234155,Registered nursing,Bachelor's degree,2,Virginia State University,Petersburg,51041,Public,2023-24
+2024,234173,Registered nursing,Bachelor's degree,4,Virginia Wesleyan University,Virginia Beach,51810,Private nonprofit,2023-24
+2024,233949,Registered nursing,Associate degree,48,Virginia Western Community College,Roanoke,51770,Public,2023-24
+2024,233949,Registered nursing,Certificate,35,Virginia Western Community College,Roanoke,51770,Public,2023-24
+2024,234377,Registered nursing,Associate degree,40,Wytheville Community College,Wytheville,51197,Public,2023-24
+2024,231970,Therapy and rehabilitation,Master's degree,13,Eastern Virginia Medical School,Norfolk,51710,Public,2023-24
+2024,232025,Therapy and rehabilitation,Doctorate,64,Emory & Henry University,Emory,51191,Private nonprofit,2023-24
+2024,232265,Therapy and rehabilitation,Bachelor's degree,6,Hampton University,Hampton,51650,Private nonprofit,2023-24
+2024,232265,Therapy and rehabilitation,Doctorate,14,Hampton University,Hampton,51650,Private nonprofit,2023-24
+2024,232265,Therapy and rehabilitation,Master's degree,17,Hampton University,Hampton,51650,Private nonprofit,2023-24
+2024,232423,Therapy and rehabilitation,Bachelor's degree,76,James Madison University,Harrisonburg,51660,Public,2023-24
+2024,232423,Therapy and rehabilitation,Doctorate,10,James Madison University,Harrisonburg,51660,Public,2023-24
+2024,232423,Therapy and rehabilitation,Master's degree,79,James Madison University,Harrisonburg,51660,Public,2023-24
+2024,232566,Therapy and rehabilitation,Bachelor's degree,31,Longwood University,Farmville,51147,Public,2023-24
+2024,232566,Therapy and rehabilitation,Master's degree,24,Longwood University,Farmville,51147,Public,2023-24
+2024,232672,Therapy and rehabilitation,Doctorate,53,Mary Baldwin University,Staunton,51790,Private nonprofit,2023-24
+2024,232706,Therapy and rehabilitation,Doctorate,56,Marymount University,Arlington,51013,Private nonprofit,2023-24
+2024,232982,Therapy and rehabilitation,Bachelor's degree,33,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,232982,Therapy and rehabilitation,Doctorate,42,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,232982,Therapy and rehabilitation,Master's degree,23,Old Dominion University,Norfolk,51710,Public,2023-24
+2024,233277,Therapy and rehabilitation,Bachelor's degree,17,Radford University,Radford,51750,Public,2023-24
+2024,233277,Therapy and rehabilitation,Doctorate,24,Radford University,Radford,51750,Public,2023-24
+2024,233277,Therapy and rehabilitation,Master's degree,73,Radford University,Radford,51750,Public,2023-24
+2024,233541,Therapy and rehabilitation,Bachelor's degree,10,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,233541,Therapy and rehabilitation,Doctorate,122,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,233541,Therapy and rehabilitation,Graduate certificate,9,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,233541,Therapy and rehabilitation,Master's degree,31,Shenandoah University,Winchester,51840,Private nonprofit,2023-24
+2024,232609,Therapy and rehabilitation,Doctorate,49,University of Lynchburg,Lynchburg,51680,Private nonprofit,2023-24
+2024,234076,Therapy and rehabilitation,Bachelor's degree,19,University of Virginia-Main Campus,Charlottesville,51003,Public,2023-24
+2024,234076,Therapy and rehabilitation,Master's degree,32,University of Virginia-Main Campus,Charlottesville,51003,Public,2023-24
+2024,234030,Therapy and rehabilitation,Doctorate,104,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,234030,Therapy and rehabilitation,Graduate certificate,5,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,234030,Therapy and rehabilitation,Master's degree,35,Virginia Commonwealth University,Richmond,51760,Public,2023-24
+2024,234173,Therapy and rehabilitation,Bachelor's degree,9,Virginia Wesleyan University,Virginia Beach,51810,Private nonprofit,2023-24
