@@ -1,56 +1,56 @@
 {
   "hpsa": {
-    "last_success": "2026-12-17T08:05:54Z",
+    "last_success": "2026-12-18T08:11:33Z",
     "rows": 220,
     "error": null,
-    "last_attempt": "2026-12-17T08:05:54Z"
+    "last_attempt": "2026-12-18T08:11:33Z"
   },
   "oews": {
-    "last_attempt": "2026-12-11T22:53:06Z",
+    "last_attempt": "2026-12-18T08:11:33Z",
     "rows": 40,
-    "last_success": "2026-12-11T22:53:06Z",
+    "last_success": "2026-12-18T08:11:33Z",
     "error": null,
     "schema": 2
   },
   "qcew": {
-    "last_attempt": "2026-12-17T08:05:54Z",
+    "last_attempt": "2026-12-18T08:11:33Z",
     "rows": 132,
-    "last_success": "2026-12-17T08:05:54Z",
+    "last_success": "2026-12-18T08:11:33Z",
     "error": null
   },
   "nursing_homes": {
-    "last_attempt": "2026-12-17T08:05:54Z",
+    "last_attempt": "2026-12-18T08:11:33Z",
     "error": null,
     "rows": 289,
-    "last_success": "2026-12-17T08:05:54Z"
+    "last_success": "2026-12-18T08:11:33Z"
   },
   "oews_metro": {
-    "last_attempt": "2026-12-11T22:53:06Z",
+    "last_attempt": "2026-12-18T08:11:33Z",
     "rows": 266,
-    "last_success": "2026-12-11T22:53:06Z",
+    "last_success": "2026-12-18T08:11:33Z",
     "error": null,
     "schema": 1
   },
   "jolts": {
-    "last_attempt": "2026-12-17T08:05:54Z",
+    "last_attempt": "2026-12-18T08:11:33Z",
     "rows": 708,
-    "last_success": "2026-12-17T08:05:54Z",
+    "last_success": "2026-12-18T08:11:33Z",
     "error": null
   },
   "separations": {
-    "last_attempt": "2026-12-17T08:05:54Z",
+    "last_attempt": "2026-12-18T08:11:33Z",
     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bls.gov/emp/ind-occ-matrix/occupation.xlsx"
   },
   "qwi": {
-    "last_attempt": "2026-12-17T08:05:54Z",
+    "last_attempt": "2026-12-18T08:11:33Z",
     "error": null,
     "rows": 1350,
-    "last_success": "2026-12-17T08:05:54Z"
+    "last_success": "2026-12-18T08:11:33Z"
   },
   "ces": {
-    "last_attempt": "2026-12-17T08:05:54Z",
+    "last_attempt": "2026-12-18T08:11:33Z",
     "rows": 822,
-    "last_success": "2026-12-17T08:05:54Z",
+    "last_success": "2026-12-18T08:11:33Z",
     "error": null
   },
   "acs_people": {
@@ -96,9 +96,9 @@
     "schema": 2
   },
   "indeed": {
-    "last_attempt": "2026-12-17T08:05:54Z",
+    "last_attempt": "2026-12-18T08:11:33Z",
     "rows": 10710,
-    "last_success": "2026-12-17T08:05:54Z",
+    "last_success": "2026-12-18T08:11:33Z",
     "error": null
   },
   "nppes": {
