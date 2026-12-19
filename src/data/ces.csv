@@ -246,7 +246,8 @@ Virginia,00000000,All industries,Not seasonally adjusted,2026,6,4269.5,False
 Virginia,00000000,All industries,Not seasonally adjusted,2026,7,4231.7,False
 Virginia,00000000,All industries,Not seasonally adjusted,2026,8,4238.9,False
 Virginia,00000000,All industries,Not seasonally adjusted,2026,9,4246.6,False
-Virginia,00000000,All industries,Not seasonally adjusted,2026,10,4265.8,True
+Virginia,00000000,All industries,Not seasonally adjusted,2026,10,4268.0,False
+Virginia,00000000,All industries,Not seasonally adjusted,2026,11,4286.3,True
 Virginia,00000000,All industries,Seasonally adjusted,2020,1,4098.3,False
 Virginia,00000000,All industries,Seasonally adjusted,2020,2,4095.5,False
 Virginia,00000000,All industries,Seasonally adjusted,2020,3,4079.1,False
@@ -328,7 +329,8 @@ Virginia,00000000,All industries,Seasonally adjusted,2026,6,4241.8,False
 Virginia,00000000,All industries,Seasonally adjusted,2026,7,4234.7,False
 Virginia,00000000,All industries,Seasonally adjusted,2026,8,4242.8,False
 Virginia,00000000,All industries,Seasonally adjusted,2026,9,4247.3,False
-Virginia,00000000,All industries,Seasonally adjusted,2026,10,4243.3,True
+Virginia,00000000,All industries,Seasonally adjusted,2026,10,4245.1,False
+Virginia,00000000,All industries,Seasonally adjusted,2026,11,4248.3,True
 Virginia,65620000,Health care and social assistance,Not seasonally adjusted,2020,1,459.0,False
 Virginia,65620000,Health care and social assistance,Not seasonally adjusted,2020,2,461.4,False
 Virginia,65620000,Health care and social assistance,Not seasonally adjusted,2020,3,459.9,False
@@ -410,7 +412,8 @@ Virginia,65620000,Health care and social assistance,Not seasonally adjusted,2026
 Virginia,65620000,Health care and social assistance,Not seasonally adjusted,2026,7,526.5,False
 Virginia,65620000,Health care and social assistance,Not seasonally adjusted,2026,8,525.6,False
 Virginia,65620000,Health care and social assistance,Not seasonally adjusted,2026,9,526.1,False
-Virginia,65620000,Health care and social assistance,Not seasonally adjusted,2026,10,526.7,True
+Virginia,65620000,Health care and social assistance,Not seasonally adjusted,2026,10,525.5,False
+Virginia,65620000,Health care and social assistance,Not seasonally adjusted,2026,11,528.1,True
 Virginia,65620000,Health care and social assistance,Seasonally adjusted,2020,1,461.2,False
 Virginia,65620000,Health care and social assistance,Seasonally adjusted,2020,2,461.9,False
 Virginia,65620000,Health care and social assistance,Seasonally adjusted,2020,3,461.1,False
@@ -492,7 +495,8 @@ Virginia,65620000,Health care and social assistance,Seasonally adjusted,2026,6,5
 Virginia,65620000,Health care and social assistance,Seasonally adjusted,2026,7,525.0,False
 Virginia,65620000,Health care and social assistance,Seasonally adjusted,2026,8,525.5,False
 Virginia,65620000,Health care and social assistance,Seasonally adjusted,2026,9,526.5,False
-Virginia,65620000,Health care and social assistance,Seasonally adjusted,2026,10,525.8,True
+Virginia,65620000,Health care and social assistance,Seasonally adjusted,2026,10,524.6,False
+Virginia,65620000,Health care and social assistance,Seasonally adjusted,2026,11,526.4,True
 Virginia,65621000,Ambulatory health care,Not seasonally adjusted,2020,1,192.5,False
 Virginia,65621000,Ambulatory health care,Not seasonally adjusted,2020,2,193.4,False
 Virginia,65621000,Ambulatory health care,Not seasonally adjusted,2020,3,191.6,False
@@ -574,7 +578,8 @@ Virginia,65621000,Ambulatory health care,Not seasonally adjusted,2026,6,238.3,Fa
 Virginia,65621000,Ambulatory health care,Not seasonally adjusted,2026,7,240.4,False
 Virginia,65621000,Ambulatory health care,Not seasonally adjusted,2026,8,240.1,False
 Virginia,65621000,Ambulatory health care,Not seasonally adjusted,2026,9,240.5,False
-Virginia,65621000,Ambulatory health care,Not seasonally adjusted,2026,10,242.8,True
+Virginia,65621000,Ambulatory health care,Not seasonally adjusted,2026,10,241.5,False
+Virginia,65621000,Ambulatory health care,Not seasonally adjusted,2026,11,242.0,True
 Virginia,65622000,Hospitals,Not seasonally adjusted,2020,1,108.1,False
 Virginia,65622000,Hospitals,Not seasonally adjusted,2020,2,108.2,False
 Virginia,65622000,Hospitals,Not seasonally adjusted,2020,3,108.4,False
@@ -656,7 +661,8 @@ Virginia,65622000,Hospitals,Not seasonally adjusted,2026,6,119.0,False
 Virginia,65622000,Hospitals,Not seasonally adjusted,2026,7,119.5,False
 Virginia,65622000,Hospitals,Not seasonally adjusted,2026,8,119.3,False
 Virginia,65622000,Hospitals,Not seasonally adjusted,2026,9,119.7,False
-Virginia,65622000,Hospitals,Not seasonally adjusted,2026,10,119.9,True
+Virginia,65622000,Hospitals,Not seasonally adjusted,2026,10,119.6,False
+Virginia,65622000,Hospitals,Not seasonally adjusted,2026,11,120.0,True
 Virginia,65623000,Nursing and residential care,Not seasonally adjusted,2020,1,78.3,False
 Virginia,65623000,Nursing and residential care,Not seasonally adjusted,2020,2,78.9,False
 Virginia,65623000,Nursing and residential care,Not seasonally adjusted,2020,3,78.2,False
@@ -738,7 +744,8 @@ Virginia,65623000,Nursing and residential care,Not seasonally adjusted,2026,6,84
 Virginia,65623000,Nursing and residential care,Not seasonally adjusted,2026,7,84.4,False
 Virginia,65623000,Nursing and residential care,Not seasonally adjusted,2026,8,84.6,False
 Virginia,65623000,Nursing and residential care,Not seasonally adjusted,2026,9,84.0,False
-Virginia,65623000,Nursing and residential care,Not seasonally adjusted,2026,10,83.0,True
+Virginia,65623000,Nursing and residential care,Not seasonally adjusted,2026,10,83.4,False
+Virginia,65623000,Nursing and residential care,Not seasonally adjusted,2026,11,84.0,True
 Virginia,65624000,Social assistance,Not seasonally adjusted,2020,1,80.1,False
 Virginia,65624000,Social assistance,Not seasonally adjusted,2020,2,80.9,False
 Virginia,65624000,Social assistance,Not seasonally adjusted,2020,3,81.7,False
@@ -820,4 +827,5 @@ Virginia,65624000,Social assistance,Not seasonally adjusted,2026,6,83.1,False
 Virginia,65624000,Social assistance,Not seasonally adjusted,2026,7,82.2,False
 Virginia,65624000,Social assistance,Not seasonally adjusted,2026,8,81.6,False
 Virginia,65624000,Social assistance,Not seasonally adjusted,2026,9,81.9,False
-Virginia,65624000,Social assistance,Not seasonally adjusted,2026,10,81.0,True
+Virginia,65624000,Social assistance,Not seasonally adjusted,2026,10,81.0,False
+Virginia,65624000,Social assistance,Not seasonally adjusted,2026,11,82.1,True

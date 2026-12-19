@@ -1,9 +1,9 @@
 {
   "hpsa": {
-    "last_success": "2026-12-18T08:11:33Z",
+    "last_success": "2026-12-19T07:51:58Z",
     "rows": 220,
     "error": null,
-    "last_attempt": "2026-12-18T08:11:33Z"
+    "last_attempt": "2026-12-19T07:51:58Z"
   },
   "oews": {
     "last_attempt": "2026-12-18T08:11:33Z",
@@ -13,16 +13,16 @@
     "schema": 2
   },
   "qcew": {
-    "last_attempt": "2026-12-18T08:11:33Z",
+    "last_attempt": "2026-12-19T07:51:58Z",
     "rows": 132,
-    "last_success": "2026-12-18T08:11:33Z",
+    "last_success": "2026-12-19T07:51:58Z",
     "error": null
   },
   "nursing_homes": {
-    "last_attempt": "2026-12-18T08:11:33Z",
+    "last_attempt": "2026-12-19T07:51:58Z",
     "error": null,
     "rows": 289,
-    "last_success": "2026-12-18T08:11:33Z"
+    "last_success": "2026-12-19T07:51:58Z"
   },
   "oews_metro": {
     "last_attempt": "2026-12-18T08:11:33Z",
@@ -32,79 +32,79 @@
     "schema": 1
   },
   "jolts": {
-    "last_attempt": "2026-12-18T08:11:33Z",
+    "last_attempt": "2026-12-19T07:51:58Z",
     "rows": 708,
-    "last_success": "2026-12-18T08:11:33Z",
+    "last_success": "2026-12-19T07:51:58Z",
     "error": null
   },
   "separations": {
-    "last_attempt": "2026-12-18T08:11:33Z",
+    "last_attempt": "2026-12-19T07:51:58Z",
     "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bls.gov/emp/ind-occ-matrix/occupation.xlsx"
   },
   "qwi": {
-    "last_attempt": "2026-12-18T08:11:33Z",
+    "last_attempt": "2026-12-19T07:51:58Z",
     "error": null,
     "rows": 1350,
-    "last_success": "2026-12-18T08:11:33Z"
+    "last_success": "2026-12-19T07:51:58Z"
   },
   "ces": {
-    "last_attempt": "2026-12-18T08:11:33Z",
-    "rows": 822,
-    "last_success": "2026-12-18T08:11:33Z",
+    "last_attempt": "2026-12-19T07:51:58Z",
+    "rows": 830,
+    "last_success": "2026-12-19T07:51:58Z",
     "error": null
   },
   "acs_people": {
-    "last_attempt": "2026-12-13T01:31:08Z",
+    "last_attempt": "2026-12-19T07:51:58Z",
     "rows": 14,
-    "last_success": "2026-12-13T01:31:08Z",
+    "last_success": "2026-12-19T07:51:58Z",
     "error": null,
     "schema": 1
   },
   "acs_localities": {
-    "last_attempt": "2026-12-13T01:31:08Z",
+    "last_attempt": "2026-12-19T07:51:58Z",
     "rows": 133,
-    "last_success": "2026-12-13T01:31:08Z",
+    "last_success": "2026-12-19T07:51:58Z",
     "error": null,
     "schema": 1
   },
   "hrsa_projections": {
-    "last_attempt": "2026-12-13T01:31:08Z",
+    "last_attempt": "2026-12-19T07:51:58Z",
     "rows": 1904,
-    "last_success": "2026-12-13T01:31:08Z",
+    "last_success": "2026-12-19T07:51:58Z",
     "error": null,
     "schema": 1
   },
   "oews_states": {
-    "last_attempt": "2026-12-13T02:14:15Z",
+    "last_attempt": "2026-12-19T07:51:58Z",
     "rows": 140,
-    "last_success": "2026-12-13T02:14:15Z",
+    "last_success": "2026-12-19T07:51:58Z",
     "error": null,
     "schema": 1
   },
   "j2j": {
-    "last_attempt": "2026-12-13T02:14:15Z",
+    "last_attempt": "2026-12-19T07:51:58Z",
     "rows": 5447,
-    "last_success": "2026-12-13T02:14:15Z",
+    "last_success": "2026-12-19T07:51:58Z",
     "error": null,
     "schema": 1
   },
   "ipeds": {
-    "last_attempt": "2026-12-13T02:18:35Z",
+    "last_attempt": "2026-12-19T07:51:58Z",
     "rows": 3066,
-    "last_success": "2026-12-13T02:18:35Z",
+    "last_success": "2026-12-19T07:51:58Z",
     "error": null,
     "schema": 2
   },
   "indeed": {
-    "last_attempt": "2026-12-18T08:11:33Z",
+    "last_attempt": "2026-12-19T07:51:58Z",
     "rows": 10710,
-    "last_success": "2026-12-18T08:11:33Z",
+    "last_success": "2026-12-19T07:51:58Z",
     "error": null
   },
   "nppes": {
-    "last_attempt": "2026-12-13T02:41:03Z",
-    "rows": 1495,
-    "last_success": "2026-12-13T02:41:03Z",
+    "last_attempt": "2026-12-19T07:51:58Z",
+    "rows": 1496,
+    "last_success": "2026-12-19T07:51:58Z",
     "error": null,
     "schema": 6
   }
