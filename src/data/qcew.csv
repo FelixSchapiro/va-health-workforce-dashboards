@@ -1,8 +1,4 @@
 year,qtr,industry_code,industry,ownership,employment,avg_weekly_wage,establishments
-2021,1,10,All industries,All,3774285,1282,289037
-2021,2,10,All industries,All,3855428,1257,294012
-2021,3,10,All industries,All,3847543,1263,300368
-2021,4,10,All industries,All,3923742,1425,305345
 2022,1,10,All industries,All,3900136,1365,314705
 2022,2,10,All industries,All,3970750,1314,323607
 2022,3,10,All industries,All,3983795,1376,332311
@@ -21,10 +17,6 @@ year,qtr,industry_code,industry,ownership,employment,avg_weekly_wage,establishme
 2025,4,10,All industries,All,4167787,1585,320881
 2026,1,10,All industries,All,4119590,1664,320874
 2026,2,10,All industries,All,4197628,1523,320454
-2021,1,62,Health care and social assistance,Private,436991,1018,46847
-2021,2,62,Health care and social assistance,Private,437348,1079,47713
-2021,3,62,Health care and social assistance,Private,436875,1100,48824
-2021,4,62,Health care and social assistance,Private,443654,1252,49402
 2022,1,62,Health care and social assistance,Private,444595,1100,50963
 2022,2,62,Health care and social assistance,Private,450113,1144,52723
 2022,3,62,Health care and social assistance,Private,454469,1229,54319
@@ -43,10 +35,6 @@ year,qtr,industry_code,industry,ownership,employment,avg_weekly_wage,establishme
 2025,4,62,Health care and social assistance,Private,523938,1370,53701
 2026,1,62,Health care and social assistance,Private,523958,1291,53980
 2026,2,62,Health care and social assistance,Private,529071,1309,54680
-2021,1,621,Ambulatory health care,Private,192820,1232,16710
-2021,2,621,Ambulatory health care,Private,193949,1309,16970
-2021,3,621,Ambulatory health care,Private,194495,1340,17388
-2021,4,621,Ambulatory health care,Private,198653,1552,17611
 2022,1,621,Ambulatory health care,Private,199506,1279,18005
 2022,2,621,Ambulatory health care,Private,200685,1348,18383
 2022,3,621,Ambulatory health care,Private,204130,1436,18781
@@ -65,10 +53,6 @@ year,qtr,industry_code,industry,ownership,employment,avg_weekly_wage,establishme
 2025,4,621,Ambulatory health care,Private,238213,1637,21384
 2026,1,621,Ambulatory health care,Private,239078,1476,21612
 2026,2,621,Ambulatory health care,Private,241167,1506,21670
-2021,1,622,Hospitals,Private,102069,1202,295
-2021,2,622,Hospitals,Private,101703,1268,297
-2021,3,622,Hospitals,Private,100945,1286,308
-2021,4,622,Hospitals,Private,101461,1449,315
 2022,1,622,Hospitals,Private,102824,1375,339
 2022,2,622,Hospitals,Private,101880,1389,354
 2022,3,622,Hospitals,Private,103971,1488,364
@@ -87,10 +71,6 @@ year,qtr,industry_code,industry,ownership,employment,avg_weekly_wage,establishme
 2025,4,622,Hospitals,Private,115286,1614,439
 2026,1,622,Hospitals,Private,116087,1614,454
 2026,2,622,Hospitals,Private,116776,1613,449
-2021,1,623,Nursing and residential care,Private,69451,664,1704
-2021,2,623,Nursing and residential care,Private,68135,724,1760
-2021,3,623,Nursing and residential care,Private,67340,739,1754
-2021,4,623,Nursing and residential care,Private,67793,806,1798
 2022,1,623,Nursing and residential care,Private,68062,747,1819
 2022,2,623,Nursing and residential care,Private,69538,792,1892
 2022,3,623,Nursing and residential care,Private,70575,844,1906
@@ -109,10 +89,6 @@ year,qtr,industry_code,industry,ownership,employment,avg_weekly_wage,establishme
 2025,4,623,Nursing and residential care,Private,84035,924,2084
 2026,1,623,Nursing and residential care,Private,83905,907,2053
 2026,2,623,Nursing and residential care,Private,85767,916,2043
-2021,1,624,Social assistance,Private,72651,542,28138
-2021,2,624,Social assistance,Private,73561,547,28686
-2021,3,624,Social assistance,Private,74095,556,29374
-2021,4,624,Social assistance,Private,75747,615,29678
 2022,1,624,Social assistance,Private,74203,574,30800
 2022,2,624,Social assistance,Private,78010,617,32094
 2022,3,624,Social assistance,Private,75793,680,33268
